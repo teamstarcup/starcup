@@ -95,3 +95,21 @@
     clothingPrototype: ClothingHeadHelmetHardsuitJuggernautNT
   - type: ExaminableClothing
     examineText: clothing-nanotrasen-hardsuit-juggernaut
+
+# Gorlex Defector Hardsuit
+- type: entity
+  parent: [ BaseNanotrasenContraband, ClothingOuterHardsuitSyndie ]
+  id: ClothingOuterHardsuitScarab
+  name: Gorlex defector hardsuit
+  description: A former bloodred suit, scored and beaten and with cheaper energy cells.
+  components:
+  - type: Sprite
+    sprite: _starcup/Clothing/OuterClothing/Hardsuits/gorlex_defector.rsi
+  - type: Item
+    size: Huge
+  - type: Clothing
+    sprite: _starcup/Clothing/OuterClothing/Hardsuits/gorlex_defector.rsi
+  - type: ToggleableClothing
+    clothingPrototype: ClothingHeadHelmetHardsuitScarab
+  - type: ExaminableClothing
+    examineText: clothing-scarab-hardsuit
