@@ -34,7 +34,9 @@
   maxLimit: 6
   loadouts:
   - AACTablet
+  - AACTablet_SAS
   - HandheldStationMap
+  - NoviceMark
   - OffsetCane
   - OffsetCaneWood
   - OffsetCaneClown
@@ -42,40 +44,144 @@
   - OffsetCaneSyndie
   - Cane
   - WhiteCane
-  - PillCanisterNeurozeniumLoadout
-  - PillCanisterSoretizoneLoadout
-  - PillCanisterCalmafluxineLoadout
-  - PillCanisterEthyloxyephedrineLoadout
-  - PillCanisterAgonolexyneLoadout
-
-# Abstract Groups (for parenting purposes)
-## Trinkets
+  - WalkingCane
+  - Wheelchair
+  - PillCanisterNeurozenium
+  - PillCanisterSoretizone
+  - PillCanisterCalmafluxine
+  - PillCanisterEthyloxyephedrine
+  - PillCanisterAgonolexyne
+  - PillCanisterMannitol
+  - PillCanisterIron
+  - SmokingPipe
+  - Joint
+  - CigPackCandy
+  - CigPackGreen
+  - CigPackRed
+  - CigPackBlue
+  - CigPackBlack
+  - CigPackPurple
+  - CigarCase
+  - CigarGold
 
 - type: loadoutGroup
-  abstract: true
-  id: Plushies
+  parent:
+  - CosmeticsPridePin
+  - CosmeticsJewelry
+  - CosmeticsTowel
+  - CosmeticsRibbons
+  - CosmeticsHairpins
+  id: Cosmetics
+  name: loadout-group-cosmetics
+  minLimit: 0
+  maxLimit: 3
   loadouts:
-  - PlushieLizardInversed
-  - PlushieBee
-  - PlushieSnake
-  - PlushieCarp
-  - PlushieHolocarp
-  - PlushieExperiment
-  - PlushieSharkBlue
-  - PlushieSharkPink
-  - PlushieSharkGrey
-  - PlushieHampter
-  - PlushiePenguin
-  - PlushieArachnid
-  - PlushieDiona
-  - PlushieMoth
-  - PlushieSlime
-  - PlushieVox
-  - PlushieVulp
-  - PlushieRouny
-  - PlushieXeno
-  - PlushieZetan
+  - FlowerWreath
+  - Hairflower
+  - RoseSeedless
+  - RoseBlackSeedless
+  - FoodLilySeedless
+  - Headphones
+  - MimeMaskTrinket
+  - MimeMaskSadTrinket
+  - MimeMaskScaredTrinket
 
+# Abstract Groups (for parenting purposes)
+
+## Neck Ribbons & Bows
+- type: loadoutGroup
+  abstract: true
+  id: RibbonsNeck
+  loadouts:
+  - BowtieRedNeck
+  - BowtieBlackNeck
+  - RibbonRedNeck
+  - RibbonBlackNeck
+  - BowBlackNeck
+  - BowRedNeck
+  - RibbonTeddyRedNeck
+
+## Neckerchiefs
+- type: loadoutGroup
+  abstract: true
+  id: Neckerchiefs
+  loadouts:
+  - WhiteNeckerchief
+  - GrayNeckerchief
+  - DarkGreenNeckerchief
+  - BlackNeckerchief
+  - PinkNeckerchief
+  - BrownNeckerchief
+
+## Chokers & Collars
+- type: loadoutGroup
+  abstract: true
+  id: Chokers
+  loadouts:
+  - BellCollar
+  - SpikedCollar
+  - BloodredChoker
+  - BlackChoker
+  - WhiteChoker
+  - BlueChoker
+  - PinkChoker
+
+## Cloaks & Mantles
+- type: loadoutGroup
+  abstract: true
+  id: Cloaks
+  loadouts:
+  - Mantle
+  - UnathiMantle
+  - GrayCloak
+  - RedHoodCloak
+  - WhiteCloak
+  - BlackCloak
+  - OldWrap
+
+## Hair Ribbons & Bows
+- type: loadoutGroup
+  abstract: true
+  id: RibbonsHead
+  loadouts:
+  - BowtieRedHead
+  - BowtieBlackHead
+  - RibbonRedHead
+  - RibbonBlackHead
+  - BowBlackHead
+  - BowRedHead
+  - RibbonLargeBlackHead
+  - RibbonLargeRedHead
+
+## Hairpins
+- type: loadoutGroup
+  abstract: true
+  id: HairpinsWorn
+  loadouts:
+  - HairpinWorn
+  - HairpinCloverWorn
+  - HairpinButterflyWorn
+  - HairpinMagneticWorn
+
+## Armwarmers
+- type: loadoutGroup
+  abstract: true
+  id: Armwarmers
+  loadouts:
+  - ArmWarmersFingerlessPurple
+  - ArmWarmersFingerlessStriped
+  - ArmWarmersFingerlessBloodred
+  - ArmWarmersFingerlessCoder
+  - ArmWarmersFingerlessWhite
+  - ArmWarmersPurple
+  - ArmWarmersRainbow
+  - ArmWarmersCoder
+  - ArmWarmersBee
+  - ArmWarmersPlain
+  - ArmWarmersStriped
+  - ArmWarmersBloodred
+
+  ## Plushies
 - type: loadoutGroup
   abstract: true
   id: PlushiesWorn
@@ -98,6 +204,49 @@
   - PlushieZetan
 
 - type: loadoutGroup
+  id: Plushies
+  name: loadout-group-plushies
+  minLimit: 0
+  maxLimit: 3
+  loadouts:
+  - PlushieLizard
+  - PlushieSpaceLizard
+  - PlushieLizardInversed
+  - PlushieBee
+  - PlushieSnake
+  - PlushieCarp
+  - PlushieHolocarp
+  - PlushieExperiment
+  - PlushieSharkBlue
+  - PlushieSharkPink
+  - PlushieSharkGrey
+  - PlushieHampter
+  - PlushiePenguin
+  - PlushieArachnid
+  - PlushieDiona
+  - PlushieMoth
+  - PlushieSlime
+  - PlushieVox
+  - PlushieVulp
+  - PlushieRouny
+  - PlushieSpaceSheep
+  - PlushieSheep
+  - PlushieXeno
+  - PlushieZetan
+  - PlushieDollHair
+  - PlushieDoll
+  - PlushieTeddyBear
+  - PlushieTeddyBearPlaid
+  - PlushieTeddyBearLilac
+  - PlushieTeddyBearSeafoam
+  - PlushieTeddyBearHickory
+  - PlushieTeddyBearCandy
+  - PlushieTeddyBearSnow
+  - PlushieTeddyBearDarkGray
+  - PlushieTeddyBearPlaidRed
+
+## Trinkets
+- type: loadoutGroup
   abstract: true
   id: TrinketsBureaucracy
   loadouts:
@@ -118,6 +267,18 @@
 
 - type: loadoutGroup
   abstract: true
+  id: TrinketsPens
+  loadouts:
+  - DesignerPenTrans
+  - DesignerPenRed
+  - DesignerPenPink
+  - DesignerPenOrange
+  - DesignerPenGold
+  - DesignerPenGreen
+  - DesignerPenBlue
+
+- type: loadoutGroup
+  abstract: true
   id: TrinketsLighter
   loadouts:
   - CybersunFlippo
@@ -128,35 +289,202 @@
 
 - type: loadoutGroup
   abstract: true
+  id: TrinketsGlorb
+  loadouts:
+  - GlorbWhite
+  - GlorbRed
+  - GlorbVermilion
+  - GlorbOrange
+  - GlorbAmber
+  - GlorbYellow
+  - GlorbLime
+  - GlorbGreen
+  - GlorbMint
+  - GlorbCyan
+  - GlorbSkyBlue
+  - GlorbAzure
+  - GlorbBlue
+  - GlorbIndigo
+  - GlorbViolet
+  - GlorbPurple
+  - GlorbMagenta
+  - GlorbHotPink
+  - GlorbCrimson
+  - GlorbCoolWhite
+  - GlorbWarmWhite
+  - GlorbVoid
+
+- type: loadoutGroup
+  abstract: true
   id: TrinketsUtility
   loadouts:
   - TapeRecorder
-  - NoviceMark
+  - BarFlask
+  - LithiumFlask
+  - WaterBottle
+  - Pillow
+  - HandheldMirrorGray
+  - HandheldMirrorGold
+  - HairComb
+  - TailorsKnife
+  - UtilityKnife
+  - HandLabeler
+  - PersonalAI
+  - Whistle
 
 - type: loadoutGroup
   abstract: true
   id: TrinketsTreat
   loadouts:
   - LollipopBubblegum
+  - LollipopBlueRaspberry
+  - LollipopButterscotch
+  - LollipopSourApple
+  - LollipopStrawberry
+  - CandyBucket
+  - CandyBucketPailCat
+  - CandyBucketPailClown
+  - CandyBucketPailGhost
+  - CandyBucketPailSkeleton
 
 - type: loadoutGroup
   abstract: true
   id: TrinketsToy
   loadouts:
   - CardBoxSparot
+  - CardBoxSyndicate
+  - CardBoxBlack
+  - BookRandomStory
+  - PrizeBall
+  - CrayonWhite
+  - CrayonBlack
+  - CrayonRed
+  - CrayonOrange
+  - CrayonYellow
+  - CrayonGreen
+  - CrayonBlue
+  - CrayonPurple
+  - DiceBag
+  - Coin
+  - NewtonCradle
+  - TennisBall
+  - Football
 
 - type: loadoutGroup
   abstract: true
-  id: TrinketsCosmetic
+  id: TrinketsFigurine
+  loadouts:
+  - FigurineNukie
+  - FigurineWizard
+  - FigurineWizardFake
+  - FigurineSpaceDragon
+  - FigurineQueen
+  - FigurineRatKing
+  - FigurineRatServant
+  - FigurineMouse
+  - FigurineSlime
+  - FigurineRipley
+  - FigurineFireRipley
+  - FigurineDeathRipley
+  - FigurineDurand
+  - FigurineMarauder
+  - FigurineSeraph
+  - FigurineMauler
+  - FigurineOdysseus
+  - FigurinePhazon
+  - FigurineReticence
+  - FigurineClown
+  - FigurineMime
+
+- type: loadoutGroup
+  abstract: true
+  id: TrinketsInstrument
+  loadouts:
+  - AcousticGuitar
+  - Banjo
+  - Lyre
+  - Flute
+  - Clarinet
+  - Recorder
+  - PanFlute
+  - Ocarina
+  - Seashell
+  - Harmonica
+  - Trumpet
+  - MusicBox
+  - Kalimba
+  - Woodblock
+  - Violin
+  - Viola
+  - Microphone
+
+## Cosmetics (primarily worn trinkets)
+- type: loadoutGroup
+  abstract: true
+  id: CosmeticsJewelry
   loadouts:
   - CDDogtags
   - HeartLocket
   - GoldRing
   - SilverRing
+  - Wristwatch
+  - NecklaceChainSilver
+  - NecklaceChainGold
+  - NecklaceSilver
+  - NecklaceGold
+  - PendantGoldRuby
+
+## Hairpins
+- type: loadoutGroup
+  abstract: true
+  id: CosmeticsHairpins
+  loadouts:
+  - Hairpin
+  - HairpinClover
+  - HairpinButterfly
+  - HairpinMagnetic
+
+## Bows and Ribbons
+- type: loadoutGroup
+  abstract: true
+  id: CosmeticsRibbons
+  loadouts:
+  - BowtieRed
+  - BowtieBlack
+  - RibbonRed
+  - RibbonBlack
+  - BowBlack
+  - BowRed
+  - RibbonLargeBlack
+  - RibbonLargeRed
+  - RibbonTeddyRed
 
 - type: loadoutGroup
   abstract: true
-  id: TrinketsTowel
+  id: CosmeticsPridePin
+  loadouts:
+  - ClothingNeckLGBTPin
+  - ClothingNeckAllyPin
+  - ClothingNeckAromanticPin
+  - ClothingNeckAsexualPin
+  - ClothingNeckAroacePin
+  - ClothingNeckBisexualPin
+  - ClothingNeckGayPin
+  - ClothingNeckIntersexPin
+  - ClothingNeckLesbianPin
+  - ClothingNeckNonBinaryPin
+  - ClothingNeckPansexualPin
+  - ClothingNeckPluralPin
+  - ClothingNeckOmnisexualPin
+  - ClothingNeckGenderqueerPin
+  - ClothingNeckGenderfluidPin
+  - ClothingNeckTransPin
+  - ClothingNeckAutismPin
+  - ClothingNeckGoldAutismPin
+
+- type: loadoutGroup
+  abstract: true
+  id: CosmeticsTowel
   loadouts:
   - TowelColorGray
   - TowelColorBlack
@@ -173,19 +501,7 @@
   - TowelColorMime
   - TowelColorSilver
   - TowelColorGold
-
-- type: loadoutGroup
-  abstract: true
-  id: TrinketsInstrument
-  loadouts:
-  - AcousticGuitar
-  - Flute
-  - PanFlute
-  - Ocarina
-  - Harmonica
-  - MusicBox
-  - Kalimba
-  - Woodblock
+  - TowelColorWhite
 
 ## Clothes
 - type: loadoutGroup
@@ -257,3 +573,74 @@
   - BrownTurtleneckSkirt
   - MaroonTurtleneckSuit
   - MaroonTurtleneckSkirt
+
+## Goggles
+- type: loadoutGroup
+  abstract: true
+  id: SurplusGoggles
+  loadouts:
+  - SurpBallisticsB
+  - SurpBallisticsG
+  - SurpBallisticsY
+
+## Colored bags
+- type: loadoutGroup
+  abstract: true
+  id: ColoredBackpacks
+  loadouts:
+  - CommonBackpackBlue
+  - CommonBackpackBrown
+  - CommonBackpackGreen
+  - CommonBackpackOrange
+  - CommonBackpackPink
+  - CommonBackpackPurple
+  - CommonBackpackRed
+  - CommonBackpackTeal
+  - CommonBackpackYellow
+  - CommonBackpackWhite
+
+- type: loadoutGroup
+  abstract: true
+  id: ColoredSatchels
+  loadouts:
+  - CommonSatchelBlue
+  - CommonSatchelBrown
+  - CommonSatchelGreen
+  - CommonSatchelOrange
+  - CommonSatchelPink
+  - CommonSatchelPurple
+  - CommonSatchelRed
+  - CommonSatchelTeal
+  - CommonSatchelYellow
+  - CommonSatchelWhite
+
+- type: loadoutGroup
+  abstract: true
+  id: ColoredDuffels
+  loadouts:
+  - CommonDuffelBlue
+  - CommonDuffelBrown
+  - CommonDuffelGreen
+  - CommonDuffelOrange
+  - CommonDuffelPink
+  - CommonDuffelPurple
+  - CommonDuffelRed
+  - CommonDuffelTeal
+  - CommonDuffelYellow
+  - CommonDuffelWhite
+
+- type: loadoutGroup
+  abstract: true
+  id: ColoredPurses
+  loadouts:
+  - CommonPurseBlack
+  - CommonPurseBlue
+  - CommonPurseBrown
+  - CommonPurseGreen
+  - CommonPurseOrange
+  - CommonPursePink
+  - CommonPursePurple
+  - CommonPurseRed
+  - CommonPurseTeal
+  - CommonPurseYellow
+  - CommonPurseWhite

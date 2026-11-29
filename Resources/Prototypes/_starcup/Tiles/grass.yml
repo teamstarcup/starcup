@@ -9,7 +9,6 @@
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 1
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Planet/grass_cold/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Planet/grass_cold/single_edge.png
@@ -46,7 +45,6 @@
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 1
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Planet/grass_golden/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Planet/grass_golden/single_edge.png
@@ -60,6 +58,7 @@
 - type: tile
   id: FloorPlanetGrassBlue
   name: twilight grass
+  parent: FloorPlanetGrass
   sprite: /Textures/_starcup/Tiles/Planet/grass_twilight/grass.png
   variants: 4
   placementVariants:
@@ -67,7 +66,6 @@
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 1
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Planet/grass_twilight/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Planet/grass_twilight/single_edge.png
@@ -77,17 +75,11 @@
     East: /Textures/_starcup/Tiles/Planet/grass_twilight/double_edge.png
     North: /Textures/_starcup/Tiles/Planet/grass_twilight/double_edge.png
     West: /Textures/_starcup/Tiles/Planet/grass_twilight/double_edge.png
-  isSubfloor: true
-  footstepSounds:
-    collection: FootstepGrass
-  heatCapacity: 10000
-  indestructible: true
 
 - type: tile
   id: FloorPlanetGrassDarkEdges
   name: dark grass with edges
   parent: FloorGrassDark
-  edgeSpritePriority: 1
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Planet/grass_dark/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Planet/grass_dark/single_edge.png
@@ -102,7 +94,6 @@
   id: FloorPlanetGrassLightEdges
   name: light grass with edges
   parent: FloorGrassLight
-  edgeSpritePriority: 1
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Planet/grass_light/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Planet/grass_light/single_edge.png

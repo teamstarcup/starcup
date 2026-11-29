@@ -38,26 +38,28 @@
     drawdepth: WallMountedItems
 
 - type: entity
+  abstract: true
   parent: BaseWallmount
   id: BaseWallmountGlass
-  abstract: true
   components:
   - type: MeleeSound
     soundGroups:
       Brute:
         collection: GlassSmash
   - type: Damageable
-    damageContainer: StructuralInorganic
-    damageModifierSet: Glass
+    damageModifierSet: GlassMod
 
 - type: entity
+  abstract: true
   parent: BaseWallmount
   id: BaseWallmountMetallic
-  abstract: true
   components:
+  - type: MeleeSound
+    soundGroups:
+      Brute:
+        collection: MetalThud
   - type: Damageable
-    damageContainer: StructuralInorganic
-    damageModifierSet: StructuralMetallic
+    damageModifierSet: SteelMod
 
 - type: entity
   parent: BaseWallmountMetallic

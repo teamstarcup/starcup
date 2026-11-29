@@ -31,7 +31,7 @@
   id: Narcolepsy
   name: trait-narcolepsy-name
   description: trait-narcolepsy-desc
-  category: Disabilities
+  category: Narcolepsy # starcup: add weaker narcolepsy trait
   components:
     - type: Narcolepsy
       maxTimeBetweenIncidents: 600
@@ -64,8 +64,10 @@
   blacklist:
     components:
       - BorgChassis
-  components:
-    - type: Muted
+  specials:
+  - !type:ApplyStatusEffectSpecial
+    statusEffects:
+    - TraitStatusEffectMuted
 
 - type: trait
   id: Paracusia
@@ -88,7 +90,7 @@
   specials:
   - !type:ApplyStatusEffectSpecial
     statusEffects:
-    - PainNumbnessTraitStatusEffect
+    - TraitStatusEffectPainNumbness
 
 - type: trait
   id: Hemophilia
@@ -98,7 +100,7 @@
   specials:
   - !type:ApplyStatusEffectSpecial
     statusEffects:
-    - StatusEffectHemophiliaTrait
+    - TraitStatusEffectHemophilia
 
 - type: trait
   id: ImpairedMobility

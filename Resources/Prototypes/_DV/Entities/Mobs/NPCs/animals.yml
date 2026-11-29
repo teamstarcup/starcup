@@ -50,10 +50,8 @@
     speechSounds: FoxSpeechSounds
     allowedEmotes: ['CreatureScream', 'CreatureBark', 'CreatureWhimper', 'CreatureCough', 'Shake']
   - type: Vocal
-    sounds:
-      Unsexed: FoxSpeechEmotes
-    screamId: CreatureScream
-    screamAction: ActionEmitSound
+    emoteSounds: FoxSpeechEmotes
+    emoteAction: ActionCreatureScream
   - type: ReplacementAccent
     accent: FoxAccent
   - type: AutoEmote
@@ -104,7 +102,7 @@
     baseSprintSpeed : 5.0
   - type: NpcFactionMember
     factions:
-    - PetsNT
+    - Protector # starcup: no more hunting mice
   - type: Sprite
     drawdepth: Mobs
     sprite: _DV/Mobs/Pets/secdog.rsi
@@ -171,12 +169,10 @@
   - type: Speech
     speechVerb: Canine
     speechSounds: DogSpeechSounds
-    allowedEmotes: ['CreatureBark', 'CreatureSnarl', 'CreatureGrowl', 'CreatureWhimper', 'CreatureHowl', 'CreatureCough', 'Snuffle', 'Pant', 'Shake']
+    allowedEmotes: ['CreatureBark', 'CreatureSnarl', 'CreatureGrowl', 'CreatureWhimper', 'CreatureHowl', 'CreatureCough', 'CreatureSneeze', 'Snuffle', 'Pant', 'Shake']
   - type: Vocal
-    sounds:
-      Unsexed: LargeDogSpeechEmotes
-    screamId: CreatureBark
-    screamAction: ActionEmitSound
+    emoteSounds: LargeDogSpeechEmotes
+    emoteAction: ActionCreatureBark
   - type: ReplacementAccent
     accent: DogAccent
   - type: AutoEmote

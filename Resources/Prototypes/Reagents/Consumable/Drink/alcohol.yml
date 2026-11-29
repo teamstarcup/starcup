@@ -167,7 +167,7 @@
         damage:
           types:
             Poison: 0.02
-      - !type:HealthChange
+      - !type:EvenHealthChange
         conditions:
         - !type:ReagentCondition
           reagent: Ethanol
@@ -175,8 +175,7 @@
         - !type:MetabolizerTypeCondition
           type: [ Dwarf ]
         damage:
-          groups:
-            Brute: -0.1
+          Brute: -0.1
       - !type:Vomit
         probability: 0.04
         conditions:
@@ -282,7 +281,8 @@
       metabolites:
         Ethanol: 0.1
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 2
       - !type:HealthChange
         damage:
@@ -442,7 +442,8 @@
       metabolites:
         Ethanol: 0.12 # starcup: reduced from 0.6
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   fizziness: 0.8
 
@@ -483,7 +484,8 @@
       metabolites:
         Ethanol: 0.16 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -507,7 +509,8 @@
       metabolites:
         Ethanol: 0.35 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -546,7 +549,8 @@
       metabolites:
         Ethanol: 0.21 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -570,7 +574,8 @@
       metabolites:
         Ethanol: 0.27 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -655,7 +660,8 @@
       metabolites:
         Ethanol: 0.2 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -748,7 +754,8 @@
       metabolites:
         Ethanol: 0.13 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -807,7 +814,8 @@
       metabolites:
         Ethanol: 0.24 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -869,7 +877,8 @@
       metabolites:
         Ethanol: 0.2 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -913,7 +922,8 @@
       metabolites:
         Ethanol: 0.2 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -953,7 +963,8 @@
       metabolites:
         Ethanol: 0.19 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -976,17 +987,18 @@
       metabolites:
         Ethanol: 0.1
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 2
-      - !type:SatiateHunger
+      - !type:Satiate
+        satiationType: Hunger
         factor: -2
-      - !type:HealthChange
+      - !type:EvenHealthChange
         damage:
-          groups:
-            Burn: -1
-            Brute: -1
-            Airloss: -1
-            Toxin: -1
+          Burn: -1
+          Brute: -1
+          Airloss: -1
+          Toxin: -1
 
 - type: reagent
   id: DriestMartini
@@ -1027,7 +1039,8 @@
       metabolites:
         Ethanol: 0.2 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1051,7 +1064,8 @@
       metabolites:
         Ethanol: 0.17 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1184,7 +1198,8 @@
       metabolites:
         Ethanol: 0.4 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1305,7 +1320,8 @@
       metabolites:
         Ethanol: 0.2 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1363,7 +1379,8 @@
       metabolites:
         Ethanol: 0.32 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1387,7 +1404,8 @@
       metabolites:
         Ethanol: 0.36 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1427,7 +1445,8 @@
       metabolites:
         Ethanol: 0.27 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1487,7 +1506,8 @@
       metabolites:
         Ethanol: 0.16 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1511,7 +1531,8 @@
       metabolites:
         Ethanol: 0.25 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1533,32 +1554,6 @@
     Digestion:
       metabolites:
         Ethanol: 0.5
-
-- type: reagent
-  id: Neurotoxin
-  name: reagent-name-neurotoxin
-  parent: BaseAlcohol
-  desc: reagent-desc-neurotoxin
-  physicalDesc: reagent-physical-desc-pungent
-  flavor: neurotoxin
-  color: "#2E2E61"
-  metamorphicSprite:
-    sprite: Objects/Consumable/Drinks/neurotoxinglass.rsi
-    state: icon_empty
-  metamorphicMaxFillLevels: 5
-  metamorphicFillBaseName: fill-
-  metamorphicChangeColor: false
-  metabolisms:
-    Digestion:
-      metabolites:
-        Ethanol: 0.5
-      effects:
-      - !type:SatiateThirst
-        factor: 2
-      - !type:HealthChange
-        damage:
-          types:
-            Poison: 1
 
 - type: reagent
   id: Painkiller
@@ -1704,11 +1699,11 @@
       metabolites:
         Ethanol: 0.18 # starcup: decreased from 0.3
       effects:
-        - !type:GenericStatusEffect
-          key: RatvarianLanguage
-          component: RatvarianLanguage
-        - !type:SatiateThirst
-          factor: 2
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectRatvarianLanguage
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
 
 - type: reagent
   id: Silencer
@@ -1727,10 +1722,10 @@
   metabolisms:
     Digestion:
       effects:
-      - !type:GenericStatusEffect
-        key: Muted
-        component: Muted
-      - !type:SatiateThirst
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectMuted
+      - !type:Satiate
+        satiationType: Thirst
         factor: 2
 
 - type: reagent
@@ -1801,7 +1796,8 @@
       metabolites:
         Ethanol: 0.13 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1845,7 +1841,8 @@
       metabolites:
         Ethanol: 0.13 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1889,7 +1886,8 @@
       metabolites:
         Ethanol: 0.19 # increased from 0.12
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
   # end starcup
 
@@ -1988,9 +1986,9 @@
   fizziness: 0.4
 
 - type: reagent
+  parent: BaseAlcohol
   id: WhiteGilgamesh
   name: reagent-name-white-gilgamesh
-  parent: BaseDrink
   desc: reagent-desc-white-gilgamesh
   physicalDesc: reagent-physical-desc-creamy
   flavor: white-gilgamesh
@@ -2040,7 +2038,8 @@
         Ethanol: 0.13 # starcup: decreased from 0.2
         Caffeine: 0.1 # starcup: replacement for theobromine
       effects:
-        - !type:SatiateThirst
+        - !type:Satiate
+          satiationType: Thirst
           factor: 1
         - !type:ModifyStatusEffect
           effectProto: StatusEffectDrowsiness
@@ -2068,7 +2067,8 @@
         Ethanol: 0.12 # starcup: decreased from 0.3
         Caffeine: 0.1 # starcup: replacement for theobromine
       effects:
-        - !type:SatiateThirst
+        - !type:Satiate
+          satiationType: Thirst
           factor: 1
         - !type:ModifyStatusEffect
           effectProto: StatusEffectDrowsiness
@@ -2096,7 +2096,8 @@
         Ethanol: 0.12 # starcup: down from 0.2
         Caffeine: 0.1 # starcup: replacement for theobromine
       effects:
-        - !type:SatiateThirst
+        - !type:Satiate
+          satiationType: Thirst
           factor: 1
         - !type:ModifyStatusEffect
           effectProto: StatusEffectDrowsiness
@@ -2124,7 +2125,8 @@
         Ethanol: 0.22 # starcup: decreased from 0.3
         Caffeine: 0.1 # starcup: replacement for theobromine
       effects:
-        - !type:SatiateThirst
+        - !type:Satiate
+          satiationType: Thirst
           factor: 1
         - !type:ModifyStatusEffect
           effectProto: StatusEffectDrowsiness
@@ -2152,7 +2154,8 @@
         Ethanol: 0.13 # starcup: decreased from 0.14
         Caffeine: 0.1 # starcup: replacement for theobromine
       effects:
-        - !type:SatiateThirst
+        - !type:Satiate
+          satiationType: Thirst
           factor: 1
         - !type:ModifyStatusEffect
           effectProto: StatusEffectDrowsiness
@@ -2180,7 +2183,8 @@
         Ethanol: 0.12 # starcup: decreased from 0.3
         Caffeine: 0.1 # starcup: replacement for theobromine
       effects:
-        - !type:SatiateThirst
+        - !type:Satiate
+          satiationType: Thirst
           factor: 1
         - !type:ModifyStatusEffect
           effectProto: StatusEffectDrowsiness
@@ -2265,10 +2269,10 @@
       metabolites:
         Ethanol: 0.14
       effects:
-      - !type:GenericStatusEffect
-        key: Muted
-        component: Muted
-      - !type:SatiateThirst
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectMuted
+      - !type:Satiate
+        satiationType: Thirst
         factor: 2
 
 - type: reagent
@@ -2319,7 +2323,8 @@
         damage:
           types:
             Poison: .5
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 1
 
 - type: reagent
@@ -2475,7 +2480,8 @@
       metabolites:
         Ethanol: 0.9
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: 3
       - !type:Drunk
         boozePower: 10

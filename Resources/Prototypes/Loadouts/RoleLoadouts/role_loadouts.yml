@@ -11,8 +11,10 @@
 # - Eyewear/Glasses
 # - PDA
 # - Accessibility
+# - Cosmetics
 # - Trinkets
 # - Job Trinkets
+# - Plushies
 # - Other Job Items (golden plunger, instruments, janitor flashlight, etc)
 # - Survival
 # - GroupSpeciesBreathTool
@@ -31,8 +33,10 @@
   - CommandEyewear # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - CaptainJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
 
 - type: roleLoadout
@@ -47,8 +51,10 @@
   - CommandEyewear # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - HoPJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -79,8 +85,10 @@
   - PassengerID # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - PassengerJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   # - GroupTankHarness # starcup: removed for conflicting with new outer clothing options
 
@@ -88,7 +96,7 @@
   id: JobBartender
   groups:
   - BartenderHead
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - BartenderJumpsuit
   - CommonBackpack
   - BartenderOuterClothing
@@ -96,8 +104,10 @@
   - BartenderEyewear # starcup
   - BartenderID # starcup
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - BartenderJobTrinkets
+  - Plushies # starcup
   - Survival
   - GroupSpeciesBreathTool
   - GroupTankHarness
@@ -106,7 +116,7 @@
   id: JobServiceWorker
   groups:
   - ServiceWorkerHead # starcup, this got removed for some reason
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - ServiceWorkerJumpsuit # starcup, replaces BartenderJumpsuit
   - CommonBackpack
   - ServiceWorkerOuterClothing # starcup
@@ -114,8 +124,10 @@
   - ServiceWorkerEyewear # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ServiceWorkerJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -133,24 +145,29 @@
   - ChefID # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ChefJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
 - type: roleLoadout
   id: JobLibrarian
   groups:
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - LibrarianJumpsuit
   - CommonBackpack
   - LibrarianOuterClothing # starcup
   - LibrarianShoes # starcup
   - Glasses
+  # - AssistiveItems
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - LibrarianJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -163,10 +180,13 @@
   - LawyerOuterClothing # starcup
   - LawyerShoes # starcup
   - Glasses
+  - LawyerID # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - LawyerJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -183,10 +203,13 @@
   - ChaplainShoes # starcup
   - ChaplainPDAstarcup
   - Glasses
+  # - AssistiveItems
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ChaplainJobTrinkets # starcup
+  - Plushies # starcup
   - ChaplainRelic # starcup
   #- ChaplainBible # starcup: removed due to bible rework
   - GroupSpeciesBreathTool
@@ -196,7 +219,7 @@
   id: JobJanitor
   groups:
   - JanitorHead
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - JanitorJumpsuit
   - JanitorBelt # starcup
   - CommonBackpack
@@ -206,8 +229,10 @@
   - Glasses
   - JanitorID # starcup
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - JanitorJobTrinkets
+  - Plushies # starcup
   - JanitorLight # starcup: adds a choice between flashlights/lanterns. who goers there
   - Survival
   - GroupSpeciesBreathTool
@@ -223,10 +248,13 @@
   - BotanistOuterClothing
   - BotanistShoes # starcup
   - Glasses
+  - BotanistID # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - BotanistJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -236,7 +264,7 @@
   groups:
   - ClownHead
   - ClownMask # starcup
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - ClownJumpsuit
   - ClownBackpack
   - ClownOuterClothing
@@ -244,8 +272,10 @@
   - Glasses
   - ClownID # starcup
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ClownJobTrinkets
+  - Plushies # starcup
   - SurvivalClown
   - GroupTankHarness
 
@@ -255,7 +285,7 @@
   groups:
   - MimeHead
   - MimeMask
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - MimeJumpsuit
   - MimeBelt
   - MimeBackpack
@@ -264,24 +294,30 @@
   - Glasses
   - SurvivalMime
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - MimeJobTrinkets # starcup
+  - Plushies # starcup
   - GroupTankHarness
 
 - type: roleLoadout
   id: JobMusician
   canCustomizeName: true
   groups:
-  - Scarfs # starcup
+  - MusicianHead # starcup
+  - NeckFashionable # starcup
   - MusicianJumpsuit
   - CommonBackpack
   - MusicianOuterClothing
+  - MusicianGloves # starcup
   - MusicianShoes # starcup
   - MusicianEyewear # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - MusicianJobTrinkets # starcup
+  - Plushies # starcup
   - Instruments
   - GroupSpeciesBreathTool
   - GroupTankHarness
@@ -295,12 +331,16 @@
   - QuartermasterJumpsuit
   - CargoTechnicianBackpack
   - QuartermasterOuterClothing
+  - LogisticsGloves # starcup
   - QuartermasterShoes
   - Glasses
+  # - AssistiveItems
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - LogisticsOfficerJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -312,13 +352,16 @@
   - CargoTechnicianJumpsuit
   - CargoTechnicianBackpack
   - CargoTechnicianOuterClothing
+  - LogisticsGloves # starcup
   - CargoTechnicianShoes
   - Glasses
   - CargoTechnicianID
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - CargoTechnicianJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -333,8 +376,10 @@
   - SalvageSpecialistID # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - SalvageSpecialistJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -348,10 +393,13 @@
   - StationEngineerBackpack
   - ChiefEngineerOuterClothing
   - ChiefEngineerShoes
+  # - AssistiveItems
   - SurvivalExtended
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ChiefEngineerJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -366,8 +414,10 @@
   - Glasses # starcup
   - SurvivalExtended
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - TechnicalAssistantJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -381,10 +431,13 @@
   - StationEngineerOuterClothing
   - StationEngineerShoes
   - StationEngineerID
+  # - AssistiveItems
   - SurvivalExtended
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - StationEngineerJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -400,8 +453,10 @@
   - AtmosphericTechnicianID # starcup
   - SurvivalExtended
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - AtmosphericTechnicianJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -417,10 +472,13 @@
   - ScientistGloves
   - ResearchDirectorShoes
   - Glasses
+  # - AssistiveItems
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ResearchDirectorJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -438,8 +496,10 @@
   - ScientistPDA
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ScientistJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -452,10 +512,13 @@
   - ResearchAssistantOuterClothing # starcup
   - ScientistShoes # starcup
   - Glasses
+  # - AssistiveItems
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ResearchAssistantJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -475,8 +538,10 @@
   - SecurityEyewear # starcup
   - SurvivalSecurity
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - HeadofSecurityJobTrinkets
+  - Plushies # starcup
   - SecurityAllFirearm # starcup
   - SecurityAllAmmo # starcup
   - GroupSpeciesBreathToolSecurity
@@ -495,8 +560,10 @@
   - SecurityEyewear # starcup
   - SurvivalSecurity
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - WardenJobTrinkets
+  - Plushies # starcup
   - SecurityAllFirearm # starcup
   - SecurityAllAmmo # starcup
   - GroupSpeciesBreathToolSecurity
@@ -516,8 +583,10 @@
   - SecurityPDA
   - SurvivalSecurity
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - SecurityJobTrinkets
+  - Plushies # starcup
   - SecurityFirearm # starcup
   - SecurityFirearmAmmo # starcup
   - GroupSpeciesBreathToolSecurity
@@ -532,11 +601,13 @@
   - DetectiveOuterClothing
   - SecurityGloves # starcup
   - DetectiveShoes # starcup
-  - SecurityEyewear # starcup
+  - DetectiveEyewear # starcup
   - SurvivalSecurity
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - DetectiveJobTrinkets
+  - Plushies # starcup
   - SecurityRevolverFirearm # starcup
   - SecurityRevolverAmmo # starcup
   - GroupSpeciesBreathToolSecurity
@@ -554,30 +625,37 @@
   - SecurityEyewear # starcup
   - SurvivalSecurity
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - SecurityCadetJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathToolSecurity
 
 # Wildcards
 - type: roleLoadout
   id: JobReporter
   groups:
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - ReporterJumpsuit
+  - ReporterHead
+  - ReporterOuterClothing
   - CommonBackpack
   - ReporterShoes # starcup
   - ReporterEyewear # starcup
+  - ReporterID # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - ReporterJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
 - type: roleLoadout
   id: JobPsychologist
   groups:
-  - Scarfs # starcup
+  - NeckFashionable # starcup
   - PsychologistJumpsuit
   - PsychologistBackpack # starcup
   - PsychologistShoes # starcup
@@ -585,10 +663,27 @@
   - PsychologistID # starcup
   - Survival
   - Accessibility # starcup
+  - Cosmetics # starcup
   - Trinkets
   - PsychologistJobTrinkets # starcup
+  - Plushies # starcup
   - GroupSpeciesBreathTool
   - GroupTankHarness
+
+- type: roleLoadout
+  id: JobTramDriver
+  groups:
+  - GroupTankHarness
+  - CommonBackpack
+  - TramDriverJumpsuit
+  - TramDriverOuterClothing #Vest and such
+  - TramDriverHat
+  - TramDriverGloves
+  - Glasses
+  - Survival
+  - Trinkets
+  #- TramDriverJobTrinkets
+  - GroupSpeciesBreathTool
 
 # These loadouts are used for non-crew spawns, like off-station antags and event mobs
 # They will be used without player configuration, thus they will only ever apply what is forced by MinLimit
@@ -625,6 +720,13 @@
   id: RoleSurvivalExtended
   groups:
   - SurvivalExtended
+  - GroupSpeciesBreathTool
+  - GroupTankHarness
+
+- type: roleLoadout
+  id: RoleSurvivalExtendedAntag # Used by antagonists that spawn off-station (e.g wizards)
+  groups:
+  - SurvivalExtendedAntag
   - GroupSpeciesBreathTool
   - GroupTankHarness
 
@@ -666,6 +768,12 @@
   groups:
   - GroupEVATank
   - SurvivalExtended
+
+- type: roleLoadout
+  id: RoleSurvivalEVAAntag # Used by antagonists that spawn off-station AND in space (e.g ninjas)
+  groups:
+  - GroupEVATank
+  - SurvivalExtendedAntag
 
 - type: roleLoadout
   id: RoleSurvivalSpaceNinja

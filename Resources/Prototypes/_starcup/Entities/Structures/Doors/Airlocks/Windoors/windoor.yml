@@ -1,96 +1,155 @@
+  # Command
+
+## Captain
 - type: entity
-  parent: WindoorSecureServiceLocked
-  id: WindoorSecureBoxerLocked
-  suffix: Boxer, Locked
+  parent: WindoorCommandLocked
+  id: WindoorCaptainLocked
+  suffix: Captain, Locked
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsBoxer ]
+      board: [ DoorElectronicsCaptain ]
 
+## Chief Engineer
 - type: entity
-  parent: WindoorSecureSecurityLocked
-  id: WindoorSecureBrigmedicLocked
-  suffix: Combat Medic, Locked
+  parent: WindoorCommandLocked
+  id: WindoorChiefEngineerLocked
+  suffix: ChiefEngineer, Locked
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsBrigmedic ]
+      board: [ DoorElectronicsChiefEngineer ]
 
+## CMO
 - type: entity
-  parent: WindoorSecureServiceLocked
-  id: WindoorSecureClownLocked
-  suffix: Clown, Locked
+  parent: WindoorCommandLocked
+  id: WindoorChiefMedicalOfficerLocked
+  suffix: ChiefMedicalOfficer, Locked
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsClown ]
+      board: [ DoorElectronicsChiefMedicalOfficer ]
 
+## HoS
 - type: entity
-  parent: WindoorSecureServiceLocked
-  id: WindoorSecureHydroponicsLocked
-  suffix: Hydroponics, Locked
+  parent: WindoorCommandLocked
+  id: WindoorHeadOfSecurityLocked
+  suffix: HeadOfSecurity, Locked
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsHydroponics ]
+      board: [ DoorElectronicsHeadOfSecurity ]
 
+## Chief Engineer
 - type: entity
-  parent: WindoorSecureServiceLocked
-  id: WindoorSecureLibraryLocked
-  suffix: Library, Locked
+  parent: WindoorCommandLocked
+  id: WindoorQuartermasterLocked
+  suffix: Quartermaster, Locked
   components:
   - type: ContainerFill
     containers:
-      board: [ DoorElectronicsLibrary ]
+      board: [ DoorElectronicsQuartermaster ]
 
-- type: entity
-  parent: WindoorSecureServiceLocked
-  id: WindoorSecureMimeLocked
-  suffix: Mime, Locked
-  components:
-  - type: ContainerFill
-    containers:
-      board: [ DoorElectronicsMime ]
+  # Medical
 
+## Paramedic
 - type: entity
-  parent: WindoorSecureServiceLocked
-  id: WindoorSecureMusicianLocked
-  suffix: Musician, Locked
-  components:
-  - type: ContainerFill
-    containers:
-      board: [ DoorElectronicsMusician ]
-
-- type: entity
-  parent: WindoorSecureSecurityLocked
-  id: WindoorSecureParamedicLocked
+  parent: WindoorSecurityLocked
+  id: WindoorParamedicLocked
   suffix: Paramedic, Locked
   components:
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsParamedic ]
 
+## Psychologist
 - type: entity
-  parent: WindoorSecureMedicalLocked
-  id: WindoorSecurePsychologistLocked
+  parent: WindoorMedicalLocked
+  id: WindoorPsychologistLocked
   suffix: Psychologist, Locked
   components:
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsPsychologist ]
 
+  # Security
+
+## Combat Medic
 - type: entity
-  parent: WindoorSecureServiceLocked
-  id: WindoorSecureReporterLocked
+  parent: WindoorSecurityLocked
+  id: WindoorBrigmedicLocked
+  suffix: Combat Medic, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsBrigmedic ]
+
+  # Service
+
+## Boxer
+- type: entity
+  parent: WindoorServiceLocked
+  id: WindoorBoxerLocked
+  suffix: Boxer, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsBoxer ]
+
+## Clown
+- type: entity
+  parent: WindoorServiceLocked
+  id: WindoorClownLocked
+  suffix: Clown, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsClown ]
+
+## Librarian
+- type: entity
+  parent: WindoorServiceLocked
+  id: WindoorLibraryLocked
+  suffix: Library, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsLibrary ]
+
+## Mime
+- type: entity
+  parent: WindoorServiceLocked
+  id: WindoorMimeLocked
+  suffix: Mime, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsMime ]
+
+## Musician
+- type: entity
+  parent: WindoorServiceLocked
+  id: WindoorMusicianLocked
+  suffix: Musician, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsMusician ]
+
+## Reporter
+- type: entity
+  parent: WindoorServiceLocked
+  id: WindoorReporterLocked
   suffix: Reporter, Locked
   components:
   - type: ContainerFill
     containers:
       board: [ DoorElectronicsReporter ]
 
+  # SyndComm
 - type: entity
-  parent: WindoorSecureCommandLocked
-  id: WindoorSecureSyndicateCommunicationsLocked
+  parent: WindoorCommandLocked
+  id: WindoorSyndicateCommunicationsLocked
   suffix: Syndicate Communications, Locked
   components:
   - type: ContainerFill

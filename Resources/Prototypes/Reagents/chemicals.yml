@@ -170,16 +170,18 @@
   color: "#434b4d"
   boilingPoint: 2962.0
   meltingPoint: 1638.0
+# begin starcup - MKCs can get "drunk"
   metabolisms:
     Bloodstream:
       effects:
       - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrunk
+        effectProto: StatusEffectMalfunctioning
         time: 6
         type: Add
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ MKC ]
+# end starcup
 
 - type: reagent
   id: SodiumPolyacrylate
@@ -191,7 +193,8 @@
   metabolisms:
     Bloodstream:
       effects:
-      - !type:SatiateThirst
+      - !type:Satiate
+        satiationType: Thirst
         factor: -5 # This is basically industrial dessicant
       - !type:PopupMessage
         visualType: MediumCaution
@@ -219,11 +222,9 @@
   metabolisms:
     Bloodstream:
       effects:
-      - !type:HealthChange
+      - !type:EvenHealthChange
         damage:
-          groups:
-            Brute: -4
-      - !type:GenericStatusEffect
-        key: Adrenaline
-        component: IgnoreSlowOnDamage
+          Brute: -4
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectAdrenaline
         time: 120

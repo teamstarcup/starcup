@@ -9,13 +9,13 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DV.Weather;
 
-public sealed class WeatherSchedulerSystem : EntitySystem
+public sealed partial class WeatherSchedulerSystem : EntitySystem
 {
-    [Dependency] private readonly IChatManager _chat = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly SharedWeatherSystem _weather = default!;
+    [Dependency] private IChatManager _chat = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    // [Dependency] private IPrototypeManager _proto = default!; // starcup: unused
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private SharedWeatherSystem _weather = default!;
 
     public override void Update(float frameTime)
     {
@@ -41,10 +41,10 @@ public sealed class WeatherSchedulerSystem : EntitySystem
                 var ending = comp.NextUpdate;
                 // crossfade weather so as one ends the next starts
                 if (HasWeather(comp, comp.Stage - 1))
-                    ending += WeatherComponent.ShutdownTime;
+                    ending += SharedWeatherSystem.ShutdownTime;
                 if (HasWeather(comp, comp.Stage + 1))
-                    ending += WeatherComponent.StartupTime;
-                _weather.SetWeather(mapId, _proto.Index(weather), ending);
+                    ending += SharedWeatherSystem.StartupTime;
+                _weather.TrySetWeather(mapId, weather, out _, ending);
             }
 
             if (stage.Message is {} message)

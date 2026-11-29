@@ -92,7 +92,7 @@ marking-GauzeMothUpperArmLeft-gauze_moth_upperarm_l = Insectoid Gauze Forearm Wr
 marking-GauzeMothUpperArmLeft = Insectoid Gauze Forearm Wrap (Left)
 
 marking-GauzeMothUpperLegRight-gauze_moth_upperleg_r = Insectoid Gauze Thigh Wrap (Right)
-marking-GauzeMothUpperLegRight = Insectoid Insectoid Gauze Thigh Wrap (Right)
+marking-GauzeMothUpperLegRight = Insectoid Gauze Thigh Wrap (Right)
 
 marking-GauzeMothUpperLegLeft-gauze_moth_upperleg_l = Insectoid Gauze Thigh Wrap (Left)
 marking-GauzeMothUpperLegLeft = Insectoid Gauze Thigh Wrap (Left)
@@ -102,4 +102,50 @@ marking-GauzeMothLowerLegRight = Insectoid Gauze Shin Wrap (Right)
 
 marking-GauzeMothLowerLegLeft-gauze_moth_lowerleg_l = Insectoid Gauze Shin Wrap (Left)
 marking-GauzeMothLowerLegLeft = Insectoid Gauze Shin Wrap (Left)
+
+# starcup - renamed vulpkanin to vulpekin
+marking-GauzeVulpStomach-gauze_vulp_abdomen = Vulpekin Gauze Stomach Wrap
+marking-GauzeVulpStomach = Vulpekin Gauze Stomach Wrap
+
+marking-GauzeVulpBlindfold-gauze_vulp_blindfold = Vulpekin Blindfold
+marking-GauzeVulpBlindfold = Vulpekin Blindfold
+
+marking-GauzeVulpBoxerwrapLeft-gauze_vulp_boxerwrap_l = Vulpekin Gauze Hand Wrap (Left)
+marking-GauzeVulpBoxerwrapLeft = Vulpekin Gauze Hand Wrap (Left)
+
+marking-GauzeVulpBoxerwrapRight-gauze_vulp_boxerwrap_r = Vulpekin Gauze Hand Wrap (Right)
+marking-GauzeVulpBoxerwrapRight = Vulpekin Gauze Hand Wrap (Right)
+
+marking-GauzeVulpHead-gauze_vulp_head = Vulpekin Gauze Head Wrap
+marking-GauzeVulpHead = Vulpekin Gauze Head Wrap
+
+marking-GauzeVulpLeftArm-gauze_vulp_leftarm = Vulpekin Gauze Arm Wrap (Left)
+marking-GauzeVulpLeftArm = Vulpekin Gauze Arm Wrap (Left)
+
+marking-GauzeVulpLefteyePatch-gauze_vulp_lefteye_2 = Vulpekin Gauze Eyepatch (Left)
+marking-GauzeVulpLefteyePatch = Vulpekin Gauze Eyepatch (Left)
+
+marking-GauzeVulpLowerArmRight-gauze_vulp_lowerarm_r = Vulpekin Gauze Wrist Wrap (Right)
+marking-GauzeVulpLowerArmRight = Vulpekin Gauze Wrist Wrap (Right)
+
+marking-GauzeVulpLowerLegLeft-gauze_vulp_lowerleg_l = Vulpekin Gauze Ankle Wrap (Left)
+marking-GauzeVulpLowerLegLeft = Vulpekin Gauze Ankle Wrap (Left)
+
+marking-GauzeVulpLowerLegRight-gauze_vulp_lowerleg_r = Vulpekin Gauze Ankle Wrap (Right)
+marking-GauzeVulpLowerLegRight = Vulpekin Gauze Ankle Wrap (Right)
+
+marking-GauzeVulpRighteyePatch-gauze_vulp_righteye_2 = Vulpekin Gauze Eyepatch (Right)
+marking-GauzeVulpRighteyePatch = Vulpekin Gauze Eyepatch (Right)
+
+marking-GauzeVulpShoulder-gauze_vulp_shoulder = Vulpekin Gauze Shoulder Sling
+marking-GauzeVulpShoulder = Vulpekin Gauze Shoulder Sling
+
+marking-GauzeVulpUpperArmRight-gauze_vulp_upperarm_r = Vulpekin Gauze Forearm Wrap (Right)
+marking-GauzeVulpUpperArmRight = Vulpekin Gauze Forearm Wrap (Right)
+
+marking-GauzeVulpUpperLegLeft-gauze_vulp_upperleg_l = Vulpekin Gauze Thigh Wrap (Left)
+marking-GauzeVulpUpperLegLeft = Vulpekin Gauze Thigh Wrap (Left)
+
+marking-GauzeVulpUpperLegRight-gauze_vulp_upperleg_r = Vulpekin Gauze Thigh Wrap (Right)
+marking-GauzeVulpUpperLegRight = Vulpekin Gauze Thigh Wrap (Right)
 

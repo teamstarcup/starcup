@@ -31,6 +31,10 @@
       - id: ClothingShoeSlippersDuck
       - id: ClothingUnderSocksBee
       - id: ClothingUnderSocksCoder
+      - id: ClothingUnderSocksCoderValid
+      - id: ClothingHandsCoderValidWarmers
+      - id: ClothingHandsArmWarmersFingerlessValid
+      - id: ClothingHandsArmWarmersFingerless
       - id: ClothingHeadHatSquid
       # Animal Masks
       - !type:GroupSelector
@@ -91,10 +95,29 @@
       - id: ClothingShoesTourist
       - id: ClothingUniformJumpsuitLoungewear
       - id: ClothingHeadHatCowboyRed
+      # begin starcup: corporate jackets
+      - id: ClothingCorpoJacketDiscountDans
+      - id: ClothingCorpoJacketGilthari
+      - id: ClothingCorpoJacketHephaestus
+      - id: ClothingCorpoJacketScarab
+      - id: ClothingCorpoJacketStarship
+      - id: ClothingCorpoJacketBishop
+      - !type:GroupSelector # rarer than the other jackets but not rare enouch for the uncommon thing
+        children:
+        - id: ClothingCorpoJacketCybersun
+        - id: ClothingCorpoJacketCybersunChalice
+        - id: ClothingCorpoJacketHawkmoon
+        - id: ClothingCorpoJacketInterdyne
+        - id: ClothingCorpoJacketElectra
+        - id: ClothingCorpoJacketDonkChef
+        - id: ClothingCorpoJacketDonkRoboticist
+        - id: ClothingCorpoJacketFPA
+      # end starcup
     # Uncommon Group
     - !type:GroupSelector
       weight: 23
       children:
+      - id: TravelCamera
       - id: ClothingNeckCloakHerald
       - id: ClothingHeadHelmetTemplar
       # Cloaks
@@ -117,6 +140,7 @@
       - id: ToyFigurineSkeleton
       - id: MysteryFigureBox
       - id: MysterySpaceBladeBox # starcup
+      - id: HairComb # starcup
       # Cult
       - !type:AllSelector
         children:
@@ -130,6 +154,7 @@
       - id: ClothingHeadHatOutlawHat
       - id: ClothingHeadHatUshanka
       - id: ClothingHeadHatBunny
+      - id: ClothingMaskKitsune # starcup
       - id: ClothingMaskNeckGaiter
       - id: ClothingNeckScarfStripedZebra
       - id: ClothingOuterGhostSheet
@@ -161,17 +186,25 @@
       # begin starcup: candy buckets
       - !type:GroupSelector
         children:
-        - id: CandyBucketPailPlainRandom
-        - id: CandyBucketPailSmileyRandom
         - id: CandyBucketPailCat
         - id: CandyBucketPailClown
         - id: CandyBucketPailGhost
         - id: CandyBucketPailPumpkin
         - id: CandyBucketPailSkeleton
+      # cheap jewelry
+      - !type:GroupSelector
+        children:
+        - id: ClothingHeadHatPinClover
+        - id: ClothingHeadHatPinButterfly
+        - id: ClothingNeckNecklacePendantGoldRuby
+        - id: ClothingNeckBellCollar
+        - id: ClothingNeckCowBellCollar
+        - id: ClothingHeadHatCuteTiara
+        - id: RandomGlorb
       # end starcup
     # Rare Group
     - !type:GroupSelector
-      weight: 2
+      weight: 15
       children:
       - id: DrinkMugDog
       - id: CigarGold
@@ -179,6 +212,7 @@
       - id: WristwatchGold
       - id: RubberStampGreytide
       - id: MysteryLighterBox
+      - id: PrizeBall # starcup
 
 - type: entity
   name: Maint Loot Spawner
@@ -363,6 +397,20 @@
       # begin starcup: add misc. tools & tweaks
       - id: CrashAxe
       - id: BrushAxe
+      - !type:NestedSelector
+        tableId: FencingWeaponsTable
+      - !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: BowTrainingBlue
+          - id: BowTrainingRed
+          - id: BowTrainingGreen
+          - id: BowTrainingYellow
+        - !type:GroupSelector
+          children:
+          - id: ClothingBeltQuiverTrainingFilled
+          - id: ClothingBeltQuiverBlueTrainingFilled
       # end starcup
     # Rare Group
     - !type:GroupSelector
@@ -392,6 +440,8 @@
       - id: ClothingHandsKnuckleDusters
       - !type:NestedSelector
         tableId: AllToyWeaponsTable
+      - !type:NestedSelector
+        tableId: FencingWeaponsSheathedTable
 
 - type: entity
   name: Maint Loot Spawner
@@ -415,16 +465,16 @@
   id: MaintenancePlantSpawner
   parent: MarkerBase
   components:
-    - type: Sprite
-      layers:
-        - state: red
-        - sprite: Objects/Misc/spaceshroom.rsi
-          state: structure
-    - type: RandomSpawner
-      prototypes:
-        - Spaceshroom
-      chance: 0.6
-      offset: 0.0
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: Objects/Misc/spaceshroom.rsi
+        state: structure
+  - type: EntityTableSpawner
+    table:
+      id: Spaceshroom
+      prob: 0.6
+    offset: 0.0
 
 
 - type: entityTable

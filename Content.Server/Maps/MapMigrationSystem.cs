@@ -1,4 +1,4 @@
-﻿using System.Diagnostics.CodeAnalysis;
+using System.Diagnostics.CodeAnalysis;
 using System.IO;
 using System.Linq;
 using Robust.Shared.ContentPack;
@@ -15,13 +15,11 @@ namespace Content.Server.Maps;
 /// <summary>
 ///     Performs basic map migration operations by listening for engine <see cref="MapLoaderSystem"/> events.
 /// </summary>
-public sealed class MapMigrationSystem : EntitySystem
+public sealed partial class MapMigrationSystem : EntitySystem
 {
-#if DEBUG
-    [Dependency] private readonly IPrototypeManager _protoMan = default!;
-#endif
-    [Dependency] private readonly IResourceManager _resMan = default!;
+    [Dependency] private IResourceManager _resMan = default!;
 
+    private const string MigrationFile = "/migration.yml";
     private const string MigrationDir = "/Migrations/"; // DeltaV - dir instead of a single file
 
     public override void Initialize()
@@ -48,7 +46,7 @@ public sealed class MapMigrationSystem : EntitySystem
             {
                 var newId = ((ValueDataNode) node).Value;
                 if (!string.IsNullOrEmpty(newId) && newId != "null")
-                    DebugTools.Assert(_protoMan.HasIndex<EntityPrototype>(newId),
+                    DebugTools.Assert(ProtoMan.HasIndex<EntityPrototype>(newId),
                         $"{newId} is not an entity prototype.");
             }
         }
@@ -78,6 +76,7 @@ public sealed class MapMigrationSystem : EntitySystem
         // Begin DeltaV Changes - rewrote single path to finding files in a directory
         var files = _resMan.ContentFindFiles(MigrationDir)
             .Where(f => f.ToString().EndsWith(".yml"))
+            .Prepend(new ResPath(MigrationFile))
             .ToList();
 
         if (files.Count == 0)

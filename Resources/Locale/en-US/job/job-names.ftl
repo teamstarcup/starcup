@@ -39,10 +39,7 @@ job-name-musician = Musician
 job-name-paramedic = Paramedic
 job-name-passenger = Passenger
 job-name-psychologist = Psychologist
-# begin starcup
-#job-name-qm = Quartermaster
-job-name-qm = Logistics Officer
-# end starcup
+job-name-qm = Quartermaster
 job-name-rd = Research Director
 job-name-reporter = Reporter
 job-name-research-assistant = Research Assistant
@@ -52,6 +49,7 @@ job-name-security = Security Officer
 job-name-serviceworker = Service Worker
 job-name-station-ai = Station AI
 job-name-technical-assistant = Technical Assistant
+job-name-tram-driver = Tram Driver
 job-name-visitor = Visitor
 job-name-warden = Warden
 
@@ -64,6 +62,7 @@ job-name-no-id = No ID
 job-name-prisoner = Prisoner
 job-name-roboticist = Roboticist
 job-name-unknown = Unknown
+job-name-sus = Sus
 job-name-virologist = Virologist
 job-name-zookeeper = Zookeeper
 
@@ -116,10 +115,7 @@ JobMusician = Musician
 JobParamedic = Paramedic
 JobPassenger = Passenger
 JobPsychologist = Psychologist
-# begin starcup
-#JobQuartermaster = Quartermaster
-JobQuartermaster = Logistics Officer
-# end starcup
+JobQuartermaster = Quartermaster
 JobReporter = Reporter
 JobResearchAssistant = Research Assistant
 JobResearchDirector = Research Director

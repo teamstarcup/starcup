@@ -1,0 +1,60 @@
+- type: entity
+  parent: BasePlant
+  id: RosePlants
+  name: rose bush
+  components:
+  - type: Sprite
+    sprite: _Impstation/Objects/Specific/Hydroponics/rose.rsi
+  - type: PlantData
+    name: seeds-rose-name
+    noun: seeds-noun-seeds
+    packetPrototype: RoseSeeds
+    productPrototypes:
+    - Rose
+    mutationPrototypes:
+    - BlackRosePlants
+  - type: PlantHarvest
+    harvestRepeat: Repeat
+  - type: Plant
+    lifespan: 55
+    maturation: 8
+    production: 6
+    yield: 3
+    potency: 10
+  - type: PlantChemicals
+    chemicals:
+      Razorium:
+        min: 1
+        max: 3
+        potencyDivisor: 12
+
+- type: entity
+  id: BlackRosePlants
+  name: black rose bush
+  components:
+  - type: Sprite
+    sprite: _Impstation/Objects/Specific/Hydroponics/blackRose.rsi
+  - type: PlantData
+    name: seeds-blackrose-name
+    noun: seeds-noun-seeds
+    packetPrototype: BlackRoseSeeds
+    productPrototypes:
+    - RoseBlack
+  - type: PlantHarvest
+    harvestRepeat: Repeat
+  - type: Plant
+    lifespan: 55
+    maturation: 8
+    production: 6
+    yield: 3
+    potency: 10
+  - type: PlantChemicals
+    chemicals:
+      Razorium:
+        min: 1
+        max: 5
+        potencyDivisor: 8
+      SulfuricAcid:
+        min: 1
+        max: 8
+        potencyDivisor: 10

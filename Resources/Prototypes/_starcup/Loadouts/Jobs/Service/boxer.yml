@@ -26,17 +26,6 @@
     jumpsuit: ClothingUniformKendoHakama
 
 - type: loadout
-  id: SyndieFormalDress
-  effects:
-  - !type:JobRequirementLoadoutEffect
-    requirement:
-      !type:RoleTimeRequirement
-      role: JobCaptain
-      time: 21600 #6 hrs
-  equipment:
-    jumpsuit: ClothingUniformJumpskirtSyndieFormalDress
-
-- type: loadout
   id: GladiatorUniform
   equipment:
     jumpsuit: ClothingUniformJumpsuitGladiator
@@ -73,6 +62,18 @@
   storage:
     back:
     - Shinai
+
+# Gloves
+- type: loadout
+  id: ClothWrapFeet
+  equipment:
+    shoes: ClothingClothWrap
+
+# Shoes
+- type: loadout
+  id: ClothWrapHands
+  equipment:
+    gloves: ClothingClothWrap
 
 # it's awkward to have backpack and glove items in the same tab but we'll handle it when Contender comes out,
 # since they don't otherwise have glove options anyways right now

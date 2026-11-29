@@ -114,6 +114,8 @@
     # begin starcup: silicon and creature emotes
     - CreatureEmotes
     #- SiliconEmotes
+    components:
+    - Rootable # so Diona don't have an empty, silent emote
     # end starcup
   chatMessages: ["chat-emote-msg-whistle"]
   chatTriggers:
@@ -223,6 +225,7 @@
   name: chat-emote-name-bark
   category: Vocal
   available: false
+  icon: _DV/Interface/Emotes/bark.png # starcup
   whitelist:
     components:
     - Vocal
@@ -241,6 +244,7 @@
   name: chat-emote-name-snarl
   category: Vocal
   available: false
+  icon: _DV/Interface/Emotes/snarl.png # starcup
   whitelist:
     components:
     - Vocal
@@ -259,6 +263,7 @@
   name: chat-emote-name-whine
   category: Vocal
   available: false
+  icon: _DV/Interface/Emotes/whine.png # starcup
   whitelist:
     components:
     - Vocal
@@ -277,6 +282,7 @@
   name: chat-emote-name-howl
   category: Vocal
   available: false
+  icon: _starcup/Interface/Emotes/howl.png # starcup
   whitelist:
     components:
     - Vocal
@@ -289,6 +295,14 @@
     - howls
     - howling
     - howled
+    # begin starcup
+    - awoo
+    - awoos
+    - awoo'd
+    - awood
+    - awooed
+    - awooing
+    # end starcup
 
 - type: emote
   id: Growl
@@ -542,6 +556,41 @@
     - chirps
     - chirped
     - chirping
+
+- type: emote
+  id: Flap
+  name: chat-emote-name-flap
+  category: Hands # Not really "hands", but how far it to vocal? (moth mimes want to flap too!)
+  available: false
+  icon: Interface/Emotes/flap.png
+  whitelist:
+    components:
+    - Hands
+  blacklist:
+    tags:
+    - SiliconEmotes
+  chatMessages: ["chat-emote-msg-flap"]
+  chatTriggers:
+   - flap
+   - flaps
+   - flapped
+   - flapping
+   - flutter
+   - flutters
+   - fluttering
+   - fluttered
+   - flap wings
+   - flaps wings
+   - flutter wings
+   - flutters wings
+   - flaps his wings
+   - flaps her wings
+   - flaps their wings
+   - flaps its wings
+   - flutters his wings
+   - flutters her wings
+   - flutters their wings
+   - flutters its wings
 
 # Machine Emotes
 - type: emote

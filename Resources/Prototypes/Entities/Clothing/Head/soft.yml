@@ -3,7 +3,6 @@
   id: ClothingHeadHeadHatBaseFlippable
   abstract: true
   components:
-  - type: Appearance
   - type: Foldable
     canFoldInsideContainer: true
     unfoldVerbText: fold-flip-verb
@@ -89,8 +88,8 @@
 - type: entity
   parent: ClothingHeadHeadHatBaseFlippable
   id: ClothingHeadHatQMsoft
-  name: logistics officer's cap # DeltaV - Logistics Department replacing Cargo
-  description: A baseball cap colored to match the Logistics Officer's colors."
+  name: quartermaster's cap
+  description: A baseball cap colored to match the Quartermaster's colors."
   components:
   - type: Sprite
     sprite: Clothing/Head/Soft/qmsoft.rsi
@@ -100,8 +99,8 @@
 - type: entity
   parent: [ClothingHeadHeadHatBaseFlipped, ClothingHeadHatQMsoft]
   id: ClothingHeadHatQMsoftFlipped
-  name: logistics officer's cap flipped # DeltaV - Logistics Department replacing Cargo
-  description: "It's a baseball hat painted in the Logistics Officer's colors. Flipped."
+  name: quartermaster's cap flipped
+  description: "It's a baseball hat painted in the Quartermaster's colors. Flipped."
 
 - type: entity
   parent: ClothingHeadHeadHatBaseFlippable

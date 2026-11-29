@@ -4,9 +4,13 @@
   - Humanoid # starcup: added for standardized marking limits
   id: Human
   limits:
+    enum.HumanoidVisualLayers.HeadTop:
+      limit: 2 # starcup: up from 1
+      required: false
     enum.HumanoidVisualLayers.Hair:
       limit: 2
       required: false
+      weight: 1
     enum.HumanoidVisualLayers.FacialHair:
       limit: 1
       required: false
@@ -16,11 +20,6 @@
     enum.HumanoidVisualLayers.Snout:
       limit: 1
       required: false
-# begin starcup - added for customization
-    enum.HumanoidVisualLayers.HeadTop:
-      limit: 2
-      required: false
-# end starcup
     enum.HumanoidVisualLayers.LArm:
       limit: 4 # starcup: up from 1
       required: false
@@ -55,6 +54,7 @@
 - type: entity
   parent: BaseSpeciesAppearance
   id: AppearanceHuman
+  categories: [ HideSpawnMenu ]
   name: human appearance
   components:
   - type: Inventory
@@ -104,7 +104,7 @@
   # end starcup
 
 - type: entity
-  parent: OrganBase
+  parent: OrganBaseOrganic
   id: OrganHuman
   abstract: true
   suffix: human
@@ -157,6 +157,7 @@
     - enum.HumanoidVisualLayers.Hair
     - enum.HumanoidVisualLayers.Snout
     - enum.HumanoidVisualLayers.HeadTop # starcup
+    - enum.HumanoidVisualLayers.FacialHair
 
 - type: entity
   parent: [ OrganBaseArmLeft, OrganHumanExternal ]

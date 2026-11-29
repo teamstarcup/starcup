@@ -1,34 +1,29 @@
 - type: entity
+  parent: [ BaseStructure, StructureHealthContainerWeak ]
   id: Dresser
-  parent: BaseStructure
   name: dresser
   description: Wooden dresser, can store things inside itself, ideal for underwear, and someone's kidneys?...
   components:
   - type: Sprite
     sprite: Structures/Furniture/furniture.rsi
+    snapCardinals: true
     state: dresser
   - type: Damageable
-    damageModifierSet: Wood
-    damageContainer: StructuralInorganic
+    damageModifierSet: WoodMod
   - type: Destructible
     thresholds:
-    - trigger: # Excess damage, don't spawn entities
-        !type:DamageTrigger
-        damage: 100
-      behaviors:
-      - !type:DoActsBehavior
-        acts: ["Destruction"]
     - trigger:
         !type:DamageTrigger
-        damage: 50
+        damage: 60
       behaviors:
       - !type:SpawnEntitiesBehavior
         spawn:
           MaterialWoodPlank1:
             min: 3
             max: 3
-      - !type:DoActsBehavior
-        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
   - type: Storage
     grid:
     - 0,0,7,4
@@ -46,7 +41,6 @@
     tags:
     - Wooden
   - type: Anchorable
-  - type: Rotatable
   - type: Construction
     graph: Dresser
     node: dresser
@@ -201,6 +195,25 @@
       weight: 0.001
     - id: ClothingUniformJumpsuitNanotrasen
       weight: 0.001
+# begin starcup
+    - id: ClothingUniformJumpskirtPinstripeDress
+      weight: 0.03
+    - id: ClothingUniformJumpsuitSuitStriped
+      weight: 0.03
+    - id: ClothingUniformJumpskirtDressSundressWhite
+      weight: 0.01
+    - id: ClothingUniformJumpskirtDressStriped
+      weight: 0.03
+    - id: ClothingUniformJumpsuitBarber
+      weight: 0.02
+    - id: ClothingUniformJumpsuitOliveSweater
+      weight: 0.03
+    - id: ClothingUniformJumpsuitFlannelJeans
+      weight: 0.015
+    - id: ClothingUniformJumpsuitFlannelKhakis
+      weight: 0.015
+# end starcup
+
 
 - type: entityTable
   id: DresserSecondLootEntityTable
@@ -292,6 +305,16 @@
       weight: 0.00001
     - id: OrganHumanKidneys
       weight: 0.00001
+# begin starcup
+    - id: ClothingOuterCoatVictorianRed
+      weight: 0.01
+    - id: ClothingOuterCoatVictorian
+      weight: 0.01
+    - id: ClothingHeadHatBowRed
+      weight: 0.005
+    - id: ClothingHeadHatBowBlack
+      weight: 0.005
+# end starcup
 
 - type: entityTable
   id: DresserThirdLootEntityTable
@@ -393,3 +416,23 @@
       weight: 0.0001
     - id: ClothingHeadHatRichard
       weight: 0.0001
+# begin starcup
+    - id: ClothingUniformJumpskirtDressGothic
+      weight: 0.03
+    - id: ClothingUniformJumpskirtDressFire
+      weight: 0.02
+    - id: ClothingUniformJumpskirtSuitBlueBlazer
+      weight: 0.03
+    - id: ClothingUniformJumpsuitSuitBlueBlazer
+      weight: 0.03
+    - id: ClothingUniformJumpskirtQipao
+      weight: 0.015
+    - id: ClothingUniformJumpskirtQipaoSlim
+      weight: 0.015
+    - id: ClothingUniformJumpsuitLightBlueShirt
+      weight: 0.03
+    - id: ClothingUniformJumpsuitFlannelBlackJeans
+      weight: 0.015
+    - id: ClothingUniformJumpsuitFlannelBlackKhakis
+      weight: 0.015
+# end starcup

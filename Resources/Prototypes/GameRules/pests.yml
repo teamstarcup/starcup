@@ -7,6 +7,7 @@
     - id: SnailMigrationLowPop
     - id: CockroachMigration
     - id: MouseMigration
+    - id: RandomCritterHorde
 
 - type: entityTable
   id: SpicyPestEventsTable
@@ -22,9 +23,6 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    startAnnouncement: station-event-vent-creatures-start-announcement
-    startAudio:
-      path: /Audio/Announcements/attention.ogg
     earliestStart: 15
     weight: 6
     duration: 50
@@ -36,8 +34,29 @@
       prob: 0.02
     - id: MobMouse2
       prob: 0.02
-    # - id: MobMouseCancer # starcup: disable cancer mouse spawn
+    # begin starcup: add new prototypes and disable cancer mouse spawn for tone
+    # - id: MobMouseCancer
     #   prob: 0.001
+    - id: MobMouseFat
+      prob: 0.01
+    - id: MobMouseFat1
+      prob: 0.01
+    - id: MobMouseFat2
+      prob: 0.01
+    - id: MobRat
+      prob: 0.02
+    - id: MobRatGray
+      prob: 0.02
+    - id: MobRatWhite
+      prob: 0.02
+    - id: MobRatLarge
+      prob: 0.01
+    - id: MobRatLargeBrown
+      prob: 0.01
+    - id: MobRatLargeBlue
+      prob: 0.01
+    # end starcup
+
 # Events always spawn a critter regardless of Probability https://github.com/space-wizards/space-station-14/issues/28480 I added the Rat King to their own event with a player cap.
 
 - type: entity
@@ -45,25 +64,41 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    startAnnouncement: station-event-vent-creatures-start-announcement
-    startAudio:
-      path: /Audio/Announcements/attention.ogg
     earliestStart: 15
     weight: 6
     duration: 50
+    occursDuringRoundEnd: false
     minimumPlayers: 30 # Hopefully this is enough for the Rat King's potential Army (it was not, raised from 15 -> 30)
-  - type: VentCrittersRule
+  - type: VentCrittersRule # We don't use Horde here to make RK spawns less predictable.
     entries:
-    - id: MobMouse
+    # begin starcup: replace mice and disable cancer mouse spawn for tone
+    #- id: MobMouse
+    #  prob: 0.02
+    #- id: MobMouse1
+    #  prob: 0.02
+    #- id: MobMouse2
+    #  prob: 0.02
+    # - id: MobMouseCancer
+    #   prob: 0.001
+    - id: MobRat
       prob: 0.02
-    - id: MobMouse1
+    - id: MobRatGray
       prob: 0.02
-    - id: MobMouse2
+    - id: MobRatWhite
       prob: 0.02
-    - id: MobMouseCancer
-      prob: 0.001
+    - id: MobRatLarge
+      prob: 0.01
+    - id: MobRatLargeBrown
+      prob: 0.01
+    - id: MobRatLargeBlue
+      prob: 0.01
+    # end starcup
     specialEntries:
     - id: SpawnPointGhostRatKing
+      prob: 0.001
+    - id: SpawnPointGhostRatKingGray
+      prob: 0.001
+    - id: SpawnPointGhostRatKingWhite
       prob: 0.001
 
 - type: entity
@@ -71,30 +106,26 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    startAnnouncement: station-event-vent-creatures-start-announcement
-    startAudio:
-      path: /Audio/Announcements/attention.ogg
     weight: 6
     duration: 50
   - type: VentCrittersRule
     entries:
     - id: MobCockroach
-      prob: 0.03
+      prob: 0.02
+    # begin starcup
+    - id: MobCockroachHL
+      prob: 0.02
     - id: MobMothroach
       prob: 0.004 # starcup: 0.008 -> 0.004
     #- id: MobMoproach # starcup: move to mothroach event
     #  prob: 0.004
-    - id: MobMoproach
-      prob: 0.004
+    # end starcup
 
 - type: entity
   id: SnailMigrationLowPop
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    startAnnouncement: station-event-vent-creatures-start-announcement
-    startAudio:
-      path: /Audio/Announcements/attention.ogg
     weight: 6
     duration: 50
   - type: VentCrittersRule
@@ -111,9 +142,6 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    startAnnouncement: station-event-vent-creatures-start-announcement
-    startAudio:
-      path: /Audio/Announcements/attention.ogg
     earliestStart: 15
     weight: 6
     duration: 50
@@ -128,3 +156,38 @@
       prob: 0.002
     # - id: MobSnailInstantDeath # starcup: disable instant death snail
     #   prob: 0.00001 #  ~ 1:2000 snails
+
+- type: entity
+  parent: BaseStationEventShortDelay
+  id: RandomCritterHorde # My deepest apologies, Mr. Secoff. You just wasted your time :)
+  components:
+  - type: StationEvent
+    startAnnouncement: station-event-vent-creatures-start-horde-announcement
+    startAudio:
+      path: /Audio/Announcements/attention.ogg
+    earliestStart: 15
+    weight: 6 # Slightly more common than other hordes
+    duration: 5
+    maxDuration: 20
+    reoccurrenceDelay: 15 # Shorter because this event is basically a nat zero on the round. It only exists to potentially confuse security or the crew
+  - type: VentHordeRule
+    table: !type:GroupSelector
+      rolls: 3,5
+      children:
+      - !type:GroupSelector
+        children: # Increased chances for special snails on purpose. Makes it a bit more interesting.
+        - id: MobSnail
+        - id: MobSnailSpeed
+        - id: MobSnailMoth
+      - !type:GroupSelector
+        children: # Increased chances for special roaches on purpose. Makes it a bit more interesting.
+        - id: MobCockroach
+        - id: MobCockroachHL # starcup
+        - id: MobMothroach
+        - id: MobMoproach
+          weight: 0.5
+      - !type:GroupSelector
+        children:
+        - id: MobMouse
+        - id: MobMouse1
+        - id: MobMouse2

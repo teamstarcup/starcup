@@ -10,7 +10,7 @@
     drawdepth: Doors
     layers:
     - state: turnstile
-      map: [ "enum.TurnstileVisualLayers.Base" ]
+      map: [ "barrier", "enum.TurnstileVisualLayers.Base" ] # starcup: add barrier
   - type: AnimationPlayer
   - type: Fixtures
     fixtures:
@@ -44,9 +44,19 @@
       - MobState # no mobs
       - Pullable # no dragging things in
   - type: Appearance
+  # begin starcup: add generic visualizer to restore animations
+  - type: GenericVisualizer
+    visuals:
+      enum.TurnstileVisualLayers.Base:
+        barrier:
+          Idle: { state: turnstile }
+          Spin: { state: operate }
+          Deny: { state: deny }
+  # end starcup
   - type: Damageable
-    damageContainer: Inorganic
     damageModifierSet: StrongMetallic
+  - type: Injurable
+    damageContainer: Inorganic
   - type: Destructible
     thresholds:
     - trigger:
@@ -59,23 +69,7 @@
   - type: Construction
     graph: Turnstile
     node: turnstile
-
-- # Spawned by the client-side turnstile examine code to indicate the direction to pass through.
-  type: entity
-  id: TurnstileArrow
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Sprite
-    sprite: Structures/Doors/turnstile.rsi
-    color: "#FFFFFFBB"
-    layers:
-    - state: arrow
-      offset: 0, 0.78125
-  - type: TimedDespawn
-    lifetime: 2
-  - type: Tag
-    tags:
-    - HideContextMenu
+  - type: DirectionalArrowIndicator
 
 # Genpop
 

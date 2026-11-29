@@ -9,13 +9,17 @@
   - type: Prayable
     bibleUserOnly: true
   - type: Summonable
-    specialItem: SpawnPointGhostRemilia
+    summonEntity: SpawnPointGhostRemilia
   - type: ReactionMixer
     mixMessage: "bible-mixing-success"
     reactionTypes:
     - Holy
   - type: Sanctified
     damage:
-      groups:
-        Brute: -15
-        Burn: -15
+      types:
+        Blunt: -5
+        Piercing: -5
+        Slash: -5
+        Heat: -5
+        Cold: -5
+        Shock: -5

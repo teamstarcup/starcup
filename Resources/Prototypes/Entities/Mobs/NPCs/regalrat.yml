@@ -1,8 +1,8 @@
 - type: entity
   name: rat king
-  suffix: original # starcup: recolors below
+  suffix: original
   id: MobRatKing
-  parent: [ BaseMobRat, SimpleMobBase, MobCombat ]
+  parent: [ BaseMobRat, SimpleMobBase, MobCombat, MobNightVision, BaseMobDestructible, BaseThirstSlowdown ] # starcup - removed BaseSlicingRefinable
   description: The sheperd of the swarm, its mind and voice. It speaks their holy word. And that word is *more.* # starcup: changed for tone
   components:
   - type: CombatMode
@@ -34,6 +34,8 @@
     proto: regal
   - type: Physics
     bodyType: KinematicController
+  - type: Puller
+    needsHands: false
   - type: Fixtures
     fixtures:
       fix1:
@@ -60,22 +62,12 @@
       types:
         Slash: 12
         Piercing: 8
-  - type: Hunger # probably should be prototyped
-    thresholds:
-      Overfed: 200
-      Okay: 150
-      Peckish: 100
-      Starving: 50
-      Dead: 0
-    baseDecayRate: 0.01666666666
-  - type: Thirst
-    thresholds:
-      OverHydrated: 600
-      Okay: 450
-      Thirsty: 300
-      Parched: 150
-      Dead: 0
-    baseDecayRate: 0.1
+  - type: Satiation
+    satiations:
+      Hunger:
+        prototype: RegalRatHunger
+      Thirst:
+        prototype: NormalSatiationThirst
   - type: DamageStateVisuals
     states:
       Alive:
@@ -114,15 +106,18 @@
     speechVerb: LargeMob
     allowedEmotes: ['CreatureSqueak', 'CreatureScream', 'CreatureLaugh', 'CreatureYawn', 'CreatureCough']
   - type: Vocal
-    sounds:
-      Unsexed: RatKingSpeechEmotes
-    screamId: CreatureScream
-    screamAction: ActionEmitSound
-  # end starcup
+    emoteSounds: RatKingSpeechEmotes
+    emoteAction: ActionCreatureScream
+  # starcup - require butchering station
   - type: Butcherable
+    #  - type: ToolRefinable
+    #    refineResult:
     spawned:
     - id: ClothingHeadHatFancyCrown #how did that get there?
       amount: 1
+    - id: FoodMeatRat # starcuo
+      amount: 5
+  # end starcup
   - type: MobPrice
     price: 2500 # rat wealth
   - type: RandomMetadata
@@ -130,13 +125,17 @@
     - NamesRegalratKingdom
     - NamesRegalratTitle
     nameFormat: name-format-regal-rat
+  - type: NameIdentifier
+    group: null  # Strips the numeric identifier from the rat king's name, since they already have randomly-generated names anyway
+  - type: Grammar
+    attributes:
+      proper: true
+      gender: male
   - type: GuideHelp
     guides:
     - MinorAntagonists
-  - type: Grammar
-    attributes:
-      gender: male
-  - type: Sharp
+  - type: Tool
+    qualities: [ Slicing ]
 
 - type: entity
   id: MobRatKingBuff
@@ -178,7 +177,7 @@
 - type: entity
   name: rat servant
   id: MobRatServant
-  parent: [ BaseMobRat, SimpleMobBase, MobCombat ]
+  parent: [ BaseMobRat, SimpleMobBase, MobCombat, BaseSlicingRefinable, BaseThirstSlowdown ]
   description: The tide is rising, and they flee from ship to ship, bringing each in turn to rust and ruin, starving, eating, mating, devouring. # starcup: changed for tone
   categories: [ HideSpawnMenu ] #Must be configured to a King or the AI breaks.
   components:
@@ -207,20 +206,22 @@
     - SimpleHostile
   - type: Sprite
     drawdepth: SmallMobs
-    sprite: _starcup/Mobs/Animals/Rodents/rat.rsi # starcup
+    # begin starcup: changing sprite, no movement sprites
+    sprite: _Starlight/Mobs/Animals/rat.rsi # starcup
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base", "movement"]
-      state: rat
+    - map: ["enum.DamageStateVisualLayers.Base"] # starcup: removed movement map
+      state: smallrat
     - map: [ "enum.DamageStateVisualLayers.BaseUnshaded"]
-      state: eyes
+      state: smallrat_eyes
       shader: unshaded
-  - type: SpriteMovement
-    movementLayers:
-      movement:
-        state: rat-moving
-    noMovementLayers:
-      movement:
-        state: rat
+  #- type: SpriteMovement
+    #movementLayers:
+      #movement:
+        #state: rat-moving
+    #noMovementLayers:
+      #movement:
+        #state: rat
+  # end starcup
   - type: Physics
     bodyType: KinematicController
   - type: Fixtures
@@ -260,41 +261,31 @@
       types:
         Slash: 5
         Piercing: 3
-  - type: Hunger # probably should be prototyped
-    thresholds:
-      Overfed: 200
-      Okay: 150
-      Peckish: 100
-      Starving: 50
-      Dead: 0
-    baseDecayRate: 0.01666666666
-  - type: Thirst
-    thresholds:
-      OverHydrated: 600
-      Okay: 450
-      Thirsty: 300
-      Parched: 150
-      Dead: 0
-    baseDecayRate: 0.1
+  - type: Satiation
+    satiations:
+      Hunger:
+        prototype: RegalRatHunger
+      Thirst:
+        prototype: NormalSatiationThirst
   - type: DamageStateVisuals
     states:
+      # begin starcup: changing sprite
       Alive:
-        Base: rat
-        BaseUnshaded: eyes
+        Base: smallrat
+        BaseUnshaded: smallrat_eyes
       Critical:
-        Base: dead
+        Base: smallrat_dead
       Dead:
-        Base: splat
-  - type: Butcherable
-    spawned:
+        Base: smallrat_splat
+    # end starcup
+  - type: ToolRefinable
+    refineResult:
     - id: FoodMeatRat
       amount: 1
   # begin starcup: give animals a voice
   - type: Vocal
-    sounds:
-      Unsexed: SqueakSpeechEmotes
-    screamId: CreatureSqueak
-    screamAction: ActionEmitSound
+    emoteSounds: SqueakSpeechEmotes
+    emoteAction: ActionCreatureSqueak
     wilhelmProbability: 0.001
   - type: TypingIndicator
     proto: rodentia
@@ -351,9 +342,10 @@
   components:
   - type: Action
     useDelay: 4
-    icon:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: ratKingArmy
+  - type: Sprite
+    sprite: Interface/Actions/actions_rat_king.rsi
+    layers:
+    - state: ratKingArmy
   - type: InstantAction
     event: !type:RatKingRaiseArmyActionEvent
 
@@ -365,9 +357,10 @@
   components:
   - type: Action
     useDelay: 6
-    icon:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: ratKingDomain
+  - type: Sprite
+    sprite: Interface/Actions/actions_rat_king.rsi
+    layers:
+    - state: ratKingDomain
   - type: InstantAction
     event: !type:RatKingDomainActionEvent
 
@@ -379,13 +372,15 @@
   components:
   - type: Action
     useDelay: 1
-    icon:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: stayOff
-    iconOn:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: stay
     priority: 5
+  - type: Sprite
+    sprite: Interface/Actions/actions_rat_king.rsi
+    layers:
+    - state: stayOff
+      map: ["enum.ActionVisuals.Icon"]
+    - state: stay
+      map: ["enum.ActionVisuals.IconToggled"]
+      visible: false
   - type: InstantAction
     event: !type:RatKingOrderActionEvent
       type: Stay
@@ -398,13 +393,15 @@
   components:
   - type: Action
     useDelay: 1
-    icon:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: followOff
-    iconOn:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: follow
     priority: 6
+  - type: Sprite
+    sprite: Interface/Actions/actions_rat_king.rsi
+    layers:
+    - state: followOff
+      map: ["enum.ActionVisuals.Icon"]
+    - state: follow
+      map: ["enum.ActionVisuals.IconToggled"]
+      visible: false
   - type: InstantAction
     event: !type:RatKingOrderActionEvent
       type: Follow
@@ -417,13 +414,15 @@
   components:
   - type: Action
     useDelay: 1
-    icon:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: attackOff
-    iconOn:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: attack
     priority: 7
+  - type: Sprite
+    sprite: Interface/Actions/actions_rat_king.rsi
+    layers:
+    - state: attackOff
+      map: ["enum.ActionVisuals.Icon"]
+    - state: attack
+      map: ["enum.ActionVisuals.IconToggled"]
+      visible: false
   - type: InstantAction
     event: !type:RatKingOrderActionEvent
       type: CheeseEm
@@ -436,13 +435,15 @@
   components:
   - type: Action
     useDelay: 1
-    icon:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: looseOff
-    iconOn:
-      sprite: Interface/Actions/actions_rat_king.rsi
-      state: loose
     priority: 8
+  - type: Sprite
+    sprite: Interface/Actions/actions_rat_king.rsi
+    layers:
+    - state: looseOff
+      map: ["enum.ActionVisuals.Icon"]
+    - state: loose
+      map: ["enum.ActionVisuals.IconToggled"]
+      visible: false
   - type: InstantAction
     event:
       !type:RatKingOrderActionEvent

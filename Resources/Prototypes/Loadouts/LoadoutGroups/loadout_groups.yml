@@ -2,14 +2,14 @@
 - type: loadoutGroup
   # begin starcup: use parenting for our additions
   parent:
-  - Plushies
+  - TrinketsGlorb
   - TrinketsBureaucracy
   - TrinketsLighter
   - TrinketsUtility
   - TrinketsTreat
   - TrinketsToy
-  - TrinketsCosmetic
-  - TrinketsTowel
+  - TrinketsPens
+  - TrinketsFigurine
   - TrinketsInstrument
   # end starcup
   id: Trinkets
@@ -17,60 +17,87 @@
   minLimit: 0
   maxLimit: 3
   loadouts:
-  - FlowerWreath
-  - Hairflower
-  - Headphones
-  - PlushieLizard
-  - PlushieSpaceLizard
+# begin starcup: moved to Cosmetics/Plushies
+#  - FlowerWreath
+#  - Hairflower
+#  - Headphones
+#  - PlushieLizard
+#  - PlushieSpaceLizard
   - ThreeCandles
   - Lighter
-  - CigPackGreen
-  - CigPackRed
-  - CigPackBlue
-  - CigPackBlack
-  - CigarCase
-  - CigarGold
-  #- BoxFolderBaseThreePapers # starcup: replaced with specific colored folders by TrinketsBureaucracy
+# begin starcup: moved to Accessibility
+#  - CigPackGreen
+#  - CigPackRed
+#  - CigPackBlue
+#  - CigPackBlack
+#  - CigarCase
+#  - CigarGold
+#  - BoxFolderBaseThreePapers # replaced with specific colored folders by TrinketsBureaucracy
+# end starcup
   - BoxFolderPlasticClipboardThreePapers
   - BoxFolderClipboardThreePapers
-  - ClothingNeckLGBTPin
-  - ClothingNeckAllyPin
-  - ClothingNeckAromanticPin
-  - ClothingNeckAsexualPin
-  - ClothingNeckAroacePin
-  - ClothingNeckBisexualPin
-  - ClothingNeckGayPin
-  - ClothingNeckIntersexPin
-  - ClothingNeckLesbianPin
-  - ClothingNeckNonBinaryPin
-  - ClothingNeckPansexualPin
-  - ClothingNeckPluralPin
-  - ClothingNeckOmnisexualPin
-  - ClothingNeckGenderqueerPin
-  - ClothingNeckGenderfluidPin
-  - ClothingNeckTransPin
-  - ClothingNeckAutismPin
-  - ClothingNeckGoldAutismPin
-  # begin starcup: moved to Accessibility
+  - Camera # starcup
+# begin starcup: moved to Cosmetics
+#  - ClothingNeckLGBTPin
+#  - ClothingNeckAllyPin
+#  - ClothingNeckAromanticPin
+#  - ClothingNeckAsexualPin
+#  - ClothingNeckAroacePin
+#  - ClothingNeckBisexualPin
+#  - ClothingNeckGayPin
+#  - ClothingNeckIntersexPin
+#  - ClothingNeckLesbianPin
+#  - ClothingNeckNonBinaryPin
+#  - ClothingNeckPansexualPin
+#  - ClothingNeckPluralPin
+#  - ClothingNeckOmnisexualPin
+#  - ClothingNeckGenderqueerPin
+#  - ClothingNeckGenderfluidPin
+#  - ClothingNeckTransPin
+#  - ClothingNeckAutismPin
+#  - ClothingNeckGoldAutismPin
+# moved to Accessibility
   #- OffsetCane
   #- OffsetCaneWood
   #- OffsetCaneClown
   #- OffsetCaneMime
   #- OffsetCaneNT
   #- Cane
-  # end starcup
-  - TowelColorWhite
+#  - TowelColorWhite # starcup: moved to Cosmetics
+# end starcup
 
 - type: loadoutGroup
   id: Glasses
   name: loadout-group-glasses
   minLimit: 0
   loadouts:
-  - Glasses
   - Eyepatch # starcup
   - EyepatchFlipped # starcup
+  - Blindfold # starcup
+  - Glasses
+  # imp edit start - its in the middle for alphabetizing reasons sorry
+  - GlassesColorfulPink
+  - GlassesColorfulRed
+  - GlassesColorfulBlue
+  - GlassesColorfulGreen
+  - GlassesColorfulPurple
+  - GlassesColorfulYellow
+  # imp edit end
   - GlassesJamjar
   - GlassesJensen
+  # begin starcup: Mothees Surplus Goggles Bonanza
+  - RimlessGlasses
+  - RimlessGlassesBlue
+  - RimlessGlassesPink
+  - RimlessGlassesRed
+  - TintedGlasses
+  - TintedGlassesBlue
+  - TintedGlassesPink
+  - TintedGlassesRed
+  - SurpBallisticY
+  - SurpBallisticG
+  - SurpBallisticB
+  # end starcup
 
 - type: loadoutGroup
   id: GroupTankHarness
@@ -159,8 +186,11 @@
   loadouts:
   - CaptainOuterClothing
   - CaptainWintercoat
-  - CommandSweater # starcup
-  - TrenchCoat # starcup
+  # begin starcup
+  - CommandSweater
+  - TrenchCoat
+  - CorpoJacketCybersun
+  # end starcup
 
 #- type: loadoutGroup
 #  id: CaptainJobTrinkets
@@ -210,8 +240,11 @@
   minLimit: 0
   loadouts:
   - HoPWintercoat
-  - CommandSweater # starcup
-  - TrenchCoat # starcup
+  # begin starcup
+  - CommandSweater
+  - TrenchCoat
+  - CorpoJacketCybersun
+  # end starcup
 
 #- type: loadoutGroup
 #  id: HoPJobTrinkets
@@ -271,6 +304,49 @@
   - PinkKimono
   - PurpleKimono
   - SkyKimono
+  - SyndieRecruitJumpsuit
+  - SyndieFormalDress
+  - SyndieFormalJumpsuit
+  - FormalRedDress
+  - SailorSkirt
+  - BlueSundress
+  - WhiteSundress
+  - DaisySundress
+  - RippedPunkSkirt
+  - PinstripeDress
+  - GothicDress
+  - FireDress
+  - BlueCheongsam
+  - GreenCheongsam
+  - PurpleCheongsam
+  - RedCheongsam
+  - OldRedDress
+  - OldBlackDress
+  - OldRedVest
+  - OldBlackVest
+  - GymBraPencilSkirt
+  - BlueBlazerSkirt
+  - YellowSwoopDress
+  - RedSwoopDress
+  - QipaoSkirt
+  - QipaoSkirtSlim
+  - RedSariDress
+  - GreenSariDress
+  - FlamencoDress
+  - TangoDress
+  - OldBlackVest
+  - OldRedVest
+  - SailorSuit
+  - RippedPunkJeans
+  - StripedSuit
+  - BlueBlazer
+  - LightBlueShirt
+  - BlackFlannelKhakis
+  - RedFlannelKhakis
+  - RedFlannelJeans
+  - BlackFlannelJeans
+  - OliveSweater
+  - BarberSuit
   # end starcup
 
 - type: loadoutGroup
@@ -287,9 +363,13 @@
   - RedBandanaMask
   - SkullBandanaMask
   - BrownBandanaMask
+  - BlackFaceMask
+  - WhiteFaceMask
+  - RedFaceMask
   # end starcup
 
 - type: loadoutGroup
+  parent: [ Armwarmers ]
   id: PassengerGloves
   name: loadout-group-passenger-gloves
   minLimit: 0
@@ -308,9 +388,28 @@
   - WhiteGloves
   - BlackGloves
   - FingerlessGloves
+  - MittensPlain
+  - MittensBlack
+  - MittensBlue
+  - MittensBrown
+  - MittensGreen
+  - MittensLightBlue
+  - MittensOrange
+  - MittensPink
+  - MittensPurple
+  - MittensRed
+  - MittensWhite
+  - MittensYellow
+  - EveningGloves
+  - CuffsSpiked
+  - CuffsWhite
+  - CuffsRed
+  - CuffsBlack
+  - CuffsBrown
   # End starcup additions
 
 - type: loadoutGroup
+  parent: [ ColoredBackpacks, ColoredSatchels, ColoredDuffels, ColoredPurses ] # starcup
   id: CommonBackpack
   name: loadout-group-backpack
   loadouts:
@@ -320,12 +419,12 @@
   - LeatherSatchel # starcup
 
 - type: loadoutGroup
-  parent: [ Scarfs ] # starcup
+  parent: [ NeckFashionable, Cloaks ] # starcup
   id: PassengerNeck
   name: loadout-group-passenger-neck
   minLimit: 0
   loadouts:
-  - Mantle
+#  - Mantle # starcup - added with Cloaks
   - PlushieSnakeWorn # starcup
 
 - type: loadoutGroup
@@ -334,6 +433,9 @@
   minLimit: 0
   loadouts:
   - PassengerWintercoat
+  # DeltaV: begin additions
+  - LongcoatBlack
+  - LongcoatBrown
   # starcup: begin additions
   - BlackHoodie
   - GrayHoodie
@@ -360,11 +462,21 @@
   - WinterCoatWhite
   - WinterCoatYellow
   - TrenchCoat
+  - OldBlackCoat
+  - OldRedCoat
+  - BartenderVest
+  - CorpoJacketCybersun
+  - CorpoJacketHawkmoon
+  - CorpoJacketInterdyne
+  - CorpoJacketElectra
+  - CorpoJacketDonkChef
+  - CorpoJacketDonkRoboticist
   # end starcup
 
 - type: loadoutGroup
   id: PassengerShoes
   name: loadout-group-passenger-shoes
+  minLimit: 0 # starcup
   loadouts:
   - BlackShoes
   - WinterBoots
@@ -389,6 +501,14 @@
   - BrownCowboyBoots
   - BlackCowboyBoots
   - WhiteCowboyBoots
+  - SocksPlain
+  - SocksBloodred
+  - SocksBee
+  - SocksWhite
+  - SocksPurple
+  - SocksRainbow
+  - SocksCoder
+  - GetaSandals
   # end starcup
 
 #- type: loadoutGroup
@@ -404,6 +524,11 @@
   loadouts:
   - BartenderHead
   - BartenderBowler
+  # begin starcup additions
+  - BrownFlatCapFancy
+  - WhiteFlatCapFancy
+  - BlueFlatCapFancy
+  # end starcup
 
 - type: loadoutGroup
   id: BartenderJumpsuit
@@ -429,6 +554,7 @@
   - BartenderApron
   - BartenderWintercoat
   - BartenderCuteApron # imp
+  - CorpoJacketGilthari # starcup
 
 - type: loadoutGroup
   id: BartenderJobTrinkets
@@ -475,6 +601,8 @@
   - ChefJacket
   - ChefWintercoat
   - ChefCuteApron # imp
+  - BartenderVest # starcup
+  - CorpoJacketDonkChef # starcup
 
 #- type: loadoutGroup
 #  id: ChefJobTrinkets
@@ -495,6 +623,11 @@
   - ClothingUniformBrownSuit
   - ClothingUniformBrownSuitSkirt
   - LibrarianSpaceDress
+  - DaisySundress
+  - OldRedDress
+  - OldBlackDress
+  - OldBlackVest
+  - OldRedVest
   # end starcup
 
 #- type: loadoutGroup
@@ -522,10 +655,12 @@
   - RedElegantDress
   - ClothingUniformCreamSuit
   - ClothingUniformCreamSuitSkirt
+  - DisheveledSuitSkirt
+  - DisheveledSuit
   # end starcup
 
 - type: loadoutGroup
-  parent: [ Scarfs ] # starcup
+  parent: [ NeckFashionable ] # starcup
   id: LawyerNeck
   name: loadout-group-lawyer-neck
   minLimit: 0
@@ -570,6 +705,11 @@
   - PurpleElegantDress
   - ClothingUniformFuneralSuit
   - ClothingUniformFuneralSuitSkirt
+  - OldRedDress
+  - OldBlackDress
+  - OldBlackVest
+  - OldRedVest
+  - GothicDress
   # end starcup
 
 - type: loadoutGroup
@@ -582,6 +722,8 @@
   - ChaplainBlackHoodie
   - ChaplainHoodie
   - WinterCoatBlack # starcup
+  - OldRedCoat
+  - OldBlackCoat
 
 - type: loadoutGroup
   parent: [ Scarfs ] # starcup
@@ -610,12 +752,14 @@
   - BibleNarsie
 
 - type: loadoutGroup
+  parent: [ RibbonsHead ] # starcup
   id: JanitorHead
   name: loadout-group-janitor-head
   minLimit: 0
   loadouts:
   - JanitorHead
   - MaidLaceHeadpiece # starcup
+  - TacticalMaidHeadband # starcup
 
 - type: loadoutGroup
   id: JanitorJumpsuit
@@ -625,6 +769,7 @@
   - JanitorJumpskirt
   - JanitorMaidUniform # starcup
   - JanitorMaidUniformMini # starcup
+  - TacticalMaidUniform # starcup
 
 - type: loadoutGroup
   id: JanitorGloves
@@ -635,6 +780,8 @@
   - OrangeGloves
   - PurpleGloves
   - WhiteGloves # starcup - to match maid outfit
+  - TacticoolMaidGloves # starcup - fake tac maid gloves that arent insuls
+  - EveningGloves # starcup - to match maid outfit
 
 - type: loadoutGroup
   id: JanitorOuterClothing
@@ -683,6 +830,7 @@
   loadouts:
   - BotanistApron
   - BotanistWintercoat
+  - CorpoJacketInterdyne # starcup
 
 #- type: loadoutGroup
 #  id: BotanistJobTrinkets
@@ -691,12 +839,14 @@
 #  loadouts:
 
 - type: loadoutGroup
+  parent: [ RibbonsHead ] # starcup
   id: ClownHead
   name: loadout-group-clown-head
   minLimit: 0
   loadouts:
   - JesterHat
   - JesterAltHat
+  - ClownMitre
 
 - type: loadoutGroup
   id: ClownJumpsuit
@@ -727,6 +877,7 @@
 - type: loadoutGroup
   id: ClownShoes
   name: loadout-group-clown-shoes
+  minLimit: 0 # starcup
   loadouts:
   - ClownShoes
   - JesterShoes
@@ -760,6 +911,12 @@
   - MimeHead
   - MimeFrenchBeret
   - MimeCap
+  # begin starcup additions
+  - BlackBeretArtist
+  - RedBeretArtist
+  - BlackEarmuffs
+  - BlackHijab
+  # end starcup additions
 
 - type: loadoutGroup
   id: MimeMask
@@ -769,6 +926,7 @@
   - MimeMaskSad
   - MimeMaskScared
   - MimeMaskBlushing
+  - KitsuneMask
 
 - type: loadoutGroup
   id: MimeJumpsuit
@@ -811,9 +969,8 @@
   minLimit: 2
   hidden: true
   loadouts:
-  - EmergencyNitrogenMime
-  - EmergencyOxygenMime
-  - EmergencySpeciesMothMime
+  - EmergencyNitrogen
+  - EmergencyOxygen
   - LoadoutSpeciesVoxNitrogen
   - EmergencyBoxMKC # starcup
 
@@ -834,6 +991,13 @@
   - ClothingUniformMrSpaceWideSkirt
   - ClothingUniformNightclubSuit
   - ClothingUniformNightclubSuitSkirt
+  - PerformerJumpskirt
+  - PinstripeDress
+  - StripedSuit
+  - RippedPunkSkirt
+  - RippedPunkJeans
+  - TangoDress
+  - AltTangoDress
   # end starcup
 
 - type: loadoutGroup
@@ -861,6 +1025,7 @@
   - RockGuitar
   - AcousticGuitar
   - Banjo
+  - Lyre
   - Violin
   - Viola
   - Cello
@@ -912,14 +1077,17 @@
   - QuartermasterCloak
   - QuartermasterMantle
   - GoliathCloak # starcup
+  - SupremeSalvagerCloak # starcup
 
 - type: loadoutGroup
   id: QuartermasterOuterClothing
   name: loadout-group-quartermaster-outerclothing
   minLimit: 0
   loadouts:
+  - QuartermasterLongcoat # DeltaV - Longcoats
   - QuartermasterWintercoat
   - TrenchCoat # starcup
+  - CorpoJacketHawkmoon # starcup
 
 - type: loadoutGroup
   parent: CargoTechnicianShoes # starcup
@@ -948,6 +1116,12 @@
   minLimit: 0
   loadouts:
   - CargoTechnicianHead
+  # begin starcup
+  - ToqueKhaki
+  - ToqueBlack
+  - ToqueBlackPin
+  - BrownFlatCapFancy
+  # end starcup
 
 - type: loadoutGroup
   id: CargoTechnicianJumpsuit
@@ -977,10 +1151,12 @@
   - CargoTechnicianWintercoat
   - LogisticsSweater # starcup
   - BomberJacket # starcup
+  - CorpoJacketHawkmoon # starcup
 
 - type: loadoutGroup
   id: CargoTechnicianShoes
   name: loadout-group-cargo-technician-shoes
+  minLimit: 0 # starcup
   loadouts:
   - BlackShoes
   - BrownShoes # starcup
@@ -997,6 +1173,7 @@
   - DeckWorkerPDA
   - InventoryAssociatePDA
   - CargoPilotPDA
+  - MechPilotPDA
   # end starcup
 
 #- type: loadoutGroup
@@ -1019,6 +1196,7 @@
   minLimit: 0
   loadouts:
   - SalvageSpecialistWintercoat
+  - CorpoJacketHawkmoon # starcup
 
 - type: loadoutGroup
   parent: CargoTechnicianShoes # starcup
@@ -1044,6 +1222,7 @@
   loadouts:
   - ChiefEngineerHead
   - ChiefEngineerBeret
+  - AtmosBeret
 
 - type: loadoutGroup
   id: ChiefEngineerJumpsuit
@@ -1068,7 +1247,9 @@
   name: loadout-group-chief-engineer-outerclothing
   minLimit: 0
   loadouts:
+  - ChiefEngineerLongcoat # DeltaV - Longcoats
   - ChiefEngineerWintercoat
+  - CorpoJacketElectra # starcup
 
 - type: loadoutGroup
   parent: StationEngineerShoes # starcup
@@ -1084,6 +1265,7 @@
   - BlackHeels
   - BlackCommandHeels
   - ChiefEngineerWinterBoots
+  - AtmosTechWinterBoots
   # end starcup
 
 #- type: loadoutGroup
@@ -1124,6 +1306,7 @@
   - StationEngineerHazardsuit
   - SeniorEngineerJumpsuit
   - SeniorEngineerJumpskirt
+  - SyndieShipwrightJumpsuit
 
 - type: loadoutGroup
   id: StationEngineerBackpack
@@ -1140,10 +1323,12 @@
   loadouts:
   - StationEngineerOuterVest
   - StationEngineerWintercoat
+  - CorpoJacketElectra # starcup
 
 - type: loadoutGroup
   id: StationEngineerShoes
   name: loadout-group-station-engineer-shoes
+  minLimit: 0 # starcup
   loadouts:
   - WorkBoots
   - EngineeringWinterBoots
@@ -1186,6 +1371,7 @@
   minLimit: 0
   loadouts:
   - AtmosphericTechnicianWintercoat
+  - CorpoJacketElectra # starcup
 
 - type: loadoutGroup
   id: AtmosphericTechnicianBackpack
@@ -1252,7 +1438,9 @@
   minLimit: 0
   loadouts:
   - ResearchDirectorLabCoat
+  - ResearchDirectorLongcoat # DeltaV - Longcoats
   - ResearchDirectorWintercoat
+  - CorpoJacketElectra # starcup
 
 - type: loadoutGroup
   parent: ScientistShoes # starcup
@@ -1324,10 +1512,12 @@
   #- RoboticistLabCoat # starcup: moved to RoboticistOuterClothing
   #- RoboticistWintercoat # starcup: moved to RoboticistOuterClothing
   - SeniorResearcherLabCoat
+  - CorpoJacketElectra # starcup
 
 - type: loadoutGroup
   id: ScientistShoes
   name: loadout-group-scientist-shoes
+  minLimit: 0 # starcup
   loadouts:
   - WhiteShoes
   - BlackShoes
@@ -1407,6 +1597,7 @@
   id: HeadofSecurityOuterClothing
   name: loadout-group-head-of-security-outerclothing
   loadouts:
+  - HeadofSecurityLongcoat # DeltaV
   - HeadofSecurityCoat
   - HeadofSecurityWinterCoat
 
@@ -1437,6 +1628,7 @@
   id: WardenOuterClothing
   name: loadout-group-warden-outerclothing
   loadouts:
+  - WardenLongcoat # DeltaV - Longcoats
   - WardenCoat
   - WardenArmoredWinterCoat
 
@@ -1469,6 +1661,8 @@
   - SeniorOfficerJumpsuit
   - SeniorOfficerJumpskirt
   - TrooperUniform
+  - SeniorSecOfficerTurtlesuit
+  - SeniorSecOfficerTurtleskirt
 
 - type: loadoutGroup
   id: SecurityBackpack
@@ -1493,10 +1687,12 @@
   - ArmorVestSlim
   - SecurityOfficerWintercoat
   - SecuritySweater # starcup
+  - LongcoatSecurity # DeltaV
 
 - type: loadoutGroup
   id: SecurityShoes
   name: loadout-group-security-shoes
+  minLimit: 0 # starcup
   loadouts:
   - JackBoots
   - SecurityWinterBoots
@@ -1554,6 +1750,7 @@
   - DetectiveArmorVest
   - DetectiveCoat
   - DetectiveCoatGrey
+  - LongcoatSecurity # DeltaV
   # starcup: begin additions
   - StasecWinterCoatDet
   - MNKBlackTopCoat
@@ -1561,6 +1758,7 @@
   - JensenCoat
   - TrenchCoat
   # end starcup
+  - SecurityOfficerWintercoat
 
 - type: loadoutGroup
   id: DetectiveJobTrinkets
@@ -1607,9 +1805,28 @@
   - LawyerJumpskirt
   - LawyerJumpsuitRed
   - LawyerJumpskirtRed
+  - DisheveledSuitSkirt
+  - DisheveledSuit
   - ClothingUniformBrosBlazer
   - ClothingUniformBrosBlazerSkirt
+  - BlueBlazer
+  - BlueBlazerSkirt
   # end starcup
+
+- type: loadoutGroup
+  id: ReporterHead
+  name: loadout-group-reporter-head
+  minLimit: 0
+  loadouts:
+  - ReporterPressFedora
+
+- type: loadoutGroup
+  id: ReporterOuterClothing
+  name: loadout-group-reporter-outerclothing
+  minLimit: 0
+  loadouts:
+  - ReporterPressVest
+  - TrenchCoat # starcup
 
 #- type: loadoutGroup
 #  id: ReporterJobTrinkets
@@ -1629,6 +1846,8 @@
   - LawyerJumpskirt
   - LawyerJumpsuitBlue
   - LawyerJumpskirtBlue
+  - DisheveledSuitSkirt
+  - DisheveledSuit
   # end starcup
 
 #- type: loadoutGroup
@@ -1637,7 +1856,46 @@
 #  minLimit: 0
 #  loadouts:
 
+- type: loadoutGroup
+  id: TramDriverJumpsuit
+  name: loadout-group-tramdriver-jumpsuit
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - TramDriverJumpsuit
+
+- type: loadoutGroup
+  id: TramDriverOuterClothing
+  name: loadout-group-tramdriver-outerclothing
+  minLimit: 0
+  loadouts:
+  - TramDriverSuit
+
+- type: loadoutGroup
+  id: TramDriverHat
+  name: loadout-group-tramdriver-hat
+  loadouts:
+  - TramDriverHat
+
+- type: loadoutGroup
+  id: TramDriverGloves
+  name: loadout-group-tramdriver-gloves
+  minLimit: 0
+  loadouts:
+  - TramDriverGlovesWhite
+  - TramDriverGlovesBlack
+
 # Other
+
+- type: loadoutGroup
+  id: SurvivalExtendedAntag
+  name: loadout-group-survival-extended
+  minLimit: 2
+  hidden: true
+  loadouts:
+  - EmergencyNitrogenExtendedAntag
+  - EmergencyOxygenExtendedAntag
+  - LoadoutSpeciesVoxNitrogen
 
 - type: loadoutGroup
   id: SurvivalSyndicate

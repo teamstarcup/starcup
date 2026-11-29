@@ -1,7 +1,7 @@
 - type: entity
   name: basic
   id: MobSpaceBasic
-  parent: SimpleSpaceMobBase
+  parent: [ SimpleSpaceMobBase, MobNightVision ]
   abstract: true
   description: It looks friendly. Why don't you give it a hug?
   components:
@@ -74,7 +74,7 @@
 - type: entity
   name: space bear
   id: MobBearSpace
-  parent: MobSpaceBasic
+  parent: [MobSpaceBasic, BaseMobDestructible] # starcup - removed BaseSlicingRefinable
   description: It looks friendly. Why don't you give it a hug?
   components:
   - type: Sprite
@@ -95,20 +95,22 @@
         Base: bear_dead
       Dead:
         Base: bear_dead
+  # starcup - require butchering station
   - type: Butcherable
+    #  - type: ToolRefinable
+    #    refineResult:
     spawned:
     - id: FoodMeatBear
       amount: 3
     - id: MaterialHideBear
       amount: 1
-      prob: 0.3
+      prob: 0.3 # TODO - test that this works
+  # end starcup
   - type: ReplacementAccent
     accent: genericAggressive
   - type: Vocal
-    sounds:
-      Unsexed: SpaceBearSpeechEmotes # starcup
-    screamId: CreatureRoar
-    screamAction: ActionEmitSound
+    emoteSounds: SpaceBearSpeechEmotes # starcup
+    emoteAction: ActionCreatureRoar
   - type: InteractionPopup
     successChance: 0.25
     interactSuccessString: petting-success-bear
@@ -142,7 +144,7 @@
 - type: entity
   name: space kangaroo
   id: MobKangarooSpace
-  parent: [MobSpaceBasic, StripableInventoryBase]
+  parent: [MobSpaceBasic, StripableInventoryBase, BaseMobDestructible] # starcup - removed BaseSlicingRefinable
   description: It looks friendly. Why don't you give it a hug?
   components:
   - type: Sprite
@@ -181,11 +183,9 @@
     speciesId: kangaroo
     templateId: spacekangaroo
   - type: Vocal
-    sounds:
+    emoteSounds: SpaceKangarooSpeechEmotes # starcup
   # begin starcup
-      Unsexed: SpaceKangarooSpeechEmotes
-    screamId: CreatureGrowl
-    screamAction: ActionEmitSound
+    emoteAction: ActionCreatureGrowl
   - type: Speech
     speechVerb: LargeMob
     speechSounds: SpaceKangarooSpeechSounds
@@ -199,11 +199,14 @@
   # end starcup
   - type: ReplacementAccent
     accent: kangaroo
+  # starcup - require butchering station
   - type: Butcherable
+    #  - type: ToolRefinable
+    #    refineResult:
     spawned:
     - id: FoodMeat
       amount: 1
-  # begin starcup: revert salvage damage nerf
+  # starcup: revert salvage damage nerf
   # - type: MobThresholds
   #   thresholds:
   #     0: Alive
@@ -220,7 +223,7 @@
 - type: entity
   name: space spider
   id: MobSpiderSpace
-  parent: MobSpaceBasic
+  parent: [MobSpaceBasic, BaseMobDestructible] # starcup - removed BaseSlicingRefinable
   description: It's so glowing, it looks dangerous.
   components:
   - type: Sprite
@@ -245,13 +248,16 @@
         BaseUnshaded: glow
       Dead:
         Base: spacespider_dead
+  # starcup - require butchering station
   - type: Butcherable
+    #  - type: ToolRefinable
+    #    refineResult:
     spawned:
     - id: FoodMeatSpider
       amount: 2
     - id: EggSpider
       amount: 1
-      prob: 0.5
+      prob: 0.5 # TODO - test that this works
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
@@ -277,12 +283,9 @@
       types:
         Piercing: 6
         Poison: 4
-  - type: SolutionContainerManager
+  - type: SolutionManager
     solutions:
-      melee:
-        reagents:
-        - ReagentId: ChloralHydrate
-          Quantity: 80
+    - SolutionVenomSpiderSpace
   - type: MeleeChemicalInjector
     solution: melee
     transferAmount: 4
@@ -304,10 +307,8 @@
     speechSounds: Arachnid
     allowedEmotes: ['CreatureScream', 'CreatureLaugh', 'CreatureClick', 'CreatureChitter']
   - type: Vocal
-    sounds:
-      Unsexed: SpaceSpiderSpeechEmotes
-    screamId: CreatureScream
-    screamAction: ActionEmitSound
+    emoteSounds: SpaceSpiderSpeechEmotes
+    emoteAction: ActionCreatureScream
   - type: TypingIndicator
     proto: alien # starcup: more space than spider. changed for consistency's sake
   - type: FootstepModifier
@@ -320,6 +321,17 @@
   # end starcup
 
 - type: entity
+  parent: [SolutionWeapon, SolutionTiny]
+  id: SolutionVenomSpiderSpace
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: ChloralHydrate
+        Quantity: 30
+
+- type: entity
   id: MobSpiderSpaceSalvage
   parent: MobSpiderSpace
   suffix: "Salvage Ruleset"
@@ -329,7 +341,7 @@
 - type: entity
   name: space cobra
   id: MobCobraSpace
-  parent: MobSpaceBasic
+  parent: [MobSpaceBasic, BaseSlicingRefinable, BaseMobDestructible]
   description: Long fangs and a glowing hood, and the alluring look begs to come closer.
   components:
     - type: Sprite
@@ -357,15 +369,15 @@
           BaseUnshaded: glow
         Dead:
           Base: dead_spacecobra
-    - type: Butcherable
-      spawned:
-        - id: FoodMeatSnake
-          amount: 2
-        - id: UraniumOre1
-          amount: 1
-        - id: ClothingShoesSnakeskinBoots
-          amount: 1
-          prob: 0.3
+    - type: ToolRefinable
+      refineResult:
+      - id: FoodMeatSnake
+        amount: 2
+      - id: UraniumOre1
+        amount: 1
+      - id: ClothingShoesSnakeskinBoots
+        amount: 1
+        prob: 0.3
     - type: Bloodstream
       bloodReferenceSolution:
         reagents:
@@ -392,12 +404,9 @@
         types:
           Piercing: 6
           Poison: 4
-    - type: SolutionContainerManager
+    - type: SolutionManager
       solutions:
-        melee:
-          reagents:
-          - ReagentId: NorepinephricAcid
-            Quantity: 90
+      - SolutionVenomCobraSpace
     - type: MeleeChemicalInjector
       solution: melee
       transferAmount: 6
@@ -423,10 +432,8 @@
       speechVerb: Reptilian
       allowedEmotes: ['CreatureHiss']
     - type: Vocal
-      sounds:
-        Unsexed: SpaceSnakeSpeechEmotes
-      screamId: CreatureHiss
-      screamAction: ActionEmitSound
+      emoteSounds: SpaceSnakeSpeechEmotes
+      emoteAction: ActionCreatureHiss
     - type: Tag
       tags:
       - VimPilot
@@ -436,6 +443,17 @@
   # end starcup
 
 - type: entity
+  parent: [SolutionWeapon, SolutionTiny]
+  id: SolutionVenomCobraSpace
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: NorepinephricAcid
+        Quantity: 30
+
+- type: entity
   id: MobCobraSpaceSalvage
   parent: MobCobraSpace
   suffix: "Salvage Ruleset"
@@ -443,9 +461,112 @@
     - type: SalvageMobRestrictions
 
 - type: entity
-  parent:
-  - SimpleSpaceMobBase
-  - BaseMobAnimal
+  parent: [ SimpleSpaceMobBase, FlyingMobBase, MobSheepBase, BaseMobDestructible ]
+  id: MobSheepSpace
+  name: space sheep
+  description: A sheep... in space!
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - state: space_sheep_bare
+      map: [ "enum.DamageStateVisualLayers.Base" ]
+      visible: true
+      sprite: Mobs/Animals/sheep.rsi
+    - state: space_sheep_wool_glowmask
+      map: [ "wooly" ]
+      visible: true
+      sprite: Mobs/Animals/sheep.rsi
+  - type: GenericVisualizer
+    visuals:
+      enum.ShearableVisuals.Shearable:
+        wooly:
+          True: {visible: true}
+          False: {visible: false}
+      enum.MobStateVisuals.State:
+        wooly:
+          Alive: {state: space_sheep_wool_glowmask}
+          Dead: {state: space_sheep_wool_dead}
+          Critical: {state: space_sheep_wool_dead}
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.35
+        density: 150
+        mask:
+        - FlyingMobMask
+        layer:
+        - FlyingMobLayer
+  - type: Reproductive
+    partnerWhitelist:
+      tags:
+      - Sheep
+    offspring:
+    - id: MobSheep
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: space_sheep_harvested
+      Critical:
+        Base: space_sheep_dead
+      Dead:
+        Base: space_sheep_dead
+  - type: Shearable
+    targetSolutionName: wool
+    shearedProductId: MaterialDurathread1
+    solutionPerProduct: 10
+    toolQuality: Shearing
+    shearableMarkupText: space-sheep-shearable-examine-markup
+    unShearableMarkupText: space-sheep-not-shearable-examine-markup
+    # Caused problems (SAD), to be re-implemented when we get a real particle system.
+  # - type: ActiveJetpack # Pretty particles
+  #   effectCooldown: 4
+  #   maxDistance: 0.3
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 0.6
+    baseSprintSpeed: 2.0
+  - type: PointLight # Glows a little bit to see better in deep space.
+    radius: 2.0
+    energy: 1.0
+    color: "#4795ff" # Light blue colour.
+  - type: InteractionPopup
+    successChance: 0.8 #SHEEP so FRIEND!!! HUG! SQUISHY! SOFT!
+    interactDelay: 1
+    interactSuccessString: petting-success-sheep
+    interactFailureString: petting-failure-sheep
+    interactSuccessSpawn: EffectHearts #🥰
+    interactSuccessSound:
+      collection: SheepSpace
+      params:
+        variation: 0.05
+  - type: MobPrice
+    price: 600
+  - type: SolutionManager
+    solutions:
+    - SolutionUdderSheep
+    - SolutionWoolSpaceSheep
+  - type: Speech
+    speechSounds: SheepSpace
+    speechVerb: Sheep
+  - type: Vocal
+    emoteSounds: SheepSpace
+
+- type: entity
+  parent: SolutionWool
+  id: SolutionWoolSpaceSheep
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: SatiationProduction
+    delay: 120 #2 minutes
+  - type: SolutionProducer
+    generated:
+      reagents:
+      - ReagentId: Fiber
+        Quantity: 10
+
+- type: entity
+  parent: [SimpleSpaceMobBase, BaseMobAnimal, SolutionVermin, MobNightVision]
   id: MobSnail
   name: snail
   description: Revolting unless you're french.
@@ -513,6 +634,8 @@
   - type: MovementSpeedModifier
     baseWalkSpeed : 2
     baseSprintSpeed : 3
+  - type: NameIdentifier
+    group: AdjectivePrefix
   - type: DamageStateVisuals
     states:
       Alive:
@@ -522,35 +645,23 @@
       Dead:
         Base: dead
   - type: Edible
-  - type: Thirst
-    startingThirst: 25  # spawn with Okay thirst state
-    thresholds:
-      OverHydrated: 35
-      Okay: 25
-      Thirsty: 15
-      Parched: 10
-      Dead: 0
-    baseDecayRate: 0.04
-  - type: Hunger
-    thresholds:
-      Overfed: 35
-      Okay: 25
-      Peckish: 15
-      Starving: 10
-      Dead: 0
-    baseDecayRate: 0.1
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: UncookedAnimalProteins
+        Quantity: 8
+      - ReagentId: Fat
+        Quantity: 3
+      - ReagentId: Water
+        Quantity: 4 #It makes saline if you add salt!
+  - type: Satiation
+    satiations:
+      Hunger:
+        prototype: SnailHunger
+      Thirst:
+        prototype: MouseThirst
   - type: Extractable
     grindableSolutionName: food
-  - type: SolutionContainerManager
-    solutions:
-      food:
-        reagents:
-        - ReagentId: UncookedAnimalProteins
-          Quantity: 3
-  - type: Butcherable
-    spawned:
-    - id: FoodMeatSnail
-      amount: 1
   - type: Tag
     tags:
     - Trash
@@ -640,7 +751,7 @@
 - type: entity
   parent: [ BaseMobMothroach, MobSnail ]
   id: MobSnailMoth
-  name: Snoth
+  name: snoth
   components:
   - type: GhostRole
     name: ghost-role-information-snoth-name
