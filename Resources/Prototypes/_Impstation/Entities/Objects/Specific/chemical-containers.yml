@@ -1,18 +1,20 @@
 - type: entity
-  parent: DrinkBottlePlasticBaseFull
-  id: JugCaramexinin
-  name: caramexinin jug
+  # begin starcup: put in bottle
+  parent: [DrinkVisualsAllFilled, DrinkBottlePlasticSmallBaseFull]
+  id: CaramexininBottle
+  name: caramexinin bottle
+  # end starcup
   suffix: For Drinks, Full
   description: A small portion of galaxythistle-derived sweetener. 5u in a coffee cup will prevent poisoning in animals!
   components:
-  - type: SolutionContainerManager
-    solutions:
-      drink:
-        maxVol: 150
-        reagents:
-        - ReagentId: Caramexinin
-          Quantity: 40
-  - type: Drink
+  # begin starcup: adjusted for solution changes
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Caramexinin
+        Quantity: 60
+  #- type: Drink
+  # end starcup
   - type: Label
     currentLabel: reagent-name-caramexinin
 
@@ -23,29 +25,31 @@
   suffix: For Drinks, Full
   description: A jug of cocoa powder.
   components:
-  - type: SolutionContainerManager
-    solutions:
-      drink:
-        maxVol: 150
-        reagents:
-        - ReagentId: CocoaPowder
-          Quantity: 150
-  - type: Drink
+  # begin starcup: adjusted for solution changes
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: CocoaPowder
+        Quantity: 240
+  #- type: Drink
+  # end starcup
   - type: Label
     currentLabel: reagent-name-cocoapowder
 
 - type: entity
-  parent: DrinkBase
+  parent: DrinkBaseCup # starcup: change parent
   id: DrinkDisposableCup
   name: disposable cup
   components:
   - type: PhysicalComposition
     materialComposition:
       Cardboard: 25
-  - type: ExaminableSolution
-    solution: drink
-  - type: FitsInDispenser
-    solution: drink
+  # begin starcup: inherited
+  #- type: ExaminableSolution
+  #  solution: drink
+  #- type: FitsInDispenser
+  #  solution: drink
+  # end starcup
   - type: Tag
     tags:
       - DrinkGlass
@@ -53,7 +57,7 @@
     sprite: _Impstation/Objects/Consumable/Drinks/coffeecup.rsi
     state: icon
   - type: Appearance
-  - type: SolutionContainerManager
-    solutions:
-      drink:
-        maxVol: 30
+  #- type: SolutionContainerManager # starcup: inherited
+  #  solutions:
+  #    drink:
+  #      maxVol: 30
