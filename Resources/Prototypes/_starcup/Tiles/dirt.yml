@@ -1,7 +1,7 @@
 - type: tile
   id: FloorPlanetDirtPale
   parent: BaseFloorPlanet
-  name: pale dirt
+  name: tiles-dirt-pale
   sprite: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/dirt.png
   variants: 5
   placementVariants:
@@ -24,7 +24,7 @@
 - type: tile
   id: FloorPlanetDirtPaleSnowy
   parent: FloorPlanetDirtPale
-  name: snowy pale dirt
+  name: tiles-dirt-pale-snowy
   sprite: /Textures/_starcup/Tiles/Planet/dirt_pale_snow.rsi/dirt.png
   variants: 8
   placementVariants:
@@ -42,7 +42,7 @@
 - type: tile
   id: FloorPlanetDirtTwilight
   parent: FloorPlanetDirtPale
-  name: twilight dirt
+  name: tiles-dirt-twilight
   sprite: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/dirt.png
   variants: 5
   placementVariants:
@@ -65,7 +65,7 @@
 - type: tile
   id: FloorPlanetDirtSnowy
   parent: BaseFloorPlanet
-  name: snowy dirt
+  name: tiles-dirt-snowy
   sprite: /Textures/_starcup/Tiles/Planet/dirt_snowy.rsi/dirt.png
   variants: 8
   placementVariants:
@@ -77,13 +77,22 @@
   - 1.0
   - 1.0
   - 1.0
+  edgeSprites:
+    SouthEast: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_SE.png
+    NorthEast: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_NE.png
+    NorthWest: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_NW.png
+    SouthWest: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_SW.png
+    South: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_S.png
+    East: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_E.png
+    North: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_N.png
+    West: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_W.png
   footstepSounds:
     collection: FootstepSnow
 
 - type: tile
   id: FloorPlanetDirtCompacted
   parent: BaseFloorPlanet
-  name: compacted dirt
+  name: tiles-dirt-compacted
   sprite: /Textures/_WizDen/Tiles/Dirt/dirt.png
   variants: 5
   placementVariants:
@@ -106,7 +115,7 @@
 - type: tile
   id: FloorCaveRocky
   parent: FloorCave
-  name: rocky cave
+  name: tiles-dirt-cave-rocky
   sprite: /Textures/_WizDen/Tiles/Cave/cave.png
   variants: 1
   edgeSpritePriority: 211
