@@ -10,12 +10,15 @@
       amount: 8
   - type: Solution
     solution:
-      maxVol: 55
       reagents:
       - ReagentId: Nutriment
-        Quantity: 40
+        Quantity: 60
       - ReagentId: Vitamin
-        Quantity: 5
+        Quantity: 10
+      - ReagentId: Sugar
+        Quantity: 16
+      - ReagentId: CocoaPowderImitation
+        Quantity: 8
 
 - type: entity
   name: slice of imitation chocolate cake
@@ -24,9 +27,12 @@
   components:
   - type: Solution
     solution:
-      maxVol: 15
       reagents:
       - ReagentId: Nutriment
-        Quantity: 8
+        Quantity: 7.5
       - ReagentId: Vitamin
+        Quantity: 1.25
+      - ReagentId: Sugar
         Quantity: 2
+      - ReagentId: CocoaPowderImitation
+        Quantity: 1
