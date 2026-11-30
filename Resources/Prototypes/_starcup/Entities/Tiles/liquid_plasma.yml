@@ -8,7 +8,7 @@
     drawdepth: BelowFloor
     layers:
     - state: plasma
-      sprite: Tiles/Planet/liquid_plasma.rsi
+      sprite: _starcup/Tiles/Planet/liquid_plasma.rsi
       shader: unshaded
 
 - type: entity
@@ -21,7 +21,7 @@
     drawdepth: BelowFloor
     layers:
     - state: plasma
-      sprite: Tiles/Planet/liquid_plasma.rsi
+      sprite: _starcup/Tiles/Planet/liquid_plasma.rsi
       shader: unshaded
 
 - type: entity
@@ -34,13 +34,11 @@
   - type: Icon
     sprite: Tiles/Planet/liquid_plasma.rsi
     state: plasma
-    shader: unshaded
   - type: SmoothEdge
   - type: Sprite
     sprite: _starcup/Tiles/Planet/liquid_plasma.rsi
     layers:
-    - sprite: Tiles/Planet/liquid_plasma.rsi
-      state: plasma
+    - state: plasma
       shader: unshaded
     - map: [ "enum.EdgeLayer.South" ]
       state: double_edge_south

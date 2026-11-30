@@ -1,53 +1,60 @@
 - type: entity
-  id: FloorStarcupMagmaEntity
-  name: magma
-  description: Walking over hot coal, pro-walker edition.
-  placement:
-    mode: SnapgridCenter
-    snap:
-    - Wall
+  parent: FloorLavaEntityOld
+  id: FloorLavaEntity
   components:
-  - type: TileEmission
-    color: "#FF4500"
-  - type: StepTrigger
-    requiredTriggeredSpeed: 0
-    intersectRatio: 0.1
-    blacklist:
-      tags:
-      - Catwalk
+  - type: IconSmooth
+    mode: NoSprite
+  - type: SmoothEdge
+  - type: Sprite
+    sprite: _starcup/Tiles/Planet/lava.rsi
+    layers:
+    - state: lava
+      sprite: Tiles/Planet/lava.rsi
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.South" ]
+      state: double_edge_south
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.East" ]
+      state: double_edge_east
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.North" ]
+      state: double_edge_north
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.West" ]
+      state: double_edge_west
+      shader: unshaded
+
+- type: entity
+  parent: FloorLavaEntityOld
+  id: FloorLavaFlowEntity
+  name: flowing lava
+  components:
+  - type: IconSmooth
+    mode: NoSprite
+  - type: Icon
+    sprite: _starcup/Tiles/Planet/lava_flow.rsi
+  - type: SmoothEdge
+  - type: Sprite
+    sprite: _starcup/Tiles/Planet/lava_flow.rsi
+    layers:
+    - state: lava
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.South" ]
+      state: double_edge_south
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.East" ]
+      state: double_edge_east
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.North" ]
+      state: double_edge_north
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.West" ]
+      state: double_edge_west
+      shader: unshaded
   - type: TileEntityEffect
     effects:
     - !type:Flammable
-      multiplier: 3.75
+      multiplier: 5
       multiplierOnExisting: 0.75
     - !type:Ignite
-  - type: SyncSprite
-  - type: Clickable
-  - type: Sprite
-    sprite: _starcup/Tiles/Planet/magma.rsi
-    drawdepth: BelowFloor
-  - type: Icon
-    sprite: _starcup/Tiles/Planet/magma.rsi
-    state: base_preview
-  - type: Transform
-    anchored: true
-  - type: IconSmooth
-    key: base
-    base: base_
-  - type: Physics
-    bodyType: Static
-  - type: Fixtures
-    fixtures:
-      fix1:
-        shape:
-          !type:PhysShapeAabb
-          bounds: "-0.2,-0.2,0.2,0.2"
-        layer:
-        - SlipLayer
-        mask:
-        - ItemMask
-        density: 1000
-        hard: false
-  - type: Tag
-    tags:
-    - HideContextMenu
+
