@@ -158,6 +158,7 @@
       proper: true
       gender: female
   - type: Godmode # starcup
+  - type: SpeakOnException
 
 - type: entity
   parent: [ MobCorgiPuppy, BaseSlicingRefinable ]
@@ -200,6 +201,9 @@
     - CreatureEmotes # starcup
   - type: StealTarget
     stealGroup: AnimalNamedCat
+  - type: SpeakOnException
+    speechCooldown: 3m
+    chanceSpeakNoAccent: 0.01
 
 - type: entity
   parent: [ BaseUniquePet, MobCatCalico ]
@@ -210,6 +214,9 @@
   - type: NpcFactionMember
     factions:
       - PetsNT
+  - type: SpeakOnException
+    speechCooldown: 2m
+    chanceSpeakNoAccent: 0.007
   - type: Grammar
     attributes:
       proper: true
@@ -545,6 +552,10 @@
   name: Morty
   description: The station's resident Didelphis virginiana. A sensitive but resilient kind of guy.
   components:
+  # begin starcup: bespoke sprite
+  - type: Sprite
+    sprite: _starcup/Mobs/Pets/morty.rsi
+  # end starcup
   - type: InteractionPopup
     successChance: 1.0 # Hey, c'mon, this is Morty we're talking about here.
     interactSuccessString: petting-success-possum
@@ -612,6 +623,10 @@
   name: Morticia
   description: A powerful creature of the night. Her eyeshadow is always on point.
   components:
+  # begin starcup: bespoke sprite
+  - type: Sprite
+    sprite: _starcup/Mobs/Pets/morticia.rsi
+  # end starcup
   - type: InteractionPopup
     successChance: 0.7
     interactSuccessString: petting-success-raccoon

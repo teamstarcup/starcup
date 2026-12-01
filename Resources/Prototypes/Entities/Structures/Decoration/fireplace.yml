@@ -1,6 +1,6 @@
 - type: entity
+  parent: [ BaseStructure, StructureHealthFurnitureStrong ]
   id: Fireplace
-  parent: BaseStructure
   name: fireplace
   description: A place that has fire. Cozy!
   components:
@@ -38,20 +38,19 @@
     energy: 2  # 3 -> 2
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    offset: "0, 0.6"
+    offset: "0, -0.6"
   # end starcup
   - type: Damageable
-    damageModifierSet: Metallic
-  - type: Injurable
-    damageContainer: StructuralInorganic
+    damageModifierSet: RockMod
   - type: Destructible
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 200
+        damage: 80
       behaviors:
-      - !type:DoActsBehavior
-        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/break_stone.ogg
   - type: AlwaysHot
   - type: IgnitionSource
     temperature: 700
