@@ -2,12 +2,12 @@
 - type: entity
   id: FloorLavaEntityOld # starcup: replaced it with our own
   name: lava
-  suffix: Old # starcup
   description: Don't jump in. It's not worth it, no matter how funny it is.
   placement:
     mode: SnapgridCenter
     snap:
     - Wall
+  categories: [ HideSpawnMenu ] # starcup
   components:
   - type: TileEmission
     color: "#FF4500"
