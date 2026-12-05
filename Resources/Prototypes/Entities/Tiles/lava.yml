@@ -1,12 +1,13 @@
 # Classic: Restored this file from Respritening.
 - type: entity
-  id: FloorLavaEntity
+  id: FloorLavaEntityOld # starcup: replaced it with our own
   name: lava
   description: Don't jump in. It's not worth it, no matter how funny it is.
   placement:
     mode: SnapgridCenter
     snap:
     - Wall
+  categories: [ HideSpawnMenu ] # starcup
   components:
   - type: TileEmission
     color: "#FF4500"
