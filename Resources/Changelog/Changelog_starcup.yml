@@ -1,111 +1,4 @@
 ﻿Entries:
-- author: VerinSenpai
-  changes:
-  - message: Holopads now collide with walls instead of phasing through them.
-    type: Fix
-  id: 8068
-  time: '2025-03-16T00:41:50.0000000+00:00'
-  url: https://github.com/space-wizards/space-station-14/pull/34300
-- author: little-meow-meow
-  changes:
-  - message: Fixed players appearing to be crawling when they aren't.
-    type: Fix
-  id: 8069
-  time: '2025-07-16T13:40:45.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/242
-- author: little-meow-meow
-  changes:
-  - message: Fixed players appearing to be crawling when they aren't.
-    type: Fix
-  id: 8070
-  time: '2025-07-16T13:40:45.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/242
-- author: little-meow-meow
-  changes:
-  - message: Fixed players appearing to be crawling when they aren't.
-    type: Fix
-  id: 8071
-  time: '2025-07-16T13:40:45.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/242
-- author: KoboldCatgirl
-  changes:
-  - message: Gave Janitor a choice between janibelt and maid waistbag!
-    type: Add
-  id: 8072
-  time: '2025-07-17T09:13:18.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/244
-- author: princesspengy
-  changes:
-  - message: the moscow mule, gin fizz, and pina colada have had their recipes and
-      ethanol content rebalanced
-    type: Tweak
-  id: 8073
-  time: '2025-07-17T21:39:51.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/245
-- author: little-meow-meow
-  changes:
-  - message: MKCs now have their encryption keys properly inserted when using the
-      `setoutfit` command.
-    type: Fix
-  id: 8074
-  time: '2025-07-21T03:31:53.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/250
-- author: little-meow-meow
-  changes:
-  - message: Glacier has been updated for prisoner role, with many fixes and improvements.
-    type: Tweak
-  id: 8075
-  time: '2025-07-22T08:38:48.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/246
-- author: princesspengy
-  changes:
-  - message: most nanotrasen-branded traitor items have had their sprites tweaked
-      to increase visibility
-    type: Tweak
-  - message: the gold nanotrasen scarf and pyjama set has been removed for now due
-      to conflicting with our planned syndcomm colors
-    type: Remove
-  id: 8076
-  time: '2025-07-22T08:38:00.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/253
-- author: Oxdeception
-  changes:
-  - message: Prisoner job has been added. Maps will need to be updated before they
-      can join, however.
-    type: Add
-  id: 8077
-  time: '2025-07-22T08:38:07.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/229
-- author: princesspengy
-  changes:
-  - message: silicon first aid kits can now be ordered from cargo, containing all
-      the tools necessary to repair mkcs!
-    type: Add
-  - message: oilpacks have been removed from the medical techfab and added to the
-      robotech deluxe vendor
-    type: Tweak
-  - message: the oilpack crate has been removed since now you can order oilpacks via
-      the first aid kits
-    type: Remove
-  - message: the exosuit fabricator can create empty silicon first aid kit boxes
-    type: Add
-  id: 8078
-  time: '2025-07-22T12:17:33.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/240
-- author: teamstarcup-bot
-  changes:
-  - message: New wallpapers ported from impstation!
-    type: Add
-  id: 8079
-  time: '2025-07-22T12:43:55.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/184
-- author: little-meow-meow
-  changes:
-  - message: Updated Reach for prisoners.
-    type: Tweak
-  id: 8080
-  time: '2025-07-22T14:13:00.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/254
 - author: foxcurl
   changes:
   - message: Select MNK clothes are now available in the uniform printer.
@@ -4628,3 +4521,119 @@
   id: 8567
   time: '2026-11-21T18:49:47.0000000+00:00'
   url: https://github.com/teamstarcup/starcup/pull/1041
+- author: KoboldCatgirl
+  changes:
+  - message: The Logistics Officer has been renamed to Quartermaster, after a minor
+      Hawkmoon uniform shipment mixup.
+    type: Tweak
+  id: 8568
+  time: '2026-11-23T21:34:05.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1044
+- author: KoboldCatgirl
+  changes:
+  - message: Fixed the occlusion on fireplaces so they shine in the right direction.
+    type: Fix
+  - message: (Non-Player Facing) Postlights now replace other light fixtures properly
+      when placed.
+    type: Fix
+  - message: (Non-Player Facing) New lights for mappers! Dim, black, and ambient pink
+      floor/post lights, plus ambient R/G/B floor lights
+    type: Add
+  - message: Candles now burn down slower and survive longer, lasting about 8-10 minutes.
+    type: Tweak
+  - message: Nerfed the RGB staff to only have 1 charge, which it recovers every 3
+      minutes.
+    type: Tweak
+  id: 8569
+  time: '2026-11-23T21:33:20.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1047
+- author: Psymbiote
+  changes:
+  - message: Thick brambles are now called that instead of 'basewall'.
+    type: Fix
+  id: 8570
+  time: '2026-11-24T21:16:19.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1049
+- author: Psymbiote
+  changes:
+  - message: Natural rock walls are visible again.
+    type: Fix
+  id: 8571
+  time: '2026-11-25T18:34:54.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1040
+- author: Psymbiote
+  changes:
+  - message: Some crazy genetics have taken place. Giant pumpkins have been added
+      for events and mapping.
+    type: Add
+  id: 8572
+  time: '2026-11-25T18:35:45.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1050
+- author: Psymbiote
+  changes:
+  - message: Seven new admin-spawn shuttles have been added for story events in the
+      future, including a Tyrant refit inspired by the crew's work repairing the old
+      carcass at Glacier station.
+    type: Add
+  id: 8573
+  time: '2026-11-26T19:53:47.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1048
+- author: Psymbiote
+  changes:
+  - message: New sprites for Morty and Morticia. It's about time.
+    type: Add
+  id: 8574
+  time: '2026-11-26T21:08:44.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1046
+- author: Psymbiote
+  changes:
+  - message: Crowbars and pipe wrenches can now be wielded for a damage bost.
+    type: Tweak
+  - message: Conversely, crowbars, pipe wrenches and toolboxes have had nerfs to their
+      attack rate, as they're clunky and heavy things to swing around and shouldn't
+      be swung willy-nilly.
+    type: Tweak
+  id: 8575
+  time: '2026-11-28T20:30:48.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1021
+- author: RadsammyT
+  changes:
+  - message: Asteroid rocks no longer take more than one hit to mine.
+    type: Fix
+  id: 8576
+  time: '2026-12-01T12:08:17.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1056
+- author: KoboldCatgirl
+  changes:
+  - message: afk alert timer increased and given a less abrasive ping
+    type: Tweak
+  id: 8577
+  time: '2026-12-01T20:31:37.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1042
+- author: foxcurl
+  changes:
+  - message: Characters can no longer have both narcolepsy traits.
+    type: Fix
+  id: 8578
+  time: '2026-12-01T20:32:13.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1053
+- author: KoboldCatgirl
+  changes:
+  - message: Added six new accents! Light Nonverbal, Severe Nonverbal, Devil's Cant,
+      Black Forest (aka German), Cant (a modified Goblin from Den), and Stilted Speech
+      (from Impstation).
+    type: Add
+  - message: (Non-Player Facing) Relocated our Skeleton and Pottymouth accents to
+      Shared.
+    type: Fix
+  id: 8579
+  time: '2026-12-01T20:31:54.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1045
+- author: KoboldCatgirl
+  changes:
+  - message: Syndicate/admin communications consoles can once again make announcements
+      off-station.
+    type: Fix
+  id: 8580
+  time: '2026-12-01T20:32:13.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1051
