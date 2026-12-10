@@ -13,11 +13,20 @@
       - state: coffeemachine
       - state: unshaded
         shader: unshaded
-  - type: ReagentDispenser
-    storageWhitelist:
-      tags:
-      - DrinkBottle
-    pack: ImpCoffeeDispenserInventory
+  - type: EntityTableContainerFill # starcup: use entity tables
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DrinkCoffeeJug
+        - id: DrinkCreamCartonXL
+        - id: DrinkSugarJug
+        - id: DrinkIceJug
+        - id: DrinkMilkCarton
+        - id: DrinkSoyMilkCarton
+        - id: CaramexininBottle
+        - id: JugCocoa
+        - id: DrinkTeaJug
+        - id: DrinkGreenTeaJug
   - type: Transform
     noRot: false
   - type: Machine
@@ -34,8 +43,4 @@
   suffix: Empty
   parent: ImpCoffeeMachine
   components:
-  - type: ReagentDispenser
-    storageWhitelist:
-      tags:
-      - DrinkBottle
-    pack: EmptyInventory
+  - type: EntityTableContainerFill # starcup: entity tables
