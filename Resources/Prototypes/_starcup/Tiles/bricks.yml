@@ -1,11 +1,11 @@
 - type: tile
   id: FloorTileBrickHorizontal
-  name: horizontal astro-brick
+  name: tiles-brick-horizontal
   sprite: /Textures/_starcup/Tiles/brickhorizontal.png
   variants: 9
   placementVariants: [0, 1, 2, 3, 4, 5, 6, 7, 8]
   # begin starcup: add edges
-  edgeSpritePriority: 6
+  edgeSpritePriority: 800
   edgeSprites:
     South: /Textures/_starcup/Tiles/Interior/brick/double_edge_south.png
     East: /Textures/_starcup/Tiles/Interior/brick/double_edge_east.png
@@ -22,12 +22,12 @@
 
 - type: tile
   id: FloorTileBrickVertical
-  name: vertical astro-brick
+  name: tiles-brick-vertical
   sprite: /Textures/_starcup/Tiles/brickvertical.png
   variants: 9
   placementVariants: [0, 1, 2, 3, 4, 5, 6, 7, 8]
   # begin starcup: add edges
-  edgeSpritePriority: 6
+  edgeSpritePriority: 800
   edgeSprites:
     South: /Textures/_starcup/Tiles/Interior/brick/double_edge_east.png
     East: /Textures/_starcup/Tiles/Interior/brick/double_edge_north_v.png
@@ -44,9 +44,9 @@
 
 - type: tile
   id: FloorStarcupGrayBrick01
-  name: gray brick floor
+  name: tiles-brick-gray
   sprite: /Textures/_starcup/Tiles/Stone/gray_brick01/base.png
-  edgeSpritePriority: 6
+  edgeSpritePriority: 800
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Stone/gray_brick01/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Stone/gray_brick01/single_edge.png
@@ -66,10 +66,10 @@
 
 - type: tile
   id: FloorStarcupDarkGrayBrick
-  name: dark gray brick floor
+  name: tiles-brick-gray-dark
   parent: FloorStarcupGrayBrick01
   sprite: /Textures/_starcup/Tiles/Stone/dark_gray_brick/base.png
-  edgeSpritePriority: 4 # same as natural rock as it's old brick
+  edgeSpritePriority: 495
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Stone/dark_gray_brick/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Stone/dark_gray_brick/single_edge.png

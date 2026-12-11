@@ -1,32 +1,34 @@
 # Grass
 - type: tile
   id: FloorAstroGrassCold
-  name: cold astro-grass
+  name: tiles-astro-grass-cold
   parent: FloorAstroGrass
   sprite: /Textures/_starcup/Tiles/Planet/grass_cold/grass.png
-  variants: 4
+  variants: 6
   placementVariants:
   - 1.0
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 6
+  - 1.0
+  - 1.0
+  edgeSpritePriority: 548
   edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    South: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
-    East: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
-    North: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
-    West: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
+    SouthEast: /Textures/_starcup/Tiles/Misc/AstroGrassCold/single_edge_SE.png
+    NorthEast: /Textures/_starcup/Tiles/Misc/AstroGrassCold/single_edge_NE.png
+    NorthWest: /Textures/_starcup/Tiles/Misc/AstroGrassCold/single_edge_NW.png
+    SouthWest: /Textures/_starcup/Tiles/Misc/AstroGrassCold/single_edge_SW.png
+    South: /Textures/_starcup/Tiles/Misc/AstroGrassCold/double_edge_S.png
+    East: /Textures/_starcup/Tiles/Misc/AstroGrassCold/double_edge_E.png
+    North: /Textures/_starcup/Tiles/Misc/AstroGrassCold/double_edge_N.png
+    West: /Textures/_starcup/Tiles/Misc/AstroGrassCold/double_edge_W.png
   baseTurf: Plating
   deconstructTools: [ Digging ]
   itemDrop: FloorTileItemAstroGrassCold
 
 - type: tile
   id: FloorAstroGrassSnowy
-  name: snowy astro-grass
+  name: tiles-astro-grass-snowy
   parent: FloorAstroGrass
   sprite: /Textures/_starcup/Tiles/Planet/grass_snowy/grass.png
   variants: 8
@@ -39,106 +41,70 @@
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 6
-  edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Astro/astro_grass_cold/single_edge.png
-    South: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
-    East: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
-    North: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
-    West: /Textures/_starcup/Tiles/Astro/astro_grass_cold/double_edge.png
   baseTurf: Plating
   deconstructTools: [ Digging ]
   itemDrop: FloorTileItemAstroGrassSnowy
 
 - type: tile
   id: FloorAstroGrassTwilight
-  name: twilight astro-grass
+  name: tiles-astro-grass-twilight
   parent: FloorAstroGrass
   sprite: /Textures/_starcup/Tiles/Planet/grass_twilight/grass.png
-  variants: 4
+  variants: 6
   placementVariants:
   - 1.0
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 6
+  - 1.0
+  - 1.0
+  edgeSpritePriority: 561
   edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/single_edge.png
-    South: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/double_edge.png
-    East: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/double_edge.png
-    North: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/double_edge.png
-    West: /Textures/_starcup/Tiles/Astro/astro_grass_twilight/double_edge.png
+    SouthEast: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/single_edge_SE.png
+    NorthEast: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/single_edge_NE.png
+    NorthWest: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/single_edge_NW.png
+    SouthWest: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/single_edge_SW.png
+    South: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/double_edge_S.png
+    East: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/double_edge_E.png
+    North: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/double_edge_N.png
+    West: /Textures/_starcup/Tiles/Misc/AstroGrassTwilight/double_edge_W.png
   baseTurf: Plating
   deconstructTools: [ Digging ]
   itemDrop: FloorTileItemAstroGrassTwilight
 
 - type: tile
   id: FloorAstroGrassGolden
-  name: golden astro-grass
+  name: tiles-astro-grass-golden
   parent: FloorAstroGrass
   sprite: /Textures/_starcup/Tiles/Planet/grass_golden/grass.png
-  variants: 4
+  variants: 6
   placementVariants:
   - 1.0
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 6
+  - 1.0
+  - 1.0
+  edgeSpritePriority: 562
   edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Astro/astro_grass_golden/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Astro/astro_grass_golden/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Astro/astro_grass_golden/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Astro/astro_grass_golden/single_edge.png
-    South: /Textures/_starcup/Tiles/Astro/astro_grass_golden/double_edge.png
-    East: /Textures/_starcup/Tiles/Astro/astro_grass_golden/double_edge.png
-    North: /Textures/_starcup/Tiles/Astro/astro_grass_golden/double_edge.png
-    West: /Textures/_starcup/Tiles/Astro/astro_grass_golden/double_edge.png
+    SouthEast: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/single_edge_SE.png
+    NorthEast: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/single_edge_NE.png
+    NorthWest: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/single_edge_NW.png
+    SouthWest: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/single_edge_SW.png
+    South: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/double_edge_S.png
+    East: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/double_edge_E.png
+    North: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/double_edge_N.png
+    West: /Textures/_starcup/Tiles/Misc/AstroGrassGolden/double_edge_W.png
   deconstructTools: [ Cutting ]
   itemDrop: FloorTileItemAstroGrassGolden
-
-- type: tile
-  id: FloorAstroDarkGrassEdges
-  name: dark astro-grass with edges
-  parent: FloorGrassDark
-  edgeSpritePriority: 6
-  edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Astro/astro_grass_dark/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Astro/astro_grass_dark/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Astro/astro_grass_dark/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Astro/astro_grass_dark/single_edge.png
-    South: /Textures/_starcup/Tiles/Astro/astro_grass_dark/double_edge.png
-    East: /Textures/_starcup/Tiles/Astro/astro_grass_dark/double_edge.png
-    North: /Textures/_starcup/Tiles/Astro/astro_grass_dark/double_edge.png
-    West: /Textures/_starcup/Tiles/Astro/astro_grass_dark/double_edge.png
-
-- type: tile
-  id: FloorLightAstroGrassEdges
-  name: light astro-grass with edges
-  parent: FloorGrassLight
-  edgeSpritePriority: 6
-  edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Astro/astro_grass_light/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Astro/astro_grass_light/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Astro/astro_grass_light/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Astro/astro_grass_light/single_edge.png
-    South: /Textures/_starcup/Tiles/Astro/astro_grass_light/double_edge.png
-    East: /Textures/_starcup/Tiles/Astro/astro_grass_light/double_edge.png
-    North: /Textures/_starcup/Tiles/Astro/astro_grass_light/double_edge.png
-    West: /Textures/_starcup/Tiles/Astro/astro_grass_light/double_edge.png
 
 # Snow & ice
 
 - type: tile
   id: FloorAstroSnowGrassy
-  name: grassy astro-snow
+  name: tiles-astro-grass-snow-grassy
   parent: FloorSnowGrassy
-  edgeSpritePriority: 6
+  edgeSpritePriority: 1150
   baseTurf: Plating
   isSubfloor: false
   deconstructTools: [ Digging ]
@@ -148,7 +114,7 @@
 
 - type: tile
   id: FloorAstroDirt
-  name: astro-dirt
+  name: tiles-astro-dirt
   sprite: /Textures/Tiles/Planet/dirt.rsi/dirt.png
   variants: 4
   placementVariants:
@@ -156,16 +122,16 @@
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 6
+  edgeSpritePriority: 540
   edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/single_edge.png
-    South: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/double_edge.png
-    East: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/double_edge.png
-    North: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/double_edge.png
-    West: /Textures/_starcup/Tiles/Planet/dirt_grassy.rsi/double_edge.png
+    SouthEast: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_SE.png
+    NorthEast: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_NE.png
+    NorthWest: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_NW.png
+    SouthWest: /Textures/_starcup/Tiles/Planet/dirt.rsi/single_edge_SW.png
+    South: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_S.png
+    East: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_E.png
+    North: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_N.png
+    West: /Textures/_starcup/Tiles/Planet/dirt.rsi/double_edge_W.png
   baseTurf: Plating
   isSubfloor: false
   deconstructTools: [ Digging ]
@@ -176,7 +142,7 @@
 
 - type: tile
   id: FloorAstroCave
-  name: cave astro-dirt
+  name: tiles-astro-dirt-cave
   parent: FloorAstroDirt
   sprite: /Textures/Tiles/cave.png
   variants: 7
@@ -188,7 +154,7 @@
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 6
+  edgeSpritePriority: 539
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Planet/cave.rsi/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Planet/cave.rsi/single_edge.png
@@ -203,7 +169,7 @@
 
 - type: tile
   id: FloorAstroCaveDrought
-  name: drought cave astro-dirt
+  name: tiles-astro-dirt-cave-drought
   parent: FloorAstroCave
   sprite: /Textures/Tiles/cavedrought.png
   variants: 8
@@ -216,7 +182,7 @@
   - 1.0
   - 1.0
   - 1.0
-  edgeSpritePriority: 6
+  edgeSpritePriority: 541
   edgeSprites:
     SouthEast: /Textures/_starcup/Tiles/Planet/cavedrought.rsi/single_edge.png
     NorthEast: /Textures/_starcup/Tiles/Planet/cavedrought.rsi/single_edge.png
@@ -230,7 +196,7 @@
 
 - type: tile
   id: FloorAstroDirtPale
-  name: pale astro-dirt
+  name: tiles-astro-dirt-pale
   parent: FloorAstroDirt
   sprite: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/dirt.png
   variants: 5
@@ -240,41 +206,38 @@
   - 0.0166
   - 0.0166
   - 0.0166
-  edgeSpritePriority: 6
+  edgeSpritePriority: 543
   edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge.png
-    South: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge.png
-    East: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge.png
-    North: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge.png
-    West: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge.png
+    SouthEast: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge_SE.png
+    NorthEast: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge_NE.png
+    NorthWest: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge_NW.png
+    SouthWest: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/single_edge_SW.png
+    South: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge_S.png
+    East: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge_E.png
+    North: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge_N.png
+    West: /Textures/_starcup/Tiles/Planet/dirt_pale.rsi/double_edge_W.png
   itemDrop: FloorTileItemAstroDirtPale
 
 - type: tile
   id: FloorAstroDirtTwilight
-  name: twilight astro-dirt
+  name: tiles-astro-dirt-twilight
   parent: FloorAstroDirt
   sprite: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/dirt.png
-  variants: 8
+  variants: 5
   placementVariants:
   - 0.8
   - 0.0166
   - 0.0166
   - 0.0166
   - 0.0166
-  - 0.0166
-  - 0.0166
-  - 0.0166
-  edgeSpritePriority: 6
+  edgeSpritePriority: 542
   edgeSprites:
-    SouthEast: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge.png
-    NorthEast: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge.png
-    NorthWest: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge.png
-    SouthWest: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge.png
-    South: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge.png
-    East: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge.png
-    North: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge.png
-    West: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge.png
+    SouthEast: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge_SE.png
+    NorthEast: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge_NE.png
+    NorthWest: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge_NW.png
+    SouthWest: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/single_edge_SW.png
+    South: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge_S.png
+    East: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge_E.png
+    North: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge_N.png
+    West: /Textures/_starcup/Tiles/Planet/dirt_twilight.rsi/double_edge_W.png
   itemDrop: FloorTileItemAstroDirtTwilight
