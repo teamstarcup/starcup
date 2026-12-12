@@ -79,6 +79,46 @@
       - state: equipped-HELMET
         offset: "0, 0.03"
 
+- type: entity
+  parent: BasePlushie
+  id: PlushieMothroach
+  name: mothroach plushie
+  description: A stuffed toy that resembles a big and squishy mothroach. Hopefully this won't devolve into an ouroboros situation.
+  components:
+  - type: Sprite
+    sprite: _starcup/Objects/Fun/Plushies/mothroach.rsi
+    state: icon
+  - type: EmitSoundOnThrow
+    sound:
+      collection: WingRuffleBug
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_starcup/silence.ogg
+  - type: Clothing
+    quickEquip: false
+    sprite: _starcup/Objects/Fun/Plushies/mothroach.rsi
+    slots:
+    - HEAD
+    clothingVisuals:
+      head:
+      - state: equipped-HELMET
+
+- type: entity
+  parent: PlushieMothroach
+  id: PlushieMimeroach
+  name: mimeroach plushie
+  description: A stuffed toy that resembles a big and squishy mothroach. Look at the cute little monster.
+  components:
+  - type: Sprite
+    sprite: _starcup/Objects/Fun/Plushies/mimeroach.rsi
+  - type: EmitSoundOnUse
+    sound: &PlushieSilencedSound
+      path: /Audio/_starcup/silence.ogg
+  - type: EmitSoundOnLand
+    sound: *PlushieSilencedSound
+  - type: Clothing
+    sprite: _starcup/Objects/Fun/Plushies/mimeroach.rsi
+
 # TEDDY BEARS
 
 - type: entity
