@@ -18,7 +18,7 @@
         - type: StationEmergencyShuttle
           emergencyShuttlePath: /Maps/_starcup/Shuttles/SYND_EvacShip.yml # starcup: added SYND_EvacShip.yml
         - type: StationJobs
-          availableJobs: # 58 jobs total w/o latejoins & interns, 69 jobs total w/ latejoins & interns
+          availableJobs: # 67 jobs total w/ interns
             # command (8)
             Captain: [ 0, 1 ]
             HeadOfPersonnel: [ 0, 1 ]
@@ -28,47 +28,47 @@
             ResearchDirector: [ 0, 1 ]
             Quartermaster: [ 0, 1 ]
             AdministrativeAssistant: [ 0, 1 ]
-            # service (14 - 15)
+            # service (15)
             Bartender: [ 0, 1 ]
-            Botanist: [ 2, 2 ]
+            Botanist: [ 0, 2 ]
             Chef: [ 0, 1 ]
-            Janitor: [ 2, 2 ]
+            Janitor: [ 0, 2 ]
             Chaplain: [ 0, 1 ]
             Librarian: [ 0, 1 ]
-            ServiceWorker: [ 2, 3 ]
+            ServiceWorker: [ 0, 3 ]
             Reporter: [ 0, 1 ]
             Clown: [ 0, 1 ]
             Mime: [ 0, 1 ]
             Musician: [ 0, 1 ]
             # engineering (6)
-            AtmosphericTechnician: [ 2, 2 ]
-            StationEngineer: [ 4, 4 ]
-            TechnicalAssistant: [ 3, 3 ] #intern, not counted
-            # medical (6)
-            Chemist: [ 2, 2 ]
-            MedicalDoctor: [ 2, 2 ]
-            MedicalIntern: [ 2, 2 ] #intern, not counted
+            AtmosphericTechnician: [ 0, 2 ]
+            StationEngineer: [ 0, 4 ]
+            TechnicalAssistant: [ 0, 3 ] #intern, not counted
+            # medical (8)
+            Chemist: [ 0, 2 ]
+            MedicalDoctor: [ 0, 2 ]
+            MedicalIntern: [ 0, 2 ] #intern, not counted
             Paramedic: [ 0, 1 ]
             Psychologist: [ 0, 1 ]
             # science (6)
-            Scientist: [ 4, 4 ]
+            Scientist: [ 0, 4 ]
             Roboticist: [ 0, 2 ]
-            ResearchAssistant: [ 2, 2 ] #intern, not counted
-            # security (10 - 12)
+            ResearchAssistant: [ 0, 2 ] #intern, not counted
+            # security (11)
             Warden: [ 0, 1 ]
-            SecurityOfficer: [ 5, 5 ]
-            SecurityCadet: [ 3, 3 ] #intern, not counted
+            SecurityOfficer: [ 0, 5 ]
+            SecurityCadet: [ 0, 3 ] #intern, not counted
             Brigmedic: [ 0, 1 ]
             Lawyer: [ 0, 1 ]
             Detective: [ 0, 1 ]
-            Prisoner: [ 1, 2 ]
-            # supply (6)
-            SalvageSpecialist: [ 3, 3 ]
-            Courier: [ 2, 3 ]
-            CargoTechnician: [ 3, 3 ]
-            CargoAssistant: [ 2, 2 ] #intern, not counted
+            Prisoner: [ 0, 2 ]
+            # supply (9)
+            SalvageSpecialist: [ 0, 3 ]
+            Courier: [ 0, 3 ]
+            CargoTechnician: [ 0, 3 ]
+            CargoAssistant: [ 0, 2 ] #intern, not counted
             # civilian
-            Passenger: [ -1, -1 ] #infinite, not counted
-            # silicon (2)
+            Passenger: [ 0, -1 ] #infinite, not counted
+            # silicon (3)
             StationAi: [ 0, 1 ]
-            Borg: [ 2, 2 ]
+            Borg: [ 0, 2 ]

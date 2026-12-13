@@ -18,7 +18,7 @@
             !type:SyndicateNameGenerator
             prefixCreator: '-SC-HWKM'
         - type: StationJobs
-          availableJobs: # roundstart is # of beds, latejoin is at most one more
+          availableJobs: # latejoin is at most one more than number of beds
           # command
             Captain: [ 0, 1 ]
             HeadOfSecurity: [ 0, 1 ]
@@ -45,31 +45,31 @@
             Boxer: [ 0, 1 ]
           # engineering
             AtmosphericTechnician: [ 0, 2 ]
-            StationEngineer: [ 2, 3 ]
+            StationEngineer: [ 0, 3 ]
             TechnicalAssistant: [ 0, 2 ]
           # medical
             Chemist: [ 0, 1 ]
             Psychologist: [ 0, 1 ]
             Paramedic: [ 0, 1 ]
-            MedicalDoctor: [ 2, 3 ]
+            MedicalDoctor: [ 0, 3 ]
             MedicalIntern: [ 0, 2 ]
           # science
             Roboticist: [ 0, 1 ]
-            Scientist: [ 2, 3 ]
+            Scientist: [ 0, 3 ]
             ResearchAssistant: [ 0, 2 ]
           # silicon
-            Borg: [ 2, 3 ]
+            Borg: [ 0, 3 ]
           # security
             Warden: [ 0, 1 ]
             Detective: [ 0, 1 ]
-            SecurityOfficer: [ 2, 3 ]
+            SecurityOfficer: [ 0, 3 ]
             SecurityCadet: [ 0, 2 ]
             Brigmedic: [ 0, 1 ]
-            Prisoner: [ 2, 2 ]
+            Prisoner: [ 0, 2 ]
           # supply
             SalvageSpecialist: [ 0, 2 ]
-            CargoTechnician: [ 2, 3 ]
+            CargoTechnician: [ 0, 3 ]
             Courier: [ 0, 2 ]
             CargoAssistant: [ 0, 2 ]
           # civilian
-            Passenger: [ -1, -1 ]
+            Passenger: [ 0, -1 ]

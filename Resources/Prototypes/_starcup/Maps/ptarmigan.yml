@@ -31,7 +31,7 @@
 #        - OreDiamond
 #        - OreArtifactFragment
       - type: StationJobs
-        availableJobs: # 35 jobs total w/o latejoins, 41 jobs total w/ latejoins
+        availableJobs: # 40 jobs total w/ latejoins
       ## Command (3 - 3)
 #          HeadOfSecurity: [ 0, 1 ] - no laws on the moon
 #          ChiefMedicalOfficer: [ 0, 1 ] - unnecessary on station this small
@@ -49,7 +49,7 @@
           Courier: [ 0, 1 ]
           CargoTechnician: [ 0, 1 ]
           CargoAssistant: [ 0, 1 ]
-          SalvageSpecialist: [ 2, 2 ]
+          SalvageSpecialist: [ 0, 2 ]
       ## Medical (5 - 6)
           Psychologist: [ 0, 1 ]
           Chemist: [ 0, 1 ]
@@ -62,8 +62,8 @@
           Roboticist: [ 0, 1 ]
       ## Security (4 - 7)
 #          Brigmedic: [ 0, 1 ] - unnecessary on station this small
-#          SecurityOfficer: [ 4, 4 ] - not sure yet
-          Detective: [ 2, 2 ]
+#          SecurityOfficer: [ 0, 4 ] - not sure yet
+          Detective: [ 0, 2 ]
 #          Prisoner: [ 0, 1 ] # by request only
           SecurityCadet: [ 0, 2 ]
           Warden: [ 0, 1 ]
@@ -77,7 +77,7 @@
 #          Boxer: [ 0, 1 ] - maybe re-add when contender comes out?
 #          Lawyer: [ 0, 1 ] - no laws in antarctica
 #          Reporter: [ 0, 1 ] - no news for a station this small
-          Passenger: [ -1, -1 ] # infinite, not counted
+          Passenger: [ 0, -1 ] # infinite, not counted
           Chaplain: [ 0, 1 ]
           Clown: [ 0, 1 ]
           Librarian: [ 0, 1 ]

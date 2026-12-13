@@ -39,21 +39,21 @@
             Mime: [ 0, 1 ]
             Librarian: [ 0, 1 ]
             ServiceWorker: [ 0, 1 ]
-#            Boxer: [ 2, 2 ]  # not supported by map
+#            Boxer: [ 0, 2 ]  # not supported by map
           #engineering
-            AtmosphericTechnician: [ 2, 2 ]
-            StationEngineer: [ 2, 2 ]
+            AtmosphericTechnician: [ 0, 2 ]
+            StationEngineer: [ 0, 2 ]
             TechnicalAssistant: [ 0, 1 ]
           #medical
             Chemist: [ 0, 1 ]
             Psychologist: [ 0, 1 ]
             Paramedic: [ 0, 1 ]
 #            Surgeon: [ 0, 1 ]  # starcup: no surgery (yet)
-            MedicalDoctor: [ 2, 3 ]
+            MedicalDoctor: [ 0, 3 ]
             MedicalIntern: [ 0, 1 ]
           #science
             Roboticist: [ 0, 1 ]
-            Scientist: [ 2, 2 ]
+            Scientist: [ 0, 2 ]
             ResearchAssistant: [ 0, 1 ]
 #            ForensicMantis: [ 0, 1 ]  # starcup: no epistemics
             Chaplain: [ 0, 1 ]
@@ -63,18 +63,18 @@
           #security
             Warden: [ 0, 1 ]
             Detective: [ 0, 1 ]
-            SecurityOfficer: [ 2, 3 ]
+            SecurityOfficer: [ 0, 3 ]
             SecurityCadet: [ 0, 1 ]
             Brigmedic: [ 0, 1 ]
-            Prisoner: [ 2, 2 ]
+            Prisoner: [ 0, 2 ]
           #justice
 #            Clerk: [ 0, 1 ]   # starcup: no law
 #            Prosecutor: [ 0, 1 ]   # starcup: no law
             Lawyer: [ 0, 1 ]
           #supply
-            SalvageSpecialist: [ 2, 2 ]
-            CargoTechnician: [ 2, 2 ]
+            SalvageSpecialist: [ 0, 2 ]
+            CargoTechnician: [ 0, 2 ]
             Courier: [ 0, 1 ]
             CargoAssistant: [ 0, 1 ]
           #civilian
-            Passenger: [ -1, -1 ]
+            Passenger: [ 0, -1 ]
