@@ -31,58 +31,58 @@
 #        - OreDiamond
 #        - OreArtifactFragment
       - type: StationJobs
-        availableJobs: # 35 jobs total w/o latejoins, 41 jobs total w/ latejoins
+        availableJobs: # 40 jobs total w/ latejoins
       ## Command (3 - 3)
-#          HeadOfSecurity: [ 1, 1 ] - no laws on the moon
-#          ChiefMedicalOfficer: [ 1, 1 ] - unnecessary on station this small
-#          ChiefEngineer: [ 1, 1 ] - unnecessary with so little to manage
-#          ResearchDirector: [ 1, 1 ] - unnecessary on station this small
-#          HeadOfPersonnel: [ 1, 1 ] - unnecessary on station this small (maybe)
-          AdministrativeAssistant: [ 1, 1 ]
-          Captain: [ 1, 1 ]
-          Quartermaster: [ 1, 1 ]
+#          HeadOfSecurity: [ 0, 1 ] - no laws on the moon
+#          ChiefMedicalOfficer: [ 0, 1 ] - unnecessary on station this small
+#          ChiefEngineer: [ 0, 1 ] - unnecessary with so little to manage
+#          ResearchDirector: [ 0, 1 ] - unnecessary on station this small
+#          HeadOfPersonnel: [ 0, 1 ] - unnecessary on station this small (maybe)
+          AdministrativeAssistant: [ 0, 1 ]
+          Captain: [ 0, 1 ]
+          Quartermaster: [ 0, 1 ]
       ## Engineering (3 - 3)
-          AtmosphericTechnician: [ 1, 1 ]
-          StationEngineer: [ 1, 1 ]
-          TechnicalAssistant: [ 1, 1 ]
+          AtmosphericTechnician: [ 0, 1 ]
+          StationEngineer: [ 0, 1 ]
+          TechnicalAssistant: [ 0, 1 ]
       ## Logistics (5 - 5)
-          Courier: [ 1, 1 ]
-          CargoTechnician: [ 1, 1 ]
-          CargoAssistant: [ 1, 1 ]
-          SalvageSpecialist: [ 2, 2 ]
+          Courier: [ 0, 1 ]
+          CargoTechnician: [ 0, 1 ]
+          CargoAssistant: [ 0, 1 ]
+          SalvageSpecialist: [ 0, 2 ]
       ## Medical (5 - 6)
-          Psychologist: [ 1, 1 ]
-          Chemist: [ 1, 1 ]
-          MedicalDoctor: [ 1, 2 ]
-          MedicalIntern: [ 1, 1 ]
-          Paramedic: [ 1, 1 ]
+          Psychologist: [ 0, 1 ]
+          Chemist: [ 0, 1 ]
+          MedicalDoctor: [ 0, 2 ]
+          MedicalIntern: [ 0, 1 ]
+          Paramedic: [ 0, 1 ]
       ## Science (3 - 4)
-          Scientist: [ 1, 2 ]
-          ResearchAssistant: [ 1, 1 ]
-          Roboticist: [ 1, 1 ]
+          Scientist: [ 0, 2 ]
+          ResearchAssistant: [ 0, 1 ]
+          Roboticist: [ 0, 1 ]
       ## Security (4 - 7)
-#          Brigmedic: [ 1, 1 ] - unnecessary on station this small
-#          SecurityOfficer: [ 4, 4 ] - not sure yet
-          Detective: [ 2, 2 ]
-          Prisoner: [ 0, 1 ]
-          SecurityCadet: [ 1, 2 ]
-          Warden: [ 1, 1 ]
+#          Brigmedic: [ 0, 1 ] - unnecessary on station this small
+#          SecurityOfficer: [ 0, 4 ] - not sure yet
+          Detective: [ 0, 2 ]
+#          Prisoner: [ 0, 1 ] # by request only
+          SecurityCadet: [ 0, 2 ]
+          Warden: [ 0, 1 ]
       ## Service (5 - 6)
-          Bartender: [ 1, 1 ]
-          Botanist: [ 1, 1 ]
-          Chef: [ 1, 1 ]
-          Janitor: [ 1, 1 ]
-          ServiceWorker: [ 1, 2 ]
+          Bartender: [ 0, 1 ]
+          Botanist: [ 0, 1 ]
+          Chef: [ 0, 1 ]
+          Janitor: [ 0, 1 ]
+          ServiceWorker: [ 0, 2 ]
       ## Civilian (6+ - 7+)
-#          Boxer: [ 1, 1 ] - maybe re-add when contender comes out?
-#          Lawyer: [ 1, 1 ] - no laws in antarctica
-#          Reporter: [ 1, 1 ] - no news for a station this small
-          Passenger: [ -1, -1 ] # infinite, not counted
-          Chaplain: [ 1, 1 ]
-          Clown: [ 1, 1 ]
-          Librarian: [ 1, 1 ]
-          Mime: [ 1, 2 ]
-          Musician: [ 1, 1 ]
+#          Boxer: [ 0, 1 ] - maybe re-add when contender comes out?
+#          Lawyer: [ 0, 1 ] - no laws in antarctica
+#          Reporter: [ 0, 1 ] - no news for a station this small
+          Passenger: [ 0, -1 ] # infinite, not counted
+          Chaplain: [ 0, 1 ]
+          Clown: [ 0, 1 ]
+          Librarian: [ 0, 1 ]
+          Mime: [ 0, 2 ]
+          Musician: [ 0, 1 ]
       ## Silicon (1 - 1)
-          Borg: [ 1, 1 ]
-#          StationAi: [ 1, 1 ] - unnecessary on a station this small
+          Borg: [ 0, 1 ]
+#          StationAi: [ 0, 1 ] - unnecessary on a station this small
