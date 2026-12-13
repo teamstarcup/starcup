@@ -18,63 +18,63 @@
         - type: StationJobs
           availableJobs:
           #Command
-            Captain: [ 1, 1 ]
-            HeadOfSecurity: [ 1, 1 ]
-            HeadOfPersonnel: [ 1, 1 ]
-#            ChiefJustice: [ 1, 1 ]  # starcup: no law
-            ChiefMedicalOfficer: [ 1, 1 ]
-            ChiefEngineer: [ 1, 1 ]
-            Quartermaster: [ 1, 1 ]
-            ResearchDirector: [ 1, 1 ]
-            AdministrativeAssistant: [ 1, 1 ]
-            StationAi: [ 1, 1 ]
+            Captain: [ 0, 1 ]
+            HeadOfSecurity: [ 0, 1 ]
+            HeadOfPersonnel: [ 0, 1 ]
+#            ChiefJustice: [ 0, 1 ]  # starcup: no law
+            ChiefMedicalOfficer: [ 0, 1 ]
+            ChiefEngineer: [ 0, 1 ]
+            Quartermaster: [ 0, 1 ]
+            ResearchDirector: [ 0, 1 ]
+            AdministrativeAssistant: [ 0, 1 ]
+            StationAi: [ 0, 1 ]
           #service
-            Reporter: [ 1, 1 ]
-            Janitor: [ 1, 1 ]
-            Bartender: [ 1, 1 ]
-            Botanist: [ 1, 1 ]
-            Chef: [ 1 , 1 ]
-            Musician: [ 1, 1 ]
-            Clown: [ 1, 1 ]
-            Mime: [ 1, 1 ]
-            Librarian: [ 1, 1 ]
-            ServiceWorker: [ 1, 1 ]
+            Reporter: [ 0, 1 ]
+            Janitor: [ 0, 1 ]
+            Bartender: [ 0, 1 ]
+            Botanist: [ 0, 1 ]
+            Chef: [ 0 , 1 ]
+            Musician: [ 0, 1 ]
+            Clown: [ 0, 1 ]
+            Mime: [ 0, 1 ]
+            Librarian: [ 0, 1 ]
+            ServiceWorker: [ 0, 1 ]
 #            Boxer: [ 2, 2 ]  # not supported by map
           #engineering
             AtmosphericTechnician: [ 2, 2 ]
             StationEngineer: [ 2, 2 ]
-            TechnicalAssistant: [ 1, 1 ]
+            TechnicalAssistant: [ 0, 1 ]
           #medical
-            Chemist: [ 1, 1 ]
-            Psychologist: [ 1, 1 ]
-            Paramedic: [ 1, 1 ]
-#            Surgeon: [ 1, 1 ]  # starcup: no surgery (yet)
+            Chemist: [ 0, 1 ]
+            Psychologist: [ 0, 1 ]
+            Paramedic: [ 0, 1 ]
+#            Surgeon: [ 0, 1 ]  # starcup: no surgery (yet)
             MedicalDoctor: [ 2, 3 ]
-            MedicalIntern: [ 1, 1 ]
+            MedicalIntern: [ 0, 1 ]
           #science
-            Roboticist: [ 1, 1 ]
+            Roboticist: [ 0, 1 ]
             Scientist: [ 2, 2 ]
-            ResearchAssistant: [ 1, 1 ]
-#            ForensicMantis: [ 1, 1 ]  # starcup: no epistemics
-            Chaplain: [ 1, 1 ]
+            ResearchAssistant: [ 0, 1 ]
+#            ForensicMantis: [ 0, 1 ]  # starcup: no epistemics
+            Chaplain: [ 0, 1 ]
           #Silicon
-#            MedicalBorg: [ 1, 1 ]  # starcup: no medical borgs
-            Borg: [ 1, 1 ]
+#            MedicalBorg: [ 0, 1 ]  # starcup: no medical borgs
+            Borg: [ 0, 1 ]
           #security
-            Warden: [ 1, 1 ]
-            Detective: [ 1, 1 ]
+            Warden: [ 0, 1 ]
+            Detective: [ 0, 1 ]
             SecurityOfficer: [ 2, 3 ]
-            SecurityCadet: [ 1, 1 ]
-            Brigmedic: [ 1, 1 ]
+            SecurityCadet: [ 0, 1 ]
+            Brigmedic: [ 0, 1 ]
             Prisoner: [ 2, 2 ]
           #justice
-#            Clerk: [ 1, 1 ]   # starcup: no law
-#            Prosecutor: [ 1, 1 ]   # starcup: no law
-            Lawyer: [ 1, 1 ]
+#            Clerk: [ 0, 1 ]   # starcup: no law
+#            Prosecutor: [ 0, 1 ]   # starcup: no law
+            Lawyer: [ 0, 1 ]
           #supply
             SalvageSpecialist: [ 2, 2 ]
             CargoTechnician: [ 2, 2 ]
-            Courier: [ 1, 1 ]
-            CargoAssistant: [ 1, 1 ]
+            Courier: [ 0, 1 ]
+            CargoAssistant: [ 0, 1 ]
           #civilian
             Passenger: [ -1, -1 ]

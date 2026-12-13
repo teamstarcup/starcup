@@ -20,14 +20,14 @@
         - type: StationJobs
           availableJobs: # jobs are effectively infinite for the purposes of this event
             # command (8)
-            Captain: [ 1, 1 ] # command should still be limited
-            HeadOfPersonnel: [ 1, 1 ] # command should still be limited
-            HeadOfSecurity: [ 1, 1 ] # command should still be limited
-            ChiefMedicalOfficer: [ 1, 1 ] # command should still be limited
-            ChiefEngineer: [ 1, 1 ] # command should still be limited
-            ResearchDirector: [ 1, 1 ] # command should still be limited
-            Quartermaster: [ 1, 1 ] # command should still be limited
-            AdministrativeAssistant: [ 1, 1 ] # command should still be limited
+            Captain: [ 0, 1 ] # command should still be limited
+            HeadOfPersonnel: [ 0, 1 ] # command should still be limited
+            HeadOfSecurity: [ 0, 1 ] # command should still be limited
+            ChiefMedicalOfficer: [ 0, 1 ] # command should still be limited
+            ChiefEngineer: [ 0, 1 ] # command should still be limited
+            ResearchDirector: [ 0, 1 ] # command should still be limited
+            Quartermaster: [ 0, 1 ] # command should still be limited
+            AdministrativeAssistant: [ 0, 1 ] # command should still be limited
             # service
             Bartender: [ -1, -1 ]
             Botanist: [ -1, -1 ]
@@ -70,5 +70,5 @@
             # civilian
             Passenger: [ -1, -1 ]
             # silicon (1)
-            StationAi: [ 1, 1 ] # command should still be limited
+            StationAi: [ 0, 1 ] # command should still be limited
             Borg: [ -1, -1 ]
