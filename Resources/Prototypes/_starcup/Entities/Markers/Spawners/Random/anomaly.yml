@@ -7,11 +7,14 @@
       weight: 50
     - !type:NestedSelector
       tableId: RareAnomalyTable
-      weight: 20
+      weight: 30
     - !type:NestedSelector
       tableId: InjectionAnomalyTable
-      weight: 30
+      weight: 20
 
+# Common Anomalies
+# (Anomalies which are mostly safe or predictable to manage)
+# (flesh and flora are borderline due to their crit effects, but at least the effects are contained)
 - type: entityTable
   id: CommonAnomalyTable
   table: !type:GroupSelector
@@ -23,6 +26,9 @@
     - id: RandomRockAnomalySpawner
     - id: AnomalyTech
 
+# Rare Anomalies
+# (anomalies which are especially dangerous/difficult to manage)
+# (or, in shadow's case, extremely punishing if it spawns in an inaccessible area)
 - type: entityTable
   id: RareAnomalyTable
   table: !type:GroupSelector
@@ -31,21 +37,23 @@
     - id: AnomalyGravity
     - id: AnomalyLiquid
     - id: AnomalyPyroclastic
-    - id: AnomalyShadow
 #    - id: AnomalySanta # seasonal silliness
+    - id: AnomalyShadow
 
+# Infection Anomalies
+# (didn't bother splitting this list, but Pyro and Bluespace have a case for rarity due to their danger/mischief)
 - type: entityTable
   id: InjectionAnomalyTable
   table: !type:GroupSelector
     children:
-    - id: AnomalyTrapPyroclastic
-    - id: AnomalyTrapElectricity
-    - id: AnomalyTrapShadow
-    - id: AnomalyTrapIce
-    - id: AnomalyTrapFlora
     - id: AnomalyTrapBluespace
+    - id: AnomalyTrapElectricity
     - id: AnomalyTrapFlesh
+    - id: AnomalyTrapFlora
     - id: AnomalyTrapGravity
-    - id: AnomalyTrapTech
+    - id: AnomalyTrapIce
+    - id: AnomalyTrapPyroclastic
     - id: AnomalyTrapRock
+    - id: AnomalyTrapShadow
+    - id: AnomalyTrapTech
 #    - id: AnomalyTrapSanta # seasonal silliness
