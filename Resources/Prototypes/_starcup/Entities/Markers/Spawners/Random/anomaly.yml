@@ -1,0 +1,51 @@
+- type: entityTable
+  id: AnomalySpawnTable
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      tableId: CommonAnomalyTable
+      weight: 50
+    - !type:NestedSelector
+      tableId: RareAnomalyTable
+      weight: 20
+    - !type:NestedSelector
+      tableId: InjectionAnomalyTable
+      weight: 30
+
+- type: entityTable
+  id: CommonAnomalyTable
+  table: !type:GroupSelector
+    children:
+    - id: AnomalyBluespace
+    - id: AnomalyFlora
+    - id: AnomalyFlesh
+    - id: AnomalyIce
+    - id: RandomRockAnomalySpawner
+    - id: AnomalyTech
+
+- type: entityTable
+  id: RareAnomalyTable
+  table: !type:GroupSelector
+    children:
+    - id: AnomalyElectricity
+    - id: AnomalyGravity
+    - id: AnomalyLiquid
+    - id: AnomalyPyroclastic
+    - id: AnomalyShadow
+#    - id: AnomalySanta # seasonal silliness
+
+- type: entityTable
+  id: InjectionAnomalyTable
+  table: !type:GroupSelector
+    children:
+    - id: AnomalyTrapPyroclastic
+    - id: AnomalyTrapElectricity
+    - id: AnomalyTrapShadow
+    - id: AnomalyTrapIce
+    - id: AnomalyTrapFlora
+    - id: AnomalyTrapBluespace
+    - id: AnomalyTrapFlesh
+    - id: AnomalyTrapGravity
+    - id: AnomalyTrapTech
+    - id: AnomalyTrapRock
+#    - id: AnomalyTrapSanta # seasonal silliness
