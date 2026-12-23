@@ -23,9 +23,21 @@
     - AnomalyShadow
     - AnomalyTech
     #- AnomalySanta
-    rareChance: 0.3
+# begin starcup
+    rareChance: 0.5 # from 0.3, timed despawn means they can be more common
     rarePrototypes:
-    - RandomAnomalyInjectorSpawner
+#    - RandomAnomalyInjectorSpawner - it doesn't like spawning a spawner of spawners
+    - AnomalyTrapPyroclastic
+    - AnomalyTrapElectricity
+    - AnomalyTrapShadow
+    - AnomalyTrapIce
+    - AnomalyTrapFlora
+    - AnomalyTrapBluespace
+    - AnomalyTrapFlesh
+    - AnomalyTrapGravity
+    - AnomalyTrapTech
+    - AnomalyTrapRock
+# end starcup
     offset: 0.15 # not to put it higher. The anomaly sychnronizer looks for anomalies within this radius, and if the radius is higher, the anomaly can be attracted from a neighboring tile.
 
 - type: entity
