@@ -47,3 +47,6 @@ trait-screenvision-desc = Due to certain circumstances, your eyes are replaced w
 
 trait-sleepy-name = Sleepy
 trait-sleepy-desc = You aren't that picky about where you rest your head. You are able to fall asleep wherever you feel like, whenever you feel like.
+
+trait-unanomalous-name = Unanomalous
+trait-unanomalous-desc = Your body is incompatible with anomalous possession, preventing injection anomalies from affecting you.
