@@ -44,16 +44,16 @@ uplink-disposable-turret-desc-starcup = Looks and functions like a normal electr
 
 uplink-eva-nanotrasen-name = NanoTrasen EVA Bundle
 
-uplink-hardsuit-nanotrasen-name = NanoTrasen Hardsuit
-uplink-hardsuit-nanotrasen-desc = Nanotrasen's well known armored blueblood hardsuit, capable of space walks and bullet resistant.
+uplink-hardsuit-fpa-name = FPA Hardsuit
+uplink-hardsuit-fpa-desc = Five Points Armory's infamous armored blueblood hardsuit, capable of space walks and bullet resistant.
 
-uplink-nanotrasen-raid-name = NanoTrasen Raid Suit
-uplink-nanotrasen-raid-desc = A very durable and reasonably flexible suit of blueblood armor, reinforced against all common forms of damage but not capable of space walks. Comes with a sick helmet.
+uplink-fpa-raid-name = FPA Raid Suit
+uplink-fpa-raid-desc = A very durable and reasonably flexible suit of blueblood armor, reinforced against all common forms of damage but not capable of space walks. Comes with a sick helmet.
 
-uplink-hardsuit-ntelite-name = NanoTrasen Elite Hardsuit
-uplink-hardsuit-ntelite-desc = An elite version of the blueblood hardsuit, with improved mobility and fireproofing.
+uplink-hardsuit-fpaelite-name = FPA Elite Hardsuit
+uplink-hardsuit-fpaelite-desc = An elite version of the blueblood hardsuit, with improved mobility and fireproofing.
 
-uplink-clothing-outer-hardsuit-juggernaut-name-starcup = NanoTrasen Juggernaut Suit
+uplink-clothing-outer-hardsuit-juggernaut-name-starcup = FPA Juggernaut Suit
 
 uplink-cigarettes-name-starcup = NanoTrasen Smokes Packet
 
