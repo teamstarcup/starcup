@@ -39,6 +39,7 @@ clothing-nanotrasen-hardsuit-elite = [color=#007bff]NanoTrasen elite hardsuit[/c
 clothing-nanotrasen-hardsuit-commander = [color=#007bff]NanoTrasen commander hardsuit[/color]
 clothing-nanotrasen-hardsuit-juggernaut = [color=#007bff]NanoTrasen juggernaut suit[/color]
 clothing-nanotrasen-eva-suit = [color=#007bff]NanoTrasen EVA suit[/color]
+clothing-scarab-hardsuit = [color=#007bff]Gorlex defector hardsuit[/color]
 
 ## Shoes
 clothing-nanotrasen-magboots = [color=#007bff]blueblood magboots[/color]
