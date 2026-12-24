@@ -58,7 +58,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 30
+        damage: 120
       behaviors:
       - !type:DoActsBehavior
         acts: ["Destruction"]
@@ -67,6 +67,13 @@
           path: /Audio/Effects/break_stone.ogg
           params:
             volume: -6
+  # begin starcup
+  - type: SoundOnGather
+  - type: Gatherable
+    toolWhitelist:
+      tags:
+      - Pickaxe
+  # end starcup
 
 - type: entity
   abstract: true
@@ -432,10 +439,12 @@
       map: [ "enum.MiningScannerVisualLayers.Overlay" ]
 
 - type: entity
-  parent: [ BaseRockGibtonite, AsteroidRock ]
+  parent: [ BaseRockGibtonite, BaseAsteroidRock ]
   id: AsteroidRockGibtonite
+  name: asteroid rock
   components:
   - type: Sprite
+    sprite: Structures/Walls/rock.rsi
     layers:
     - state: rock_asteroid
     - map: [ "enum.EdgeLayer.South" ]
@@ -762,10 +771,14 @@
       map: [ "enum.MiningScannerVisualLayers.Overlay" ]
 
 - type: entity
-  parent: [ BaseRockGibtonite, IronRock ]
+  parent: [ BaseRockGibtonite, BaseAsteroidRock ]
   id: IronRockGibtonite
+  name: ironrock
   components:
+  - type: Icon
+    state: ironsandstone
   - type: Sprite
+    sprite: Structures/Walls/rock.rsi
     layers:
     - state: ironrock
     - map: [ "enum.EdgeLayer.South" ]
