@@ -11,18 +11,18 @@ clothing-nanotrasen-chest-rig = [color=#007bff]chest rig[/color]
 clothing-nanotrasen-headset = [color=#007bff]blueblood over-ear headset[/color]
 
 ## Eyes
-clothing-nanotrasen-visor = [color=#007bff]NanoTrasen visor[/color]
-clothing-nanotrasen-medical-visor = [color=#007bff]NanoTrasen medical visor[/color]
+clothing-fpa-visor = [color=#007bff]FPA visor[/color]
+clothing-fpa-medical-visor = [color=#007bff]FPA medical visor[/color]
 
 ## Hands
 clothing-nanotrasen-knuckle-dusters = [color=#007bff]NanoTrasen knuckle dusters[/color]
 
 ## Head
-clothing-nanotrasen-eva-helmet = [color=#007bff]NanoTrasen EVA helmet[/color]
+clothing-fpa-eva-helmet = [color=#007bff]FPA EVA helmet[/color]
 clothing-nanotrasen-pyjama-hat-black = [color=#007bff]NanoTrasen black pyjama hat[/color]
 clothing-nanotrasen-pyjama-hat-blue = [color=#007bff]NanoTrasen blue pyjama hat[/color]
-clothing-nanotrasen-swat-helmet = [color=#007bff]NanoTrasen SWAT helmet[/color]
-clothing-nanotrasen-raid-helmet = [color=#007bff]NanoTrasen raid helmet[/color]
+clothing-fpa-swat-helmet = [color=#007bff]FPA SWAT helmet[/color]
+clothing-fpa-raid-helmet = [color=#007bff]FPA raid helmet[/color]
 
 ## Mask
 clothing-nanotrasen-gas-mask = [color=#007bff]NanoTrasen gas mask[/color]
@@ -31,14 +31,14 @@ clothing-nanotrasen-gas-mask = [color=#007bff]NanoTrasen gas mask[/color]
 clothing-nanotrasen-blue-scarf = [color=#007bff]striped NanoTrasen blue scarf[/color]
 
 ## Outer
-clothing-nanotrasen-elite-web-vest = [color=#007bff]elite web vest[/color]
-clothing-nanotrasen-raid-suit = [color=#007bff]NanoTrasen raid suit[/color]
-clothing-nanotrasen-hardsuit = [color=#007bff]blueblood hardsuit[/color]
-clothing-nanotrasen-hardsuit-medic = [color=#007bff]blueblood medic hardsuit[/color]
-clothing-nanotrasen-hardsuit-elite = [color=#007bff]NanoTrasen elite hardsuit[/color]
-clothing-nanotrasen-hardsuit-commander = [color=#007bff]NanoTrasen commander hardsuit[/color]
-clothing-nanotrasen-hardsuit-juggernaut = [color=#007bff]NanoTrasen juggernaut suit[/color]
-clothing-nanotrasen-eva-suit = [color=#007bff]NanoTrasen EVA suit[/color]
+clothing-fpa-elite-web-vest = [color=#007bff]elite web vest[/color]
+clothing-fpa-raid-suit = [color=#007bff]FPA raid suit[/color]
+clothing-fpa-hardsuit = [color=#007bff]blueblood hardsuit[/color]
+clothing-fpa-hardsuit-medic = [color=#007bff]blueblood medic hardsuit[/color]
+clothing-fpa-hardsuit-elite = [color=#007bff]FPA elite hardsuit[/color]
+clothing-fpa-hardsuit-commander = [color=#007bff]FPA commander hardsuit[/color]
+clothing-fpa-hardsuit-juggernaut = [color=#007bff]FPA juggernaut suit[/color]
+clothing-fpa-eva-suit = [color=#007bff]FPA EVA suit[/color]
 
 ## Shoes
 clothing-nanotrasen-magboots = [color=#007bff]blueblood magboots[/color]
