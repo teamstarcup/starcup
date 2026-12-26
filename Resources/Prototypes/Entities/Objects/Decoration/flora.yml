@@ -27,7 +27,7 @@
 
 - type: entity
   abstract: true
-  parent: StructureHealthFurnitureStrong
+  parent: VascularSystemPlant # starcup
   id: BaseTree
   description: Yep, it's a tree.
   components:
@@ -59,23 +59,16 @@
     damageModifierSet: WoodMod
   - type: Injurable
     damageContainer: StructuralBiological
+  # begin starcup
   - type: Destructible
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 80
+        damage: 400
       behaviors:
-      - !type:PlaySoundBehavior
-        sound:
-          path: /Audio/Effects/tree_fell.ogg
-          params:
-            volume: 5
-            variation: 0.05
-      - !type:SpawnEntitiesBehavior
-        spawn:
-          Log:
-            min: 2
-            max: 8
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  # end starcup
   - type: TypingIndicator # Add diona typing indicator here so that diona players keep the same typing bubble when polymorphed into a tree.
     proto: diona
 
@@ -98,13 +91,30 @@
         - WallLayer
 
 - type: entity
-  parent: BaseTree
+  parent: VascularSystemPlant # starcup: reparented for Destructible conflicts
   id: BaseTreeLarge
   abstract: true
   components:
+  # begin starcup: copying FloraTree except on some Sprite fields
+  - type: SpriteFade
+  - type: Clickable
   - type: Sprite
+    noRot: true
     sprite: Objects/Decoration/Flora/flora_treeslarge.rsi
+    drawdepth: Overdoors
     offset: 0,1.55
+  - type: Physics
+    bodyType: Static
+  - type: MeleeSound
+    soundGroups:
+      Brute:
+        path: /Audio/Effects/chop.ogg
+        params:
+          variation: 0.05
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: Injurable
+    damageContainer: StructuralBiological
   - type: Fixtures
     fixtures:
       fix1:
@@ -114,6 +124,28 @@
         density: 2000
         layer:
         - WallLayer
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 400
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 250
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: SolutionContainerManager
+    solutions:
+      pool:
+        maxVol: 50
+        reagents:
+        - ReagentId: Resin
+          Quantity: 50
+    # end starcup
 
 - type: entity
   parent: BaseTree
@@ -220,6 +252,7 @@
   parent: BaseTree
   id: FloraTree
   name: tree
+  suffix: Jungle # starcup: Added for clarity, as there's more variation in trees now.
   components:
   - type: Sprite
     layers:
@@ -234,6 +267,31 @@
         tree04: ""
         tree05: ""
         tree06: ""
+  # begin starcup: add stumps
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 5
+            variation: 0.05
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 3
+          SwampStump:
+            min: 1
+            max: 1
+        offset: 0
+  # end starcup
 
 - type: entity
   parent: BaseTreeSnow
@@ -253,6 +311,31 @@
         treesnow04: ""
         treesnow05: ""
         treesnow06: ""
+  # begin starcup: add stumps
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 5
+            variation: 0.05
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 3
+          ConiferSnowyStump:
+            min: 1
+            max: 1
+        offset: 0
+  # end starcup
 
 - type: entity
   parent: BaseTreeSnow
@@ -266,6 +349,7 @@
   parent: BaseTreeLarge
   id: FloraTreeLarge
   name: large tree
+  suffix: Jungle # starcup: Added for clarity, as there's more variation in trees now.
   components:
   - type: Sprite
     layers:
@@ -280,6 +364,31 @@
         treelarge04: ""
         treelarge05: ""
         treelarge06: ""
+  # begin starcup: add stumps
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 250
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 7
+            variation: 0.05
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 3
+          DeciduousLargeStump:
+            min: 1
+            max: 1
+        offset: 0
+  # end starcup
 
 - type: entity
   parent: BaseTreeConifer
@@ -296,6 +405,31 @@
         treeconifer01: ""
         treeconifer02: ""
         treeconifer03: ""
+  # begin starcup: add stumps
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 5
+            variation: 0.05
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 3
+          ConiferSnowyStump:
+            min: 1
+            max: 1
+        offset: 0
+  # end starcup
 
 - type: entity
   parent: BaseTreeConifer
@@ -304,6 +438,31 @@
   components:
   - type: Sprite
     state: treechristmas01
+  # begin starcup: add stumps
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 5
+            variation: 0.05
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 3
+          ConiferSnowyStump:
+            min: 1
+            max: 1
+        offset: 0
+  # end starcup
 
 - type: entity
   parent: BaseTreeConifer
@@ -335,6 +494,31 @@
     receivedPopup: christmas-tree-got-gift
     deniedPopup: christmas-tree-no-gift
     requiredHoliday: FestiveSeason
+  # begin starcup: add stumps
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 5
+            variation: 0.05
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 3
+          ConiferSnowyStump:
+            min: 1
+            max: 1
+        offset: 0
+  # end starcup
 
 - type: entity
   parent: FloraTreeChristmas02
@@ -362,13 +546,50 @@
     state: treestumpconifer
 
 - type: entity
-  parent: FloraTree
+  parent: BaseTree # starcup: so it doesn't duplicate sounds/stumps
   id: ShadowTree
   name: dark wood
   description: The leaves are whispering about you.
   components:
   - type: Sprite
     sprite: Objects/Decoration/Flora/flora_shadow_trees.rsi
+    # begin starcup: copied from FloraTree as it's been reparented
+    layers:
+    - state: tree01
+      map: ["random"]
+  - type: RandomSprite
+    available:
+    - random:
+        tree01: ""
+        tree02: ""
+        tree03: ""
+        tree04: ""
+        tree05: ""
+        tree06: ""
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 5
+            variation: 0.05
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 3
+          SwampStump:
+            min: 1
+            max: 1
+        offset: 0
+    # end starcup
 
 - type: entity
   parent: BaseTree
@@ -394,16 +615,33 @@
         tree04: ""
         tree05: ""
         tree06: ""
+  # begin starcup: add stumps
   - type: Destructible
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 80
+        damage: 150
       behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: TreeFall
+          params:
+            volume: 5
+            variation: 0.05
       - !type:SpawnEntitiesBehavior
         spawn:
+          Log:
+            min: 2
+            max: 3
           MobLuminousObject:
             min: 0
             max: 1
+          LightStump:
+            min: 1
+            max: 1
+        offset: 0
+  # end starcup
 
 #endregion
