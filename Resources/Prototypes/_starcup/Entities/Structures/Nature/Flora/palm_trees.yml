@@ -36,7 +36,7 @@
         acts: [ "Destruction" ]
     - trigger:
         !type:DamageTrigger
-        damage: 50
+        damage: 80
       behaviors:
       - !type:PlaySoundBehavior
         sound:
@@ -61,7 +61,7 @@
   id: PalmStump
   components:
   - type: Sprite
-    offset: 0,0.9
+    offset: 0,0.8
     sprite: _starcup/Structures/Nature/Flora/Trees/PalmTrees/flora_palms.rsi
     state: treestump
     layers:
