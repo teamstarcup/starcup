@@ -1,0 +1,57 @@
+- type: entity
+  parent: FloorLavaEntityOld
+  id: FloorLavaEntity
+  components:
+  - type: IconSmooth
+    mode: NoSprite
+  - type: SmoothEdge
+  - type: Sprite
+    sprite: _starcup/Tiles/Planet/lava.rsi
+    layers:
+    - state: lava
+      sprite: Tiles/Planet/lava.rsi
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.South" ]
+      state: double_edge_south
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.East" ]
+      state: double_edge_east
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.North" ]
+      state: double_edge_north
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.West" ]
+      state: double_edge_west
+      shader: unshaded
+
+- type: entity
+  parent: FloorLavaEntityOld
+  id: FloorLavaFlowEntity
+  name: flowing lava
+  components:
+  - type: IconSmooth
+    mode: NoSprite
+  - type: SmoothEdge
+  - type: Sprite
+    sprite: _starcup/Tiles/Planet/lava_flow.rsi
+    layers:
+    - state: lava
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.South" ]
+      state: double_edge_south
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.East" ]
+      state: double_edge_east
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.North" ]
+      state: double_edge_north
+      shader: unshaded
+    - map: [ "enum.EdgeLayer.West" ]
+      state: double_edge_west
+      shader: unshaded
+  - type: TileEntityEffect
+    effects:
+    - !type:Flammable
+      multiplier: 5
+      multiplierOnExisting: 0.75
+    - !type:Ignite
