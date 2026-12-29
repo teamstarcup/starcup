@@ -1,1 +1,1 @@
-comms-console-announcement-title-nukie-starcup = NanoTrasen Nuclear Operative
+comms-console-announcement-title-nanotrasen = NanoTrasen Operative
