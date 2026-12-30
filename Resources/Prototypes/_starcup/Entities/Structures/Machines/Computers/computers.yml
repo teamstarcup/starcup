@@ -69,10 +69,10 @@
     - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
       state: generic_panel_open
   - type: AccessReader
-    access: [[ "NuclearOperative" ]]
+    access: [["SyndicateAgent"], ["CentralCommand"]]
   - type: CommunicationsConsole
-    title: comms-console-announcement-title-nukie-starcup
-    color: "#007ed9"
+    title: comms-console-announcement-title-nanotrasen
+    color: "#1a77ea"
     canShuttle: false
     global: true #announce to everyone they're about to fuck shit up
     announceSentBy: false # The title already says who they are.
@@ -80,4 +80,4 @@
   - type: Computer
     board: NanotrasenCommsComputerCircuitboard
   - type: PointLight
-    color: "#007ed9"
+    color: "#1a77ea"

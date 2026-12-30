@@ -348,7 +348,7 @@
   components:
   - type: Sprite
     sprite: _starcup/Structures/Nature/Flora/Trees/AlienTrees/flora_ajorax_trees.rsi
-    offset: 0,0
+    offset: 0,1
     layers:
     - state: treestump1
       map: ["random"]
@@ -554,7 +554,7 @@
         acts: [ "Destruction" ]
 
 - type: entity
-  parent: FloraTreeSporal
+  parent: BaseTree
   id: FloraTreeBruiseBonnet
   name: bruise bonnet
   description: The fruits of this alien tree look like particularly vibrant fresh bruises.

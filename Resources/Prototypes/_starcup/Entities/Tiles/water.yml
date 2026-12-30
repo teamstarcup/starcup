@@ -1,7 +1,7 @@
 - type: entity
   parent: FloorWaterEntity
-  id: FloorWaterEntityEdges
-  suffix: with edges
+  id: FloorWaterEntityShore
+  suffix: Shore
   components:
   - type: IconSmooth
     key: walls
@@ -28,7 +28,6 @@
   parent: FloorWaterEntity
   id: FloorWaterEntityDeep
   name: deep water
-  description: That's a paddlin'.
   components:
   - type: Sprite
     sprite: _starcup/Tiles/Planet/water_deep.rsi
@@ -43,8 +42,8 @@
 
 - type: entity
   parent: FloorWaterEntityDeep
-  id: FloorWaterEntityDeepEdges
-  suffix: with edges
+  id: FloorWaterEntityDeepShore
+  suffix: Shore
   components:
   - type: IconSmooth
     key: walls
@@ -58,6 +57,55 @@
     layers:
     - sprite: _starcup/Tiles/Planet/water_deep.rsi
       state: base
+    - map: [ "enum.EdgeLayer.South" ]
+      state: double_edge_south
+    - map: [ "enum.EdgeLayer.East" ]
+      state: double_edge_east
+    - map: [ "enum.EdgeLayer.North" ]
+      state: double_edge_north
+    - map: [ "enum.EdgeLayer.West" ]
+      state: double_edge_west
+
+- type: entity
+  parent: FloorWaterEntityDeep
+  id: FloorWaterEntityDeepEdges
+  suffix: Edged
+  components:
+  - type: IconSmooth
+    key: walls
+    mode: NoSprite
+  - type: Icon
+    sprite: _starcup/Tiles/Planet/water_deep.rsi
+    state: base
+  - type: SmoothEdge
+  - type: Sprite
+    sprite: _starcup/Tiles/Planet/water_creek.rsi
+    layers:
+    - sprite: _starcup/Tiles/Planet/water_deep.rsi
+      state: base
+    - map: [ "enum.EdgeLayer.South" ]
+      state: double_edge_south
+    - map: [ "enum.EdgeLayer.East" ]
+      state: double_edge_east
+    - map: [ "enum.EdgeLayer.North" ]
+      state: double_edge_north
+    - map: [ "enum.EdgeLayer.West" ]
+      state: double_edge_west
+
+- type: entity
+  parent: FloorWaterEntityDeep
+  id: FloorWaterEntityLake
+  suffix: Lake
+  components:
+  - type: IconSmooth
+    key: walls
+    mode: NoSprite
+  - type: SmoothEdge
+  - type: Sprite
+    sprite: _starcup/Tiles/Planet/water_lake.rsi
+    layers:
+    - sprite: _starcup/Tiles/Planet/water_lake.rsi
+      state: water
     - map: [ "enum.EdgeLayer.South" ]
       state: double_edge_south
     - map: [ "enum.EdgeLayer.East" ]
