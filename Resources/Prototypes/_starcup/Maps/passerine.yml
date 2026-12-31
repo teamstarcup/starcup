@@ -1,0 +1,43 @@
+- type: gameMap
+  id: Passerine
+  mapName: 'Passerine' # placeholder
+  mapPath: /Maps/_starcup/passerine.yml
+  minPlayers: 0
+  maxPlayers: 30 # planetary exploration helps handle bigger crowds
+  stations:
+    Passerine:
+      stationProto: StandardTerrestrialStation
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: '{0} Passerine Planetside Platform {1}'
+          nameGenerator:
+            !type:SyndicateNameGenerator
+            prefixCreator: 'SC'
+        - type: StationEmergencyShuttle
+          emergencyShuttlePath: /Maps/_starcup/Shuttles/SYND_EmergencyShuttle.yml
+        - type: StationJobs
+          availableJobs: # 18 job slots total, not counting passenger
+            # Command (0-1)
+            Captain: [ 0, 1 ]
+            # Silicon (0-1)
+            Borg: [ 0, 1 ]
+            # Engineering (0 - 1)
+            StationEngineer: [ 0, 1 ]
+            # Medical (0 - 1)
+            MedicalDoctor: [ 0, 1 ]
+            Psychologist: [ 0, 1 ]
+            # Science (0 - 0) - unnecessary
+            # Security (0 - 1)
+            SecurityOfficer: [ 0, 1 ]
+            # Logistics (0 - 0) - unnecessary
+            # Service (0 - 6)
+            Bartender: [ 0, 1 ]
+            Chaplain: [ 0, 1 ]
+            Chef: [ 0, 1 ]
+            Librarian: [ 0, 1 ]
+            ServiceWorker: [ 0, 1 ]
+            # Theater/Civilian (0-7+)
+            Clown: [ 0, 2 ]
+            Mime: [ 0, 3 ] # starcup bump
+            Musician: [ 0, 2 ]
+            Passenger: [ -1, -1 ] # infinite, not counted
