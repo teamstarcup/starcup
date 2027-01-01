@@ -1,7 +1,7 @@
 # Heavily modified from Impstation prototypes
 
 - type: entity
-  parent: [DrinkVisualsAllFilled, DrinkBottlePlasticSmallBaseFull]
+  parent: [DrinkFlaskBar]
   id: CaramexininBottle
   name: caramexinin bottle
   suffix: For Drinks, Full
@@ -13,10 +13,10 @@
       - ReagentId: Caramexinin
         Quantity: 60
   - type: Label
-    currentLabel: reagent-name-caramexinin
+    localizedLabel: reagent-name-caramexinin
 
 - type: entity
-  parent: DrinkBottlePlasticBaseFull
+  parent: Jug
   id: JugCocoa
   name: cocoa powder jug
   suffix: For Drinks, Full
@@ -28,7 +28,7 @@
       - ReagentId: CocoaPowder
         Quantity: 240
   - type: Label
-    currentLabel: reagent-name-cocoapowder
+    localizedLabel: reagent-name-cocoapowder
 
 - type: entity
   parent: DrinkBaseCup
