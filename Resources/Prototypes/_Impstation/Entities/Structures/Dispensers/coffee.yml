@@ -1,8 +1,9 @@
+# Heavily modified from Impstation prototypes
+
 - type: entity
-  id: ImpCoffeeMachine
+  id: ImpCoffeeMachineEmpty
   name: spacepresso machine
-  suffix: Filled
-  description: A sleek, modern coffee machine, fit for any spacefaring species to enjoy.
+  suffix: Empty
   parent: ReagentDispenserBase
   components:
   - type: Rotatable
@@ -13,7 +14,28 @@
       - state: coffeemachine
       - state: unshaded
         shader: unshaded
-  - type: EntityTableContainerFill # starcup: use entity tables
+  - type: Storage
+    openOnActivate: false
+    whitelist:
+      tags:
+      - DrinkBottle
+  - type: Transform
+    noRot: false
+  - type: Machine
+    board: ImpCoffeeMachineCircuitboard
+  - type: GuideHelp
+    guides:
+    - Bartender
+    - Drinks
+
+- type: entity
+  id: ImpCoffeeMachine
+  name: spacepresso machine
+  suffix: Filled
+  description: A sleek, modern coffee machine, fit for any spacefaring species to enjoy.
+  parent: ImpCoffeeMachineEmpty
+  components:
+  - type: EntityTableContainerFill
     containers:
       storagebase: !type:AllSelector
         children:
@@ -27,20 +49,3 @@
         - id: JugCocoa
         - id: DrinkTeaJug
         - id: DrinkGreenTeaJug
-  - type: Transform
-    noRot: false
-  - type: Machine
-    board: BoozeDispenserMachineCircuitboard
-  - type: GuideHelp
-    guides:
-    - Bartender
-    - Drinks
-  - type: StealTarget
-    stealGroup: BoozeDispenser
-
-- type: entity
-  id: ImpCoffeeMachineEmpty
-  suffix: Empty
-  parent: ImpCoffeeMachine
-  components:
-  - type: EntityTableContainerFill # starcup: entity tables
