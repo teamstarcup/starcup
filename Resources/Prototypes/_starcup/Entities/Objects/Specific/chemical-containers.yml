@@ -1,7 +1,7 @@
 # Heavily modified from Impstation prototypes
 
 - type: entity
-  parent: [DrinkFlaskBar]
+  parent: [DrinkVisualsAllFilled, DrinkBottlePlasticSmallBaseFull]
   id: CaramexininBottle
   name: caramexinin bottle
   suffix: For Drinks, Full
@@ -16,7 +16,7 @@
     localizedLabel: reagent-name-caramexinin
 
 - type: entity
-  parent: Jug
+  parent: CustomDrinkJugFilled
   id: JugCocoa
   name: cocoa powder jug
   suffix: For Drinks, Full
@@ -42,3 +42,6 @@
     sprite: _Impstation/Objects/Consumable/Drinks/coffeecup.rsi
     state: icon
   - type: Appearance
+  - type: Solution
+    solution:
+      maxVol: 40 # slightly bigger for more drinks options
