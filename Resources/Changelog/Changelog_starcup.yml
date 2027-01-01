@@ -1,15 +1,4 @@
 ﻿Entries:
-- author: KoboldCatgirl
-  changes:
-  - message: Added SyndComm chapel, menagerie & cryo area
-    type: Add
-  - message: Removed most lethal ammo from SC bar.
-    type: Tweak
-  - message: Added various useful items to SyndComm.
-    type: Tweak
-  id: 8089
-  time: '2025-08-05T17:13:00.0000000+00:00'
-  url: https://github.com/teamstarcup/starcup/pull/282
 - author: princesspengy
   changes:
   - message: departmental glasses loadouts for security and command, plus options
@@ -4633,3 +4622,13 @@
   id: 8588
   time: '2027-01-01T19:55:59.0000000+00:00'
   url: https://github.com/teamstarcup/starcup/pull/1076
+- author: KoboldCatgirl
+  changes:
+  - message: Reset all minimum job slots to 0, which should fix the Ready-Up bug forcing
+      people to spawn as jobs they didn't select.
+    type: Fix
+  - message: Removed default Prisoner slots from some smaller maps.
+    type: Tweak
+  id: 8589
+  time: '2027-01-01T20:03:51.0000000+00:00'
+  url: https://github.com/teamstarcup/starcup/pull/1063
