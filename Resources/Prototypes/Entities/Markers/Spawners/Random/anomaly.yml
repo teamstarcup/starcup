@@ -8,24 +8,29 @@
     - state: red
     - sprite: Structures/Specific/anomaly.rsi
       state: anom1
-  - type: RandomSpawner
-    chance: 1
-    prototypes:
-    - AnomalyPyroclastic
-    - AnomalyGravity
-    - AnomalyElectricity
-    - AnomalyFlesh
-    - AnomalyBluespace
-    - AnomalyIce
-    - RandomRockAnomalySpawner
-    - AnomalyLiquid
-    - AnomalyFlora
-    - AnomalyShadow
-    - AnomalyTech
-    #- AnomalySanta
-    rareChance: 0.3
-    rarePrototypes:
-    - RandomAnomalyInjectorSpawner
+# begin starcup - convert to table for easier management
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: AnomalySpawnTable
+#  - type: RandomSpawner
+#    chance: 1
+#    prototypes:
+#    - AnomalyPyroclastic
+#    - AnomalyGravity
+#    - AnomalyElectricity
+#    - AnomalyFlesh
+#    - AnomalyBluespace
+#    - AnomalyIce
+#    - RandomRockAnomalySpawner
+#    - AnomalyLiquid
+#    - AnomalyFlora
+#    - AnomalyShadow
+#    - AnomalyTech
+#    #- AnomalySanta
+#    rareChance: 0.3
+#    rarePrototypes:
+#    - RandomAnomalyInjectorSpawner
+# end starcup
     offset: 0.15 # not to put it higher. The anomaly sychnronizer looks for anomalies within this radius, and if the radius is higher, the anomaly can be attracted from a neighboring tile.
 
 - type: entity

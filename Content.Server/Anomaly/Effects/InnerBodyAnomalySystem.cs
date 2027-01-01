@@ -3,6 +3,7 @@ using Content.Server.Chat.Managers;
 using Content.Server.Jittering;
 using Content.Server.Mind;
 using Content.Server.Stunnable;
+using Content.Shared._starcup.Traits;
 using Content.Shared.Anomaly;
 using Content.Shared.Anomaly.Components;
 using Content.Shared.Anomaly.Effects;
@@ -73,6 +74,8 @@ public sealed partial class InnerBodyAnomalySystem : SharedInnerBodyAnomalySyste
         if (TryComp<InnerBodyAnomalyComponent>(args.OtherEntity, out var innerAnom) && innerAnom.Injected)
             return;
         if (!_mind.TryGetMind(args.OtherEntity, out _, out var mindComponent))
+            return;
+        if (HasComp<AnomalyInjectionImmuneComponent>(args.OtherEntity)) // starcup - anomaly-immune trait
             return;
 
         EntityManager.AddComponents(args.OtherEntity, ent.Comp.InjectionComponents);

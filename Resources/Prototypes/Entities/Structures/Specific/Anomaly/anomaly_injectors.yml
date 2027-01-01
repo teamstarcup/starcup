@@ -27,7 +27,13 @@
     whitelist:
       tags:
       - AnomalyHost
-  - type: AnomalyLocatorTarget # starcup
+# begin starcup - make detectable by anomaly locators; despawn after 10 minutes to spawn a new anomaly if not triggered
+  - type: TimedDespawn
+    lifetime: 600
+  - type: SpawnOnDespawn
+    prototype: RandomAnomalySpawner
+  - type: AnomalyLocatorTarget
+# end starcup
 
 - type: entity
   parent: BaseAnomalyInjector

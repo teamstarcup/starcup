@@ -1,0 +1,48 @@
+- type: entityTable
+  id: AnomalySpawnTable
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      tableId: StandardAnomalyTable
+      weight: 70
+    - !type:NestedSelector
+      tableId: InjectionAnomalyTable
+      weight: 30
+
+# Standard Anomalies
+# (Anomalies which are mostly safe or predictable to manage)
+# (flesh and flora are borderline due to their crit effects, but at least the effects are contained)
+- type: entityTable
+  id: StandardAnomalyTable
+  table: !type:GroupSelector
+    children:
+    - id: AnomalyBluespace
+    - id: AnomalyElectricity
+    - id: AnomalyFlora
+    - id: AnomalyFlesh
+    - id: AnomalyGravity
+    - id: AnomalyIce
+    - id: AnomalyLiquid
+    - id: AnomalyPyroclastic
+    - id: RandomRockAnomalySpawner
+#    - id: AnomalySanta # seasonal silliness
+    - id: AnomalyShadow
+    - id: AnomalyTech
+
+# Infection Anomalies
+# (didn't bother splitting this list, but Pyro and Bluespace have a case for rarity due to their danger/mischief)
+- type: entityTable
+  id: InjectionAnomalyTable
+  table: !type:GroupSelector
+    children:
+    - id: AnomalyTrapBluespace
+    - id: AnomalyTrapElectricity
+    - id: AnomalyTrapFlesh
+    - id: AnomalyTrapFlora
+    - id: AnomalyTrapGravity
+    - id: AnomalyTrapIce
+    - id: AnomalyTrapPyroclastic
+    - id: AnomalyTrapRock
+    - id: AnomalyTrapShadow
+    - id: AnomalyTrapTech
+#    - id: AnomalyTrapSanta # seasonal silliness
