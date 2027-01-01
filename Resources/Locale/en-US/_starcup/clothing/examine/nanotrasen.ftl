@@ -39,6 +39,7 @@ clothing-fpa-hardsuit-elite = [color=#007bff]FPA elite hardsuit[/color]
 clothing-fpa-hardsuit-commander = [color=#007bff]FPA commander hardsuit[/color]
 clothing-fpa-hardsuit-juggernaut = [color=#007bff]FPA juggernaut suit[/color]
 clothing-fpa-eva-suit = [color=#007bff]FPA EVA suit[/color]
+clothing-scarab-hardsuit = [color=#007bff]Gorlex defector hardsuit[/color]
 
 ## Shoes
 clothing-nanotrasen-magboots = [color=#007bff]blueblood magboots[/color]
