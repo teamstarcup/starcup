@@ -7,12 +7,19 @@
   color: "#bdfff3"
   recognizable: true
   metabolisms:
-    Digestion:
+    Bloodstream: # starcup: significant changes here
       metabolismRate: 0.1 #this should metabolise in the same amount of time as a drink in a 5:1 mix
-      metabolites:
-        Theobromine: -0.5
       effects:
       - !type:HealthChange
+        conditions: # only heal if theobromine is present and the creature is poisoned by theobromine
+        - !type:MetabolizerTypeCondition
+          type: [ Animal, Arachnid ]
+        #- !type:ReagentCondition # ideally should have this
+        #  reagent: Theobromine
+        #  min: 0.01
         damage:
           types:
-            Poison: -0.2
+            Poison: -0.4
+      - !type:AdjustReagent
+        reagent: Theobromine
+        amount: -0.25
