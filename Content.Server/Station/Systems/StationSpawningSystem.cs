@@ -23,6 +23,8 @@ using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using System.Numerics; // Starcup
+using Content.Shared.Sprite; // Starcup
 
 namespace Content.Server.Station.Systems;
 
@@ -43,6 +45,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
     [Dependency] private MetaDataSystem _metaSystem = default!;
     [Dependency] private PdaSystem _pdaSystem = default!;
     [Dependency] private MindSystem _mindSystem = default!;
+    [Dependency] private SharedScaleVisualsSystem _scaleVisuals = default!; // Starcup
 
     /// <summary>
     /// Attempts to spawn a player character onto the given station.
@@ -138,6 +141,12 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
             _humanoidProfile.ApplyProfileTo(entity.Value, profile);
             _metaSystem.SetEntityName(entity.Value, profile.Name);
 
+            //Begin Starcup
+            var height = Math.Clamp(MathF.Round(profile.Height, 2), species.MinHeight, species.MaxHeight);
+            var scale = new Vector2(species.ScaleHeight ? height : 1f, height);
+            scale *= species.BaseScale;
+            _scaleVisuals.SetSpriteScale(entity.Value, scale);
+            //End Starcup
             if (profile.FlavorText != "" && _configurationManager.GetCVar(CCVars.FlavorText))
             {
                 AddComp<DetailExaminableComponent>(entity.Value).Content = profile.FlavorText;
