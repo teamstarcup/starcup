@@ -219,8 +219,8 @@
       reagents:
       - ReagentId: Milk
         Quantity: 120
-  - type: Tag
-    tags: [ ]
+  #- type: Tag # starcup: allow insertion into dispensers
+  #  tags: [ ]
 
 - type: entity
   parent: DrinkCartonNormalBase
@@ -241,8 +241,8 @@
       reagents:
       - ReagentId: MilkSoy
         Quantity: 120
-  - type: Tag
-    tags: [ ]
+  #- type: Tag # starcup: allow insertions into containers
+  #  tags: [ ]
 
 - type: entity
   parent: [DrinkBaseMaterialPlastic, DrinkCartonNormalBase]
