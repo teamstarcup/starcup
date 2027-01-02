@@ -1,0 +1,47 @@
+# Heavily modified from Impstation prototypes
+
+- type: entity
+  parent: [DrinkVisualsAllFilled, DrinkBottlePlasticSmallBaseFull]
+  id: CaramexininBottle
+  name: caramexinin bottle
+  suffix: For Drinks, Full
+  description: A small portion of galaxythistle-derived sweetener. 5u in a coffee cup will prevent poisoning in animals!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Caramexinin
+        Quantity: 60
+  - type: Label
+    localizedLabel: reagent-name-caramexinin
+
+- type: entity
+  parent: CustomDrinkJugFilled
+  id: JugCocoa
+  name: cocoa powder jug
+  suffix: For Drinks, Full
+  description: A jug of cocoa powder.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: CocoaPowder
+        Quantity: 240
+  - type: Label
+    localizedLabel: reagent-name-cocoapowder
+
+- type: entity
+  parent: DrinkBaseCup
+  id: DrinkDisposableCup
+  name: disposable cup
+  components:
+  - type: PhysicalComposition
+    materialComposition:
+      Cardboard: 25
+  - type: Sprite
+    sprite: _Impstation/Objects/Consumable/Drinks/coffeecup.rsi
+    state: icon
+  - type: Appearance
+  - type: Solution
+    solution:
+      maxVol: 40 # slightly bigger for more drinks options
